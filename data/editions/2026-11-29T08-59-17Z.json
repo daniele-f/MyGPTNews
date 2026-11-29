@@ -1,0 +1,89 @@
+{
+  "id": "2026-11-29T08:59:17Z",
+  "date": "2026-11-29",
+  "publishedAt": "2026-11-29T08:59:17Z",
+  "updatedAt": "2026-11-29T08:59:17Z",
+  "stories": [
+    {
+      "id": "null-vector-pc-release-november-2026",
+      "headline": "NULL VECTOR targets today's free-to-play PC release",
+      "summary": "I9's neon tower-defense action game combines direct control of an operator with building defenses, permanent research and collectible ability modules. It offers a solo campaign, an unlockable endless mode and online co-op for up to four players. Steam lists November 29 as the planned release date; the full game is not yet confirmed available. A free demo is listed. The developer discloses AI assistance with some localization and promotional artwork.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "NULL VECTOR",
+        "id": "null-vector"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/5092670",
+      "publishedAt": "2026-11-29T08:59:17Z",
+      "featured": true,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5092670/936fa39fac9d092ffffdfb1732bbf51e94fbde98/header.jpg?t=1789144173",
+      "steamPages": [
+        {
+          "name": "NULL VECTOR",
+          "url": "https://store.steampowered.com/app/5092670",
+          "releaseDate": "2026-11-29T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "orion-blue-pc-release-november-2026",
+      "headline": "Orion Blue plans to launch its cozy fishing adventure today",
+      "summary": "EXLIX's pixel-art life simulator takes players to an ocean planet where fish can be sold or processed into crafting materials. Decorate a boat and home, explore different fishing regions, build relationships with residents and use an idle mode to progress while away. Steam lists November 29 as the planned release date and offers a demo; availability of the full game has not yet been confirmed.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Orion Blue",
+        "id": "orion-blue"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/4264000",
+      "publishedAt": "2026-11-29T08:59:17Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4264000/62d758d13b1e090df5ae96d9cc67e57b05f6f226/header.jpg?t=1795806282",
+      "steamPages": [
+        {
+          "name": "Orion Blue",
+          "url": "https://store.steampowered.com/app/4264000",
+          "releaseDate": "2026-11-29T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "winx-club-moonlight-quest-pc-release-november-2026",
+      "headline": "Winx Club - Moonlight Quest targets today's PC release",
+      "summary": "Balio Studio's open-world adventure follows Bloom through the Magic Dimension in an original story centered on the Festival of the 100 Moons. Players can fly freely, explore familiar locations and unlock up to 24 playable characters for 32 challenges across four modes, including local multiplayer challenges. Steam lists November 29 as the planned release date; the full game is not yet confirmed available.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Winx Club - Moonlight Quest",
+        "id": "winx-club-moonlight-quest"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/5189950/Winx_Club_Moonlight_Quest/",
+      "publishedAt": "2026-11-29T08:59:17Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5189950/a88e7eae1eaf0b47c56b4e0ede9b2a24f618ec1d/header.jpg?t=1795937676",
+      "steamPages": [
+        {
+          "name": "Winx Club - Moonlight Quest",
+          "url": "https://store.steampowered.com/app/5189950/Winx_Club_Moonlight_Quest/",
+          "releaseDate": "2026-11-29T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "team-ninja-ai-qa-human-design-november-2026",
+      "headline": "Team Ninja uses AI for QA but says game design should remain human-led",
+      "summary": "In reporting published November 28, producer Kohei Shibata explained that Team Ninja uses AI in quality assurance and verification to reduce repetitive work. He emphasized that developers should remain responsible for creative decisions and what makes a game enjoyable. The specific AI tools and techniques used were not disclosed.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/gaming-industry/game-development/team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamline-certain-workflows-but-insists-deciding-how-to-craft-the-game-and-what-makes-it-enjoyable-must-be-done-by-humans/",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/xV5zNsdmdv7q43RuGfdGxb.jpg"
+    }
+  ]
+}
