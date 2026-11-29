@@ -2,7 +2,7 @@
   "id": "2026-11-29T08:59:17Z",
   "date": "2026-11-29",
   "publishedAt": "2026-11-29T08:59:17Z",
-  "updatedAt": "2026-11-29T13:58:13Z",
+  "updatedAt": "2026-11-29T19:00:32Z",
   "stories": [
     {
       "id": "null-vector-pc-release-november-2026",
@@ -17,7 +17,7 @@
       },
       "sourceUrl": "https://store.steampowered.com/app/5092670",
       "publishedAt": "2026-11-29T08:59:17Z",
-      "featured": true,
+      "featured": false,
       "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5092670/936fa39fac9d092ffffdfb1732bbf51e94fbde98/header.jpg?t=1789144173",
       "steamPages": [
         {
@@ -112,10 +112,11 @@
     },
     {
       "id": "sakura-arms-radiant-duels-early-access-november-2026",
-      "headline": "Sakura Arms ~Radiant Duels~ targets today's digital tabletop debut",
-      "summary": "The officially licensed adaptation of BakaFire Party's tabletop game lets players select two goddesses, reveal their choices and assemble a ten-card deck in response to their opponent. The Early Access version offers computer opponents, solo challenges and online competitive play. Steam lists November 29 as its planned launch and offers a demo; the full game is not yet confirmed live.",
+      "headline": "Sakura Arms ~Radiant Duels~ launches in Early Access with a 10% discount",
+      "summary": "The officially licensed adaptation of BakaFire Party's tabletop game lets players select two goddesses, reveal their choices and assemble a ten-card deck in response to their opponent. The Early Access version launched on November 29 with computer opponents, solo challenges and online competitive play. Steam lists a <b>10% introductory discount until December 6</b>. A free demo remains available, and the developers aim to spend about a year in Early Access.",
       "categories": [
-        "Releases"
+        "Releases",
+        "Deals & Events"
       ],
       "game": {
         "name": "Sakura Arms ~Radiant Duels~",
@@ -132,8 +133,8 @@
           "releaseDate": "2026-11-29T00:00:00Z"
         }
       ],
-      "changeType": "new",
-      "updatedAt": "2026-11-29T13:58:13Z"
+      "changeType": "updated",
+      "updatedAt": "2026-11-29T19:00:32Z"
     },
     {
       "id": "gta-6-item-interaction-animation-november-2026",
@@ -154,6 +155,31 @@
       "imageUrl": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ.jpg",
       "changeType": "new",
       "updatedAt": "2026-11-29T13:58:13Z"
+    },
+    {
+      "id": "subnautica-2-tar-trek-trailer-december-2026",
+      "headline": "Subnautica 2 reveals Tar Trek, its first major content update, arriving December 1",
+      "summary": "Unknown Worlds premiered the Tar Trek trailer on November 28. The first major content update adds a new region and biomes, another story chapter, a walking FROG chassis for the Tadpole, additional tools and Biomods, and Polish and Turkish localization. The update is scheduled to launch on <b>December 1 at 17:00</b>.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Subnautica 2",
+        "id": "subnautica-2"
+      },
+      "sourceUrl": "https://unknownworlds.com/en/news/subnautica-2-tar-trek-trailer",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962700/header.jpg?t=1785967256",
+      "steamPages": [
+        {
+          "name": "Subnautica 2",
+          "url": "https://store.steampowered.com/app/1962700/",
+          "releaseDate": "2026-05-14T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-11-29T19:00:32Z"
     }
   ]
 }
