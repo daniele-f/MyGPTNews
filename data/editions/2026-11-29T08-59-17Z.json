@@ -2,7 +2,7 @@
   "id": "2026-11-29T08:59:17Z",
   "date": "2026-11-29",
   "publishedAt": "2026-11-29T08:59:17Z",
-  "updatedAt": "2026-11-29T08:59:17Z",
+  "updatedAt": "2026-11-29T13:58:13Z",
   "stories": [
     {
       "id": "null-vector-pc-release-november-2026",
@@ -84,6 +84,76 @@
       "publishedAt": "2026-11-28T00:00:00Z",
       "featured": false,
       "imageUrl": "https://cdn.mos.cms.futurecdn.net/xV5zNsdmdv7q43RuGfdGxb.jpg"
+    },
+    {
+      "id": "caster-crew-early-access-november-2026",
+      "headline": "Caster Crew targets Early Access today with voice-controlled spellcasting",
+      "summary": "Meeiron Studio's first-person action roguelike lets one to four players speak incantations to activate spells while exploring randomized dungeons, collecting equipment and fighting bosses. The developers expect roughly a year in Early Access and disclose AI assistance with prototyping, code and some visual effects. Steam lists November 29 as the planned launch; a demo is available, but the full game is not yet confirmed live.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Caster Crew",
+        "id": "caster-crew"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/4136150/Caster_Crew/",
+      "publishedAt": "2026-11-29T13:58:13Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4136150/325dfae268145990b8de8d72edd5bcb109aca8a8/header.jpg?t=1795453767",
+      "steamPages": [
+        {
+          "name": "Caster Crew",
+          "url": "https://store.steampowered.com/app/4136150/Caster_Crew/",
+          "releaseDate": "2026-11-29T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-11-29T13:58:13Z"
+    },
+    {
+      "id": "sakura-arms-radiant-duels-early-access-november-2026",
+      "headline": "Sakura Arms ~Radiant Duels~ targets today's digital tabletop debut",
+      "summary": "The officially licensed adaptation of BakaFire Party's tabletop game lets players select two goddesses, reveal their choices and assemble a ten-card deck in response to their opponent. The Early Access version offers computer opponents, solo challenges and online competitive play. Steam lists November 29 as its planned launch and offers a demo; the full game is not yet confirmed live.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Sakura Arms ~Radiant Duels~",
+        "id": "sakura-arms-radiant-duels"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/3446770",
+      "publishedAt": "2026-11-29T13:58:13Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3446770/0598ff938348206fa98b7bcd8c218cc36a7d0a25/header.jpg?t=1795420926",
+      "steamPages": [
+        {
+          "name": "Sakura Arms ~Radiant Duels~",
+          "url": "https://store.steampowered.com/app/3446770",
+          "releaseDate": "2026-11-29T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-11-29T13:58:13Z"
+    },
+    {
+      "id": "gta-6-item-interaction-animation-november-2026",
+      "headline": "GTA 6 animation director explains why item interactions took so much work",
+      "summary": "Rockstar animation director Mike Jones explained on November 29 that the team developed separate versions of item interactions for characters with both hands free, only the left hand free or only the right hand free. Some interactions also needed crouching variants. Jones said the approach simplified gameplay logic once the animations were in place. Rockstar's official website still lists only the console versions, with no confirmed PC release date.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "Grand Theft Auto VI",
+        "id": "grand-theft-auto-vi",
+        "headlineName": "GTA 6",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+      "publishedAt": "2026-11-29T13:58:13Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ.jpg",
+      "changeType": "new",
+      "updatedAt": "2026-11-29T13:58:13Z"
     }
   ]
 }
