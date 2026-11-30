@@ -2,7 +2,7 @@
   "id": "2026-11-30T09:02:26Z",
   "date": "2026-11-30",
   "publishedAt": "2026-11-30T09:02:26Z",
-  "updatedAt": "2026-11-30T09:02:26Z",
+  "updatedAt": "2026-11-30T13:56:10Z",
   "stories": [
     {
       "id": "dawn-of-war-iv-commander-edition-advance-access-november-30-2026",
@@ -54,10 +54,11 @@
     },
     {
       "id": "fearwoods-early-access-november-30-2026",
-      "headline": "Fearwoods targets today's cooperative survival horror Early Access launch",
-      "summary": "Fearwoods is scheduled to enter Steam Early Access today. Players explore a cursed forest, gather GPS and story fragments, solve puzzles and manage light, noise and fear while escaping a demon. The initial version focuses on the Peak Forest map and cooperative survival, with further maps and narrative content planned during Early Access. A free demo is available; the full Early Access release is not yet confirmed live.",
+      "headline": "Fearwoods launches in Early Access with a 30% introductory discount",
+      "summary": "The cooperative survival horror game is now available on Steam. Players explore a cursed forest, gather GPS and story fragments, solve puzzles and manage light, noise and fear while trying to escape a demon. The initial version focuses on Peak Forest, with additional maps and narrative content planned during Early Access. The <b>30% introductory discount</b> runs through December 14.",
       "categories": [
-        "Releases"
+        "Releases",
+        "Deals & Events"
       ],
       "game": {
         "name": "Fearwoods",
@@ -73,7 +74,78 @@
           "url": "https://store.steampowered.com/app/3296990/Fearwoods/",
           "releaseDate": "2026-11-30T00:00:00Z"
         }
-      ]
+      ],
+      "changeType": "updated",
+      "updatedAt": "2026-11-30T13:56:10Z"
+    },
+    {
+      "id": "elder-scrolls-vi-sentinel-daily-playtesting-november-30-2026",
+      "headline": "The Elder Scrolls VI: Sentinel is Bethesda's main focus as daily playtesting continues",
+      "summary": "In a new interview reported by PC Gamer, Bethesda director Todd Howard says most of the studio is working on the next Elder Scrolls and the team plays it daily to evaluate progress. He describes Hammerfell as a long-established setting and emphasizes character freedom and a world that responds to player choices. Howard says development is where the studio planned it to be, but does not confirm a release window.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "The Elder Scrolls VI: Sentinel",
+        "id": "the-elder-scrolls-vi-sentinel",
+        "url": "https://elderscrolls.bethesda.net/en-EU"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/4Taq5FPtXRPzwaftWTkQSf.jpg",
+      "publishedAt": "2026-11-30T13:56:10Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-11-30T13:56:10Z"
+    },
+    {
+      "id": "the-brave-few-early-access-november-30-2026",
+      "headline": "The Brave Few targets Early Access with cooperative WWII bomber missions",
+      "summary": "Indub's World War II combat simulator is scheduled to arrive on Steam today. The planned initial version focuses on historically based bomber missions, with solo AI crews or online cooperative play, distinct crew roles, aircraft damage and repair systems, and character progression. Availability has not yet been confirmed live.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "The Brave Few",
+        "id": "the-brave-few"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/4653750/The_Brave_Few/",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4653750/6e7c3523dcdf2bffb1f6c16b302077b51ee99e67/header.jpg?t=1795816227",
+      "steamPages": [
+        {
+          "name": "The Brave Few",
+          "url": "https://store.steampowered.com/app/4653750/The_Brave_Few/",
+          "releaseDate": "2026-11-30T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-11-30T13:56:10Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-11-30T13:56:10Z"
+    },
+    {
+      "id": "everlasting-curse-steam-release-november-30-2026",
+      "headline": "Everlasting Curse targets its point-and-click PC debut today",
+      "summary": "Dark Dome Studios' new Hidden Town adventure is scheduled for Steam today. Players investigate a witch's hideout, move between parallel worlds and switch between day and night to solve puzzles. Optional challenges involve finding nine hidden shadows and freeing nine trapped souls. The game features a renewed art style and an original soundtrack. Availability has not yet been confirmed live.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Everlasting Curse",
+        "id": "everlasting-curse"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/5238790/Everlasting_Curse/",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5238790/9a0318a43fc5757a9120327e4fdd1ff59dd0fe0e/header.jpg?t=1789430291",
+      "steamPages": [
+        {
+          "name": "Everlasting Curse",
+          "url": "https://store.steampowered.com/app/5238790/Everlasting_Curse/",
+          "releaseDate": "2026-11-30T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-11-30T13:56:10Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-11-30T13:56:10Z"
     }
   ]
 }
