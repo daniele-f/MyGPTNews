@@ -2,12 +2,12 @@
   "id": "2026-11-30T09:02:26Z",
   "date": "2026-11-30",
   "publishedAt": "2026-11-30T09:02:26Z",
-  "updatedAt": "2026-11-30T13:56:10Z",
+  "updatedAt": "2026-11-30T19:01:48Z",
   "stories": [
     {
       "id": "dawn-of-war-iv-commander-edition-advance-access-november-30-2026",
-      "headline": "Warhammer 40,000: Dawn of War IV opens Commander Edition advance access today",
-      "summary": "KING Art's real-time strategy sequel is scheduled to unlock for Commander Edition owners today, three days before the standard release on December 3. It features four playable factions, more than 70 campaign missions, cooperative play, Skirmish, competitive multiplayer and the returning Last Stand mode. Steam lists a <b>10% pre-order discount</b> until December 3, and a free Painter Demo is available. Advance access has not yet been confirmed live.",
+      "headline": "Warhammer 40,000: Dawn of War IV Commander Edition advance access is now live",
+      "summary": "KING Art's real-time strategy sequel is now playable by Commander Edition owners, with the standard release scheduled for December 3. It features four playable factions, more than 70 campaign missions, cooperative play, Skirmish, competitive multiplayer and the returning Last Stand mode. Steam lists a <b>10% pre-order discount</b> until December 3, and a free Painter Demo is available.",
       "categories": [
         "Releases",
         "Deals & Events"
@@ -26,7 +26,9 @@
           "url": "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/",
           "releaseDate": "2026-12-03T00:00:00Z"
         }
-      ]
+      ],
+      "changeType": "updated",
+      "updatedAt": "2026-11-30T19:01:48Z"
     },
     {
       "id": "impersonal-steam-release-november-29-2026",
@@ -99,10 +101,11 @@
     },
     {
       "id": "the-brave-few-early-access-november-30-2026",
-      "headline": "The Brave Few targets Early Access with cooperative WWII bomber missions",
-      "summary": "Indub's World War II combat simulator is scheduled to arrive on Steam today. The planned initial version focuses on historically based bomber missions, with solo AI crews or online cooperative play, distinct crew roles, aircraft damage and repair systems, and character progression. Availability has not yet been confirmed live.",
+      "headline": "The Brave Few launches in Early Access with cooperative WWII bomber missions",
+      "summary": "Indub's World War II combat simulator is now available in Steam Early Access. The initial version focuses on historically based bomber missions, with solo or online cooperative play, specialized crew roles, aircraft damage and repair systems, and character progression. Steam lists a <b>20% introductory discount</b> through December 7.",
       "categories": [
-        "Releases"
+        "Releases",
+        "Deals & Events"
       ],
       "game": {
         "name": "The Brave Few",
@@ -119,13 +122,13 @@
       ],
       "publishedAt": "2026-11-30T13:56:10Z",
       "featured": false,
-      "changeType": "new",
-      "updatedAt": "2026-11-30T13:56:10Z"
+      "changeType": "updated",
+      "updatedAt": "2026-11-30T19:01:48Z"
     },
     {
       "id": "everlasting-curse-steam-release-november-30-2026",
-      "headline": "Everlasting Curse targets its point-and-click PC debut today",
-      "summary": "Dark Dome Studios' new Hidden Town adventure is scheduled for Steam today. Players investigate a witch's hideout, move between parallel worlds and switch between day and night to solve puzzles. Optional challenges involve finding nine hidden shadows and freeing nine trapped souls. The game features a renewed art style and an original soundtrack. Availability has not yet been confirmed live.",
+      "headline": "Everlasting Curse no longer lists a November 30 PC release date",
+      "summary": "Dark Dome Studios' new Hidden Town adventure was previously scheduled for November 30, but its Steam page now lists the release date as Coming soon without a replacement date. Players investigate a witch's hideout, move between parallel worlds and switch between day and night to solve puzzles. A confirmed release remains pending.",
       "categories": [
         "Releases"
       ],
@@ -138,14 +141,39 @@
       "steamPages": [
         {
           "name": "Everlasting Curse",
-          "url": "https://store.steampowered.com/app/5238790/Everlasting_Curse/",
-          "releaseDate": "2026-11-30T00:00:00Z"
+          "url": "https://store.steampowered.com/app/5238790/Everlasting_Curse/"
         }
       ],
       "publishedAt": "2026-11-30T13:56:10Z",
       "featured": false,
+      "changeType": "updated",
+      "updatedAt": "2026-11-30T19:01:48Z"
+    },
+    {
+      "id": "warframe-tau-december-9-release-date-2026",
+      "headline": "Warframe: Tau opens a new solar system on December 9",
+      "summary": "Digital Extremes has confirmed December 9 for its next major update on all platforms. Tau introduces a second Star Chart, the rain-soaked Sentient city of Fornax, the desert region of Perita, and the noir-inspired Warframe Brysko. New activities include Racket and Mayhem missions, the Portau card game, and new combined damage types. Kullervo Prime Access is also scheduled for December 9.",
+      "categories": [
+        "Announcements",
+        "Updates"
+      ],
+      "game": {
+        "name": "Warframe",
+        "id": "warframe"
+      },
+      "sourceUrl": "https://www.warframe.com/en/tau",
+      "publishedAt": "2026-11-30T19:01:48Z",
+      "featured": false,
+      "imageUrl": "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainframe/dynamic-config/tau-mafia-overview-page/31/conversions/bc94370f-7b4b-42b7-add7-98bf2a25d28a-webp.webp",
+      "steamPages": [
+        {
+          "name": "Warframe",
+          "url": "https://store.steampowered.com/app/230410/Warframe/",
+          "releaseDate": "2013-03-25T00:00:00Z"
+        }
+      ],
       "changeType": "new",
-      "updatedAt": "2026-11-30T13:56:10Z"
+      "updatedAt": "2026-11-30T19:01:48Z"
     }
   ]
 }
