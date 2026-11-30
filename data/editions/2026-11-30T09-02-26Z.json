@@ -1,0 +1,79 @@
+{
+  "id": "2026-11-30T09:02:26Z",
+  "date": "2026-11-30",
+  "publishedAt": "2026-11-30T09:02:26Z",
+  "updatedAt": "2026-11-30T09:02:26Z",
+  "stories": [
+    {
+      "id": "dawn-of-war-iv-commander-edition-advance-access-november-30-2026",
+      "headline": "Warhammer 40,000: Dawn of War IV opens Commander Edition advance access today",
+      "summary": "KING Art's real-time strategy sequel is scheduled to unlock for Commander Edition owners today, three days before the standard release on December 3. It features four playable factions, more than 70 campaign missions, cooperative play, Skirmish, competitive multiplayer and the returning Last Stand mode. Steam lists a <b>10% pre-order discount</b> until December 3, and a free Painter Demo is available. Advance access has not yet been confirmed live.",
+      "categories": [
+        "Releases",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Warhammer 40,000: Dawn of War IV",
+        "id": "warhammer-40000-dawn-of-war-iv"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/",
+      "publishedAt": "2026-11-30T09:02:26Z",
+      "featured": true,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1795709250",
+      "steamPages": [
+        {
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "url": "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/",
+          "releaseDate": "2026-12-03T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "impersonal-steam-release-november-29-2026",
+      "headline": "Impersonal launches its surreal psychological horror adventure",
+      "summary": "HOLDOVER STUDIO's pixel-art puzzle platformer is now available on Steam, with the store listing a November 29 release. Players explore a liminal world between life and death, solve puzzles tied to forgotten memories and evade creatures that respond to sound. Decisions can have consequences, and a free demo is available. The <b>20% introductory discount</b> is listed through December 13.",
+      "categories": [
+        "Releases",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Impersonal",
+        "id": "impersonal"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/4973950/Impersonal/",
+      "publishedAt": "2026-11-30T09:02:26Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4973950/b05f0c976f600e012e5785b03e3813b036de9a8d/header.jpg?t=1796001574",
+      "steamPages": [
+        {
+          "name": "Impersonal",
+          "url": "https://store.steampowered.com/app/4973950/Impersonal/",
+          "releaseDate": "2026-11-29T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "fearwoods-early-access-november-30-2026",
+      "headline": "Fearwoods targets today's cooperative survival horror Early Access launch",
+      "summary": "Fearwoods is scheduled to enter Steam Early Access today. Players explore a cursed forest, gather GPS and story fragments, solve puzzles and manage light, noise and fear while escaping a demon. The initial version focuses on the Peak Forest map and cooperative survival, with further maps and narrative content planned during Early Access. A free demo is available; the full Early Access release is not yet confirmed live.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Fearwoods",
+        "id": "fearwoods"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/3296990/Fearwoods/",
+      "publishedAt": "2026-11-30T09:02:26Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3296990/c1ffc3012d01c25a6ae9e8ec39816788918897c5/header.jpg?t=1796027688",
+      "steamPages": [
+        {
+          "name": "Fearwoods",
+          "url": "https://store.steampowered.com/app/3296990/Fearwoods/",
+          "releaseDate": "2026-11-30T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
