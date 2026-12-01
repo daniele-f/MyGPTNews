@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-01T09:01:06Z",
+  "date": "2026-12-01",
+  "publishedAt": "2026-12-01T09:01:06Z",
+  "updatedAt": "2026-12-01T09:01:06Z",
+  "stories": [
+    {
+      "id": "steam-next-fest-february-2027-cancelled-november-30-2026",
+      "headline": "Valve cancels February 2027 Steam Next Fest",
+      "summary": "Valve announced on November 30 that the February 22 to March 1 demo festival will not take place. It cites review delays caused by rising submission volumes, discovery challenges and slower onboarding for new Steam partners. The company is hiring review staff, improving submission tools and developing more personalized demo discovery. No replacement event is planned; Valve aims to have improvements ready for the June 2027 festival and expects to provide another update early in 2027.",
+      "categories": [
+        "Industry News",
+        "Deals & Events"
+      ],
+      "sourceUrl": "https://store.steampowered.com/news/group/4145017/view/696530069632320391",
+      "publishedAt": "2026-12-01T09:01:06Z",
+      "featured": true
+    },
+    {
+      "id": "hela-of-mice-and-magic-steam-release-december-1-2026",
+      "headline": "Hela: of Mice & Magic targets today's PC release",
+      "summary": "Windup's open-world adventure follows a tiny mouse helping an ailing witch. Explore landscapes inspired by northern Sweden, gather ingredients, brew potions and solve environmental puzzles. Solo play, local split-screen and online co-op are supported. Steam lists December 1 as the planned release date; availability is not yet confirmed.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Hela: of Mice & Magic",
+        "id": "hela-of-mice-and-magic"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/",
+      "publishedAt": "2026-12-01T09:01:06Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796114935",
+      "steamPages": [
+        {
+          "name": "Hela: of Mice & Magic",
+          "url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/",
+          "releaseDate": "2026-12-01T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "edenwound-steam-release-december-1-2026",
+      "headline": "Edenwound targets today's PC release with a demanding dungeon crawler",
+      "summary": "NoEye-Soft's RPG gives players seven in-game days to explore an abyss, fight enemies and manage scarce resources. It combines handcrafted maps and a save system with randomized elements and a four-color visual style. Steam lists December 1 as the planned release date, and a free demo is available.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Edenwound",
+        "id": "edenwound"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/3890260/Edenwound/",
+      "publishedAt": "2026-12-01T09:01:06Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3890260/958f1d1d016db9b0e2fb0060c7a43a507f268a9f/header.jpg?t=1795087248",
+      "steamPages": [
+        {
+          "name": "Edenwound",
+          "url": "https://store.steampowered.com/app/3890260/Edenwound/",
+          "releaseDate": "2026-12-01T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "book-nook-steam-release-december-1-2026",
+      "headline": "Book Nook schedules its cozy miniature-building adventure for today",
+      "summary": "Malapata Studio's puzzle game lets players assemble miniature dioramas, place furniture and add decorative finishing touches while uncovering memories. The puzzles have no timers or time pressure. Steam lists December 1 as the planned release date, and a free demo is available.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Book Nook",
+        "id": "book-nook"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/4414620/Book_Nook/",
+      "publishedAt": "2026-12-01T09:01:06Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4414620/1110511aa5a8e7a369a617220f0d384fc3d06154/header.jpg?t=1794842889",
+      "steamPages": [
+        {
+          "name": "Book Nook",
+          "url": "https://store.steampowered.com/app/4414620/Book_Nook/",
+          "releaseDate": "2026-12-01T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "ashram-online-early-access-december-1-2026",
+      "headline": "Ashram Online targets Steam Early Access today",
+      "summary": "The indie MMORPG combines tab-target and action combat with four playable lineages, three progression paths, crafting, mounts, territorial PvP and a five-player puzzle dungeon. Its developer estimates six to twelve months in Early Access and describes its planned pass as cosmetic-only. Steam lists December 1 as the planned launch date; availability remains unconfirmed.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Ashram Online",
+        "id": "ashram-online"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/5188230/Ashram_Online/",
+      "publishedAt": "2026-12-01T09:01:06Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5188230/e86e5c8855cf4b5789a6f246666320503155b9ba/header.jpg?t=1796058481",
+      "steamPages": [
+        {
+          "name": "Ashram Online",
+          "url": "https://store.steampowered.com/app/5188230/Ashram_Online/",
+          "releaseDate": "2026-12-01T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
