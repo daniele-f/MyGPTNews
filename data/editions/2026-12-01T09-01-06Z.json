@@ -2,7 +2,7 @@
   "id": "2026-12-01T09:01:06Z",
   "date": "2026-12-01",
   "publishedAt": "2026-12-01T09:01:06Z",
-  "updatedAt": "2026-12-01T13:56:17Z",
+  "updatedAt": "2026-12-01T18:55:49Z",
   "stories": [
     {
       "id": "steam-next-fest-february-2027-cancelled-november-30-2026",
@@ -163,6 +163,78 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-01T13:56:17Z"
+    },
+    {
+      "id": "subnautica-2-tar-trek-patch-launch-december-1-2026",
+      "headline": "Subnautica 2 launches Tar Trek with five new biomes and a Collector Leviathan overhaul",
+      "summary": "Unknown Worlds confirms that the first major Early Access update is live. The published patch notes detail five biomes in the Tar Delta, a FROG chassis equipped with a gravity arm, collapsible Tadpole chassis, an outdoor Resource Crusher and a handheld energy manipulation tool. The Collector Leviathan has revised behaviour and attacks. Round habitat rooms, three new Biomods, Polish and Turkish localization, and performance and multiplayer improvements are also included. Custom control bindings reset on first launch after the update.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Subnautica 2",
+        "id": "subnautica-2"
+      },
+      "sourceUrl": "https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1962700/cf46c832acedc2a1856b74fba9bc4d24f2a2c0fe/header_alt_assets_0.jpg?t=1796142494",
+      "steamPages": [
+        {
+          "name": "Subnautica 2",
+          "url": "https://store.steampowered.com/app/1962700/Subnautica_2/",
+          "releaseDate": "2026-05-14T00:00:00Z"
+        }
+      ],
+      "relatedArticleIds": [
+        "subnautica-2-tar-trek-trailer-december-2026"
+      ],
+      "publishedAt": "2026-12-01T18:55:49Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-01T18:55:49Z"
+    },
+    {
+      "id": "skyblivion-release-window-q1-2027-december-2026",
+      "headline": "Skyblivion moves its release window to early 2027",
+      "summary": "The volunteer team rebuilding The Elder Scrolls IV: Oblivion in Skyrim Special Edition says it has settled on a release date in <b>the first quarter of 2027</b>, moving beyond its previous 2026 target. The free mod recreates Cyrodiil, quests, locations and characters. The team plans to reveal the exact date during an upcoming Skyblivion Summit, which will also showcase new features and improvements. A date for the summit has not been announced.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "The Elder Scrolls: Skyblivion",
+        "id": "skyblivion",
+        "headlineName": "Skyblivion",
+        "url": "https://skyblivion.com/"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/the-elder-scrolls/skyblivion-gets-a-delay-by-another-name-as-it-announces-its-officially-locked-in-a-release-date-for-2027/",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/W9ozoTDTAMCfESuFHc84bc.jpg",
+      "steamPages": [
+        {
+          "name": "The Elder Scrolls V: Skyrim Special Edition",
+          "url": "https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/"
+        },
+        {
+          "name": "The Elder Scrolls IV: Oblivion® Game of the Year Edition (2009)",
+          "url": "https://store.steampowered.com/app/22330/The_Elder_Scrolls_IV_Oblivion_Game_of_the_Year_Edition/"
+        }
+      ],
+      "publishedAt": "2026-12-01T18:55:49Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-01T18:55:49Z"
+    },
+    {
+      "id": "blizzard-legacy-games-team-december-2026",
+      "headline": "Blizzard forms a dedicated legacy games team as World of Warcraft changes leadership",
+      "summary": "Holly Longdale is moving from World of Warcraft executive producer to lead Blizzard's Franchise Development & Strategic Ventures division. The new team will focus on foundational Warcraft, StarCraft and Diablo titles alongside Heroes of the Storm, while exploring new projects and partnerships. Ion Hazzikostas takes over as World of Warcraft executive producer, with existing development teams remaining in place. Blizzard has not announced specific remasters, new games or release dates under the initiative.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/games/world-of-warcraft/former-wow-lead-who-pulled-the-mmo-out-of-its-dark-age-now-in-charge-of-a-dedicated-team-for-blizzards-legacy-games/",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/cwMYGGDKp5nkAKYrL9TjdU.jpg",
+      "publishedAt": "2026-12-01T18:55:49Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-01T18:55:49Z"
     }
   ]
 }
