@@ -2,7 +2,7 @@
   "id": "2026-12-01T09:01:06Z",
   "date": "2026-12-01",
   "publishedAt": "2026-12-01T09:01:06Z",
-  "updatedAt": "2026-12-01T09:01:06Z",
+  "updatedAt": "2026-12-01T13:56:17Z",
   "stories": [
     {
       "id": "steam-next-fest-february-2027-cancelled-november-30-2026",
@@ -18,10 +18,11 @@
     },
     {
       "id": "hela-of-mice-and-magic-steam-release-december-1-2026",
-      "headline": "Hela: of Mice & Magic targets today's PC release",
-      "summary": "Windup's open-world adventure follows a tiny mouse helping an ailing witch. Explore landscapes inspired by northern Sweden, gather ingredients, brew potions and solve environmental puzzles. Solo play, local split-screen and online co-op are supported. Steam lists December 1 as the planned release date; availability is not yet confirmed.",
+      "headline": "Hela: of Mice & Magic launches on PC with a 15% introductory discount",
+      "summary": "Windup's open-world adventure follows a tiny mouse helping an ailing witch. Explore landscapes inspired by northern Sweden, gather ingredients, brew potions and solve environmental puzzles. Solo play, local split-screen and online co-op are supported. Steam confirms the December 1 release, with a <b>15% introductory discount until December 15</b>.",
       "categories": [
-        "Releases"
+        "Releases",
+        "Deals & Events"
       ],
       "game": {
         "name": "Hela: of Mice & Magic",
@@ -37,14 +38,17 @@
           "url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/",
           "releaseDate": "2026-12-01T00:00:00Z"
         }
-      ]
+      ],
+      "changeType": "updated",
+      "updatedAt": "2026-12-01T13:56:17Z"
     },
     {
       "id": "edenwound-steam-release-december-1-2026",
-      "headline": "Edenwound targets today's PC release with a demanding dungeon crawler",
-      "summary": "NoEye-Soft's RPG gives players seven in-game days to explore an abyss, fight enemies and manage scarce resources. It combines handcrafted maps and a save system with randomized elements and a four-color visual style. Steam lists December 1 as the planned release date, and a free demo is available.",
+      "headline": "Edenwound launches on PC with a 10% introductory discount",
+      "summary": "NoEye-Soft's RPG gives players seven in-game days to explore an abyss, fight enemies and manage scarce resources. It combines handcrafted maps and a save system with randomized elements and a four-color visual style. Steam confirms the December 1 release with a <b>10% introductory discount until December 8</b>. A free demo remains available.",
       "categories": [
-        "Releases"
+        "Releases",
+        "Deals & Events"
       ],
       "game": {
         "name": "Edenwound",
@@ -60,7 +64,9 @@
           "url": "https://store.steampowered.com/app/3890260/Edenwound/",
           "releaseDate": "2026-12-01T00:00:00Z"
         }
-      ]
+      ],
+      "changeType": "updated",
+      "updatedAt": "2026-12-01T13:56:17Z"
     },
     {
       "id": "book-nook-steam-release-december-1-2026",
@@ -107,6 +113,56 @@
           "releaseDate": "2026-12-01T00:00:00Z"
         }
       ]
+    },
+    {
+      "id": "pubg-battlegrounds-demolition-update-44-2-december-2026",
+      "headline": "PUBG: BATTLEGROUNDS adds permanent 5v5 Demolition mode on December 2",
+      "summary": "Krafton's Update 44.2 introduces a permanent first-person tactical mode with separate skill-based matchmaking, two maps and its own movement and combat balance. Demolition will be available in Arcade and Custom Match, with content updates every two months starting in January 2027. The patch also adds the Event Center, earnable Weapon Vault cosmetics and PC memory optimizations. PC maintenance is scheduled for December 2 from 01:00 to 09:30; consoles follow December 10.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "PUBG: BATTLEGROUNDS",
+        "id": "pubg-battlegrounds"
+      },
+      "sourceUrl": "https://pubg.com/en/news/11419",
+      "publishedAt": "2026-12-01T13:56:17Z",
+      "featured": false,
+      "imageUrl": "https://wstatic-prod-boc.krafton.com/common/news/20261129/CksuZIXn.png",
+      "steamPages": [
+        {
+          "name": "PUBG: BATTLEGROUNDS",
+          "url": "https://store.steampowered.com/app/578080/PUBG_BATTLEGROUNDS/",
+          "releaseDate": "2017-12-21T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-01T13:56:17Z"
+    },
+    {
+      "id": "red-dead-redemption-2-steam-concurrent-player-record-november-2026",
+      "headline": "Red Dead Redemption 2 sets a new Steam player record",
+      "summary": "Rockstar's Western reached a new peak of approximately 105,000 concurrent Steam players on November 29, according to PC Gamer. Player counts had been climbing since the November 19 console release of Grand Theft Auto VI, while a Steam sale offered the standard edition at 75% off. The promotion is listed through December 7. Rockstar has not confirmed a PC version of Grand Theft Auto VI.",
+      "categories": [
+        "Industry News",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Red Dead Redemption 2",
+        "id": "red-dead-redemption-2"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+      "publishedAt": "2026-12-01T13:56:17Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/ugZRyozN4UKWz3k5EyPTAC.jpg",
+      "steamPages": [
+        {
+          "name": "Red Dead Redemption 2",
+          "url": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-01T13:56:17Z"
     }
   ]
 }
