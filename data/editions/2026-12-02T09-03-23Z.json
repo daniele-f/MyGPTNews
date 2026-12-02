@@ -2,7 +2,7 @@
   "id": "2026-12-02T09:03:23Z",
   "date": "2026-12-02",
   "publishedAt": "2026-12-02T09:03:23Z",
-  "updatedAt": "2026-12-02T14:00:00Z",
+  "updatedAt": "2026-12-02T19:03:24Z",
   "stories": [
     {
       "id": "arc-raiders-ceasefire-pve-december-8-2026",
@@ -30,17 +30,18 @@
     },
     {
       "id": "blind-descent-early-access-december-2-2026",
-      "headline": "Blind Descent targets Steam Early Access today",
-      "summary": "Pokuch's open-world survival adventure sends players beneath the Martian surface to investigate a missing expedition. Explore a reactive alien ecosystem solo or with up to three friends, craft tools, maintain a shelter and choose between technological adaptation and biological mutations. Steam lists December 2 as the planned Early Access release; availability is not yet confirmed. The developer tentatively expects around a year in Early Access, subject to change.",
+      "headline": "Blind Descent launches in Steam Early Access with a 10% discount",
+      "summary": "Pokuch's open-world survival adventure launched in Early Access on December 2. Explore a reactive ecosystem beneath the Martian surface solo or with up to three friends, craft tools, develop a base and adapt through technology or biological mutations. The developer tentatively expects around a year in Early Access, subject to change. Steam lists a <b>10% introductory discount until December 9</b>.",
       "categories": [
-        "Releases"
+        "Releases",
+        "Deals & Events"
       ],
       "game": {
         "name": "Blind Descent",
         "id": "blind-descent"
       },
       "sourceUrl": "https://store.steampowered.com/app/1209970/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1209970/2a78b2ad9dbc443e4d8df15e49be792e64a01287/header.jpg?t=1795558080",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1209970/2a78b2ad9dbc443e4d8df15e49be792e64a01287/header.jpg?t=1796223769",
       "steamPages": [
         {
           "name": "Blind Descent",
@@ -49,21 +50,24 @@
         }
       ],
       "publishedAt": "2026-12-02T09:03:23Z",
-      "featured": false
+      "featured": false,
+      "changeType": "updated",
+      "updatedAt": "2026-12-02T19:03:24Z"
     },
     {
       "id": "apple-crumble-steam-release-december-2-2026",
-      "headline": "Apple Crumble schedules its family mystery for PC today",
-      "summary": "Happy Broccoli Games, the studio behind Duck Detective, returns with a first-person mystery set during a grandmother's 84th birthday party. Explore the family home, question relatives and uncover a potential murder plot. The fully voiced adventure is designed to last 60–90 minutes and supports Windows, macOS and Linux. Steam lists December 2 as its planned release date; the game is not yet available.",
+      "headline": "Apple Crumble launches its family mystery on PC",
+      "summary": "Happy Broccoli Games released its first-person mystery on December 2. Investigate suspicious relatives at your grandmother's 84th birthday party, explore the family home and uncover a potential murder plot. The fully voiced adventure is designed to last 60–90 minutes and supports Windows, macOS and Linux. Steam lists a <b>10% introductory discount until December 16</b>.",
       "categories": [
-        "Releases"
+        "Releases",
+        "Deals & Events"
       ],
       "game": {
         "name": "Apple Crumble",
         "id": "apple-crumble"
       },
       "sourceUrl": "https://store.steampowered.com/app/4110770/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4110770/9f65f0646561c2f9ff2ab0564e9ef73ec171123d/header.jpg?t=1794417564",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4110770/9f65f0646561c2f9ff2ab0564e9ef73ec171123d/header.jpg?t=1796229068",
       "steamPages": [
         {
           "name": "Apple Crumble",
@@ -72,7 +76,9 @@
         }
       ],
       "publishedAt": "2026-12-02T09:03:23Z",
-      "featured": false
+      "featured": false,
+      "changeType": "updated",
+      "updatedAt": "2026-12-02T19:03:24Z"
     },
     {
       "id": "valorant-patch-13-11-tpm-secure-boot-december-2026",
@@ -147,6 +153,26 @@
       "featured": false,
       "changeType": "new",
       "updatedAt": "2026-12-02T14:00:00Z"
+    },
+    {
+      "id": "arkane-lyon-sale-blade-delay-report-december-2-2026",
+      "headline": "Arkane Lyon reportedly nears a sale as Blade slips to 2028",
+      "summary": "VGC reports that Microsoft is approaching a deal to sell Arkane Lyon following months of negotiations, citing reporting from The Verge. The potential buyer is unidentified, and an announcement is not expected until the studio's worker consultation concludes later in December. The reported deal would allow development of Marvel's Blade to continue, but the game is said to have slipped to 2028. Neither the sale nor the new release window has been officially confirmed.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "Marvel's Blade",
+        "headlineName": "Blade",
+        "id": "marvels-blade",
+        "url": "https://bethesda.net/en-US/news/marvels-blade-announced"
+      },
+      "sourceUrl": "https://www.videogameschronicle.com/news/xbox-is-reportedly-close-to-selling-arkane-lyon-saving-the-studio-and-its-blade-game/",
+      "imageUrl": "https://www.videogameschronicle.com/files/2026/11/Marvels-Blade-320x180.jpg",
+      "publishedAt": "2026-12-02T19:03:24Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-02T19:03:24Z"
     }
   ]
 }
