@@ -2,7 +2,7 @@
   "id": "2026-12-02T09:03:23Z",
   "date": "2026-12-02",
   "publishedAt": "2026-12-02T09:03:23Z",
-  "updatedAt": "2026-12-02T09:03:23Z",
+  "updatedAt": "2026-12-02T14:00:00Z",
   "stories": [
     {
       "id": "arc-raiders-ceasefire-pve-december-8-2026",
@@ -89,6 +89,64 @@
       "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-11/",
       "publishedAt": "2026-12-02T09:03:23Z",
       "featured": false
+    },
+    {
+      "id": "barotrauma-home-harbor-expansion-release-december-2-2026",
+      "headline": "Barotrauma launches Home & Harbor expansion with player-owned outposts",
+      "summary": "FakeFish and Undertow Games released the Home & Harbor expansion on December 2. Players can establish or capture deep-sea outposts, expand them with modules, manage inhabitants and develop new technology. The Descendants introduce a new faction and storyline alongside deeper faction interaction and trade. All players joining a multiplayer server that runs the expansion must own it. Steam lists a <b>10% introductory discount until December 16</b>.",
+      "categories": [
+        "Releases",
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Barotrauma",
+        "id": "barotrauma"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/3714450/",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3714450/39e330d72bb387d55dbabfff54fb7ee5241382f0/header.jpg?t=1796219297",
+      "steamPages": [
+        {
+          "name": "Barotrauma",
+          "url": "https://store.steampowered.com/app/602960/",
+          "releaseDate": "2023-03-13T00:00:00Z"
+        },
+        {
+          "name": "Barotrauma - Home & Harbor Expansion",
+          "url": "https://store.steampowered.com/app/3714450/",
+          "releaseDate": "2026-12-02T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-02T14:00:00Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-02T14:00:00Z"
+    },
+    {
+      "id": "dressmaker-free-new-game-plus-update-december-5-2026",
+      "headline": "Dressmaker adds New Game Plus and sheer fabrics on December 5",
+      "summary": "Cozy Lives is preparing a free update for its dressmaking simulator on December 5. New Game Plus lets players restart while retaining inventory and unlocks, with earlier creations preserved in their old sketchbooks. The update introduces mail-order and post-game commissions, along with chiffon, tulle, organza and voile. Bloom will be disabled by default due to rendering issues reported by some Mac testers. Steam lists a <b>20% discount until December 9</b>.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Dressmaker",
+        "id": "dressmaker"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/sim/dressmaker-is-getting-a-huge-update-this-week-its-so-good-that-it-makes-me-want-to-finish-the-game/",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/mprrQPBVffiHwrRQFfBXie.png",
+      "steamPages": [
+        {
+          "name": "Dressmaker",
+          "url": "https://store.steampowered.com/app/4019220/",
+          "releaseDate": "2026-09-21T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-02T14:00:00Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-02T14:00:00Z"
     }
   ]
 }
