@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-02T09:03:23Z",
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T09:03:23Z",
+  "updatedAt": "2026-12-02T09:03:23Z",
+  "stories": [
+    {
+      "id": "arc-raiders-ceasefire-pve-december-8-2026",
+      "headline": "ARC Raiders brings back PvE permanently with Ceasefire on December 8",
+      "summary": "Embark Studios announced on November 30 that PvE will return on December 8 as Ceasefire, a rotating map condition available on at least one map at all times. It brings tougher ARC encounters, adjusted loot, fewer players on some maps and changes to reduce griefing. Nearly half of raids during the earlier test were PvE, and 86% of survey respondents wanted it to remain. Ceasefire cannot initially be combined with other map conditions; classic PvPvE remains the studio's main focus.",
+      "categories": [
+        "Announcements",
+        "Updates"
+      ],
+      "game": {
+        "name": "ARC Raiders",
+        "id": "arc-raiders"
+      },
+      "sourceUrl": "https://arcraiders.com/news/pve-returns-as-map-condition",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/28261332e481ebd131af413063dbda81f145641b/header_alt_assets_10.jpg?t=1795511323",
+      "steamPages": [
+        {
+          "name": "ARC Raiders",
+          "url": "https://store.steampowered.com/app/1808500/",
+          "releaseDate": "2025-10-30T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-02T09:03:23Z",
+      "featured": true
+    },
+    {
+      "id": "blind-descent-early-access-december-2-2026",
+      "headline": "Blind Descent targets Steam Early Access today",
+      "summary": "Pokuch's open-world survival adventure sends players beneath the Martian surface to investigate a missing expedition. Explore a reactive alien ecosystem solo or with up to three friends, craft tools, maintain a shelter and choose between technological adaptation and biological mutations. Steam lists December 2 as the planned Early Access release; availability is not yet confirmed. The developer tentatively expects around a year in Early Access, subject to change.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Blind Descent",
+        "id": "blind-descent"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/1209970/",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1209970/2a78b2ad9dbc443e4d8df15e49be792e64a01287/header.jpg?t=1795558080",
+      "steamPages": [
+        {
+          "name": "Blind Descent",
+          "url": "https://store.steampowered.com/app/1209970/",
+          "releaseDate": "2026-12-02T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-02T09:03:23Z",
+      "featured": false
+    },
+    {
+      "id": "apple-crumble-steam-release-december-2-2026",
+      "headline": "Apple Crumble schedules its family mystery for PC today",
+      "summary": "Happy Broccoli Games, the studio behind Duck Detective, returns with a first-person mystery set during a grandmother's 84th birthday party. Explore the family home, question relatives and uncover a potential murder plot. The fully voiced adventure is designed to last 60–90 minutes and supports Windows, macOS and Linux. Steam lists December 2 as its planned release date; the game is not yet available.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Apple Crumble",
+        "id": "apple-crumble"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/4110770/",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4110770/9f65f0646561c2f9ff2ab0564e9ef73ec171123d/header.jpg?t=1794417564",
+      "steamPages": [
+        {
+          "name": "Apple Crumble",
+          "url": "https://store.steampowered.com/app/4110770/",
+          "releaseDate": "2026-12-02T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-02T09:03:23Z",
+      "featured": false
+    },
+    {
+      "id": "valorant-patch-13-11-tpm-secure-boot-december-2026",
+      "headline": "VALORANT expands TPM and Secure Boot requirements for ranked PC players",
+      "summary": "Riot's December 1 patch notes announce that Windows 10 players ranked Ascendant or higher will need TPM and Secure Boot enabled from December 11. The anti-cheat requirements already apply on Windows 11 and will extend to more ranks in 2027. Patch 13.11 also improves the Warden rifle's fire rate and penetration and fixes several agent ability and interface issues.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "VALORANT",
+        "id": "valorant",
+        "url": "https://playvalorant.com/en-us/"
+      },
+      "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-11/",
+      "publishedAt": "2026-12-02T09:03:23Z",
+      "featured": false
+    }
+  ]
+}
