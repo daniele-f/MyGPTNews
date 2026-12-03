@@ -1,0 +1,146 @@
+{
+  "id": "2026-12-03T08:58:15Z",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T08:58:15Z",
+  "updatedAt": "2026-12-03T08:58:15Z",
+  "stories": [
+    {
+      "id": "state-of-decay-3-early-access-march-2-2027-secret-mode",
+      "headline": "State of Decay 3 confirms March 2 Early Access launch and new publisher",
+      "summary": "Undead Labs announced on December 2 that its zombie survival sandbox will enter Steam Early Access and Xbox PC Game Preview on March 2, 2027. Secret Mode will publish the franchise while the studio remains independent. Build settlements, recruit survivors and manage permanent character losses; the Steam listing describes a shared world for up to four players. Regular content updates are planned, with a roadmap to follow. Console versions are planned for the full release.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "State of Decay 3",
+        "id": "state-of-decay-3"
+      },
+      "sourceUrl": "https://www.stateofdecay.com/state-of-decay-3-early-access-begins-march-2-2027/",
+      "imageUrl": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/DTWallpaper-V4-1920x1080-1-e82dafcd47b8288d9463-1600x900.jpg",
+      "steamPages": [
+        {
+          "name": "State of Decay 3",
+          "url": "https://store.steampowered.com/app/1340720/",
+          "releaseDate": "2027-03-02T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-03T08:58:15Z",
+      "featured": true
+    },
+    {
+      "id": "fortnite-linux-proton-eac-v2-beta-december-2026",
+      "headline": "Fortnite arrives on Linux in beta, but SteamOS is not supported",
+      "summary": "Epic announced on December 2 that the Windows game can now run through Proton on compatible Linux distributions using the Epic Games Launcher. Its new Easy Anti-Cheat implementation relies on existing Linux kernel security features instead of loading its own kernel module. Tested distributions include Bazzite, CachyOS, Fedora, Omarchy and Ubuntu. Steam Deck and Steam Machine are not currently supported under SteamOS because of Secure Boot requirements, and tournaments remain unavailable on Linux.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Fortnite",
+        "id": "fortnite",
+        "url": "https://www.fortnite.com/"
+      },
+      "sourceUrl": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
+      "imageUrl": "https://cms-assets.unrealengine.com/ADJUngP4LRSSXxtIH9SDJz/resize=width:1920/quality=value:90/auto_image/cmx52y2w3ifv007n0izuj1j2j",
+      "publishedAt": "2026-12-03T08:58:15Z",
+      "featured": false
+    },
+    {
+      "id": "aeterna-lucis-pc-release-december-3-2026",
+      "headline": "Aeterna Lucis targets its Steam launch today at 18:00",
+      "summary": "Aeternum Game Studios plans to release its hand-drawn metroidvania on December 3 at 18:00. Play as the Queen of Light, discover an interconnected fantasy world, unlock abilities and take on bosses through fast combat and precision platforming. A free demo is available. The full game is not yet confirmed live.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Aeterna Lucis",
+        "id": "aeterna-lucis"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/2710920/Aeterna_Lucis/",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2710920/3ae36b3a33ff9071e57b1af4ed224c8caacadba8/header.jpg?t=1796256605",
+      "steamPages": [
+        {
+          "name": "Aeterna Lucis",
+          "url": "https://store.steampowered.com/app/2710920/",
+          "releaseDate": "2026-12-03T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-03T08:58:15Z",
+      "featured": false
+    },
+    {
+      "id": "edge-of-memories-pc-release-december-3-2026",
+      "headline": "Edge of Memories targets today's PC release",
+      "summary": "Midgar Studio and Nacon list December 3 as the launch date for their action RPG. Follow Eline, a wandering Soul Whisperer, through Avaris as a spreading affliction transforms its inhabitants. Fight alongside allies in real-time combat and explore a fantasy setting influenced by Japanese RPGs. A free demo is available; the full game has not yet been confirmed live.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Edge of Memories",
+        "id": "edge-of-memories"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/2738170/Edge_of_Memories/",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/d812bbb6afc42d5c3158ec8847adff93de021709/header_alt_assets_0.jpg?t=1795026177",
+      "steamPages": [
+        {
+          "name": "Edge of Memories",
+          "url": "https://store.steampowered.com/app/2738170/",
+          "releaseDate": "2026-12-03T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-03T08:58:15Z",
+      "featured": false
+    },
+    {
+      "id": "dragon-quest-monsters-withered-world-pc-release-december-3-2026",
+      "headline": "DRAGON QUEST MONSTERS: The Withered World targets today's standard release",
+      "summary": "Square Enix's creature-collecting RPG is scheduled for its standard release on December 3, with Digital Deluxe advance access already active. Join Bianca and Nera, recruit and train monsters, combine them into new creatures and battle using a turn-based system. Steam lists online co-op, competitive multiplayer and Steam Deck verification. The free demo allows up to eight monsters to transfer to the full game; the standard edition has not yet unlocked.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "DRAGON QUEST MONSTERS: The Withered World",
+        "id": "dragon-quest-monsters-the-withered-world"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/3681610/DRAGON_QUEST_MONSTERS_The_Withered_World/",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/54837fa7088e8e51dcb4852f017cd14e3e68e6c3/header.jpg?t=1795769522",
+      "steamPages": [
+        {
+          "name": "DRAGON QUEST MONSTERS: The Withered World",
+          "url": "https://store.steampowered.com/app/3681610/",
+          "releaseDate": "2026-12-03T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-03T08:58:15Z",
+      "featured": false
+    },
+    {
+      "id": "powerwash-simulator-2-barbie-pack-december-3-2026",
+      "headline": "PowerWash Simulator 2 targets today's Barbie Pack release",
+      "summary": "FuturLab's crossover DLC is scheduled for December 3. It includes five Malibu-inspired cleaning jobs featuring familiar Barbie playsets, themed equipment and locations including the DreamHouse and Dream Camper. Players can clean solo, in split-screen co-op or with up to four people in Free Play. The base game is required; the DLC has not yet been confirmed live.",
+      "categories": [
+        "Releases",
+        "Updates"
+      ],
+      "game": {
+        "name": "PowerWash Simulator 2",
+        "id": "powerwash-simulator-2"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/4556380/",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4556380/d913b675c124a8967c7142a09464bf848cb06987/header.jpg?t=1795533312",
+      "steamPages": [
+        {
+          "name": "PowerWash Simulator 2",
+          "url": "https://store.steampowered.com/app/2968420/",
+          "releaseDate": "2025-10-23T00:00:00Z"
+        },
+        {
+          "name": "PowerWash Simulator 2 - Barbie™ Pack",
+          "url": "https://store.steampowered.com/app/4556380/",
+          "releaseDate": "2026-12-03T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-03T08:58:15Z",
+      "featured": false
+    }
+  ]
+}
