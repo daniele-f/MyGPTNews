@@ -2,7 +2,7 @@
   "id": "2026-12-03T08:58:15Z",
   "date": "2026-12-03",
   "publishedAt": "2026-12-03T08:58:15Z",
-  "updatedAt": "2026-12-03T14:01:51Z",
+  "updatedAt": "2026-12-03T19:04:23Z",
   "stories": [
     {
       "id": "state-of-decay-3-early-access-march-2-2027-secret-mode",
@@ -46,8 +46,8 @@
     },
     {
       "id": "aeterna-lucis-pc-release-december-3-2026",
-      "headline": "Aeterna Lucis targets its Steam launch today at 18:00",
-      "summary": "Aeternum Game Studios plans to release its hand-drawn metroidvania on December 3 at 18:00. Play as the Queen of Light, discover an interconnected fantasy world, unlock abilities and take on bosses through fast combat and precision platforming. A free demo is available. The full game is not yet confirmed live.",
+      "headline": "Aeterna Lucis launches on Steam",
+      "summary": "Aeternum Game Studios released its hand-drawn metroidvania on December 3. Play as the Queen of Light, explore a connected fantasy world, unlock abilities and face challenging bosses through fast combat and precision platforming. The full game is now available to purchase on Steam, and a free demo remains available.",
       "categories": [
         "Releases"
       ],
@@ -56,7 +56,7 @@
         "id": "aeterna-lucis"
       },
       "sourceUrl": "https://store.steampowered.com/app/2710920/Aeterna_Lucis/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2710920/3ae36b3a33ff9071e57b1af4ed224c8caacadba8/header.jpg?t=1796256605",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2710920/3ae36b3a33ff9071e57b1af4ed224c8caacadba8/header.jpg?t=1796320603",
       "steamPages": [
         {
           "name": "Aeterna Lucis",
@@ -65,7 +65,9 @@
         }
       ],
       "publishedAt": "2026-12-03T08:58:15Z",
-      "featured": false
+      "featured": false,
+      "changeType": "updated",
+      "updatedAt": "2026-12-03T19:04:23Z"
     },
     {
       "id": "edge-of-memories-pc-release-december-3-2026",
@@ -95,8 +97,8 @@
     },
     {
       "id": "dragon-quest-monsters-withered-world-pc-release-december-3-2026",
-      "headline": "DRAGON QUEST MONSTERS: The Withered World targets today's standard release",
-      "summary": "Square Enix's creature-collecting RPG is scheduled for its standard release on December 3, with Digital Deluxe advance access already active. Join Bianca and Nera, recruit and train monsters, combine them into new creatures and battle using a turn-based system. Steam lists online co-op, competitive multiplayer and Steam Deck verification. The free demo allows up to eight monsters to transfer to the full game; the standard edition has not yet unlocked.",
+      "headline": "DRAGON QUEST MONSTERS: The Withered World launches its standard edition",
+      "summary": "Square Enix released the standard edition on December 3 following Digital Deluxe advance access. Join Bianca and Nera, recruit and raise monsters, synthesize new creatures and fight turn-based battles. Steam lists online co-op, competitive multiplayer and Steam Deck verification. A free demo allows up to eight monsters to transfer to the full game. Purchases by January 5 at 17:59 qualify for the Adventure Starter Set.",
       "categories": [
         "Releases"
       ],
@@ -105,7 +107,7 @@
         "id": "dragon-quest-monsters-the-withered-world"
       },
       "sourceUrl": "https://store.steampowered.com/app/3681610/DRAGON_QUEST_MONSTERS_The_Withered_World/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/54837fa7088e8e51dcb4852f017cd14e3e68e6c3/header.jpg?t=1795769522",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3681610/54837fa7088e8e51dcb4852f017cd14e3e68e6c3/header.jpg?t=1796317885",
       "steamPages": [
         {
           "name": "DRAGON QUEST MONSTERS: The Withered World",
@@ -114,12 +116,14 @@
         }
       ],
       "publishedAt": "2026-12-03T08:58:15Z",
-      "featured": false
+      "featured": false,
+      "changeType": "updated",
+      "updatedAt": "2026-12-03T19:04:23Z"
     },
     {
       "id": "powerwash-simulator-2-barbie-pack-december-3-2026",
-      "headline": "PowerWash Simulator 2 targets today's Barbie Pack release",
-      "summary": "FuturLab's crossover DLC is scheduled for December 3. It includes five Malibu-inspired cleaning jobs featuring familiar Barbie playsets, themed equipment and locations including the DreamHouse and Dream Camper. Players can clean solo, in split-screen co-op or with up to four people in Free Play. The base game is required; the DLC has not yet been confirmed live.",
+      "headline": "PowerWash Simulator 2 releases its Barbie Pack",
+      "summary": "FuturLab released its crossover DLC on December 3. It includes five Malibu-inspired cleaning jobs featuring familiar Barbie playsets, themed equipment and locations including the DreamHouse and Dream Camper. Players can clean solo, in split-screen co-op or with up to four people in Free Play. The DLC is now available on Steam and requires the base game.",
       "categories": [
         "Releases",
         "Updates"
@@ -129,7 +133,7 @@
         "id": "powerwash-simulator-2"
       },
       "sourceUrl": "https://store.steampowered.com/app/4556380/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4556380/d913b675c124a8967c7142a09464bf848cb06987/header.jpg?t=1795533312",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4556380/d913b675c124a8967c7142a09464bf848cb06987/header.jpg?t=1796309603",
       "steamPages": [
         {
           "name": "PowerWash Simulator 2",
@@ -143,7 +147,9 @@
         }
       ],
       "publishedAt": "2026-12-03T08:58:15Z",
-      "featured": false
+      "featured": false,
+      "changeType": "updated",
+      "updatedAt": "2026-12-03T19:04:23Z"
     },
     {
       "id": "caves-of-qud-diaspora-playable-plants-animals-december-2026",
@@ -175,6 +181,20 @@
       "featured": false,
       "changeType": "new",
       "updatedAt": "2026-12-03T14:01:51Z"
+    },
+    {
+      "id": "absurdaverse-open-world-smilegate-december-2026",
+      "headline": "Smilegate signs Dan Houser's new satirical open-world game",
+      "summary": "Absurd Ventures confirmed that Smilegate will publish its untitled action-adventure set in the comedic Absurdaverse. The project is in full production at Absurd Marin, with former Rockstar creative lead Dan Houser directing and writing alongside Michael Unsworth and Lazlow. It is separate from the studio's science-fiction open-world game set in A Better Paradise, also backed by Smilegate. The companies aim to share initial details on both projects in 2027; platforms and release dates remain unannounced.",
+      "categories": [
+        "Announcements",
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.absurdventures.com/feed/posts/open-world-satirical-action-adventure-game-coming-from-absurd-ventures-and-smilegate",
+      "publishedAt": "2026-12-03T19:04:23Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-03T19:04:23Z"
     }
   ]
 }
