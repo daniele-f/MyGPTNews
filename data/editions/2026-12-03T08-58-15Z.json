@@ -2,7 +2,7 @@
   "id": "2026-12-03T08:58:15Z",
   "date": "2026-12-03",
   "publishedAt": "2026-12-03T08:58:15Z",
-  "updatedAt": "2026-12-03T08:58:15Z",
+  "updatedAt": "2026-12-03T14:01:51Z",
   "stories": [
     {
       "id": "state-of-decay-3-early-access-march-2-2027-secret-mode",
@@ -69,10 +69,11 @@
     },
     {
       "id": "edge-of-memories-pc-release-december-3-2026",
-      "headline": "Edge of Memories targets today's PC release",
-      "summary": "Midgar Studio and Nacon list December 3 as the launch date for their action RPG. Follow Eline, a wandering Soul Whisperer, through Avaris as a spreading affliction transforms its inhabitants. Fight alongside allies in real-time combat and explore a fantasy setting influenced by Japanese RPGs. A free demo is available; the full game has not yet been confirmed live.",
+      "headline": "Edge of Memories launches on PC with a 10% introductory discount",
+      "summary": "Midgar Studio and Nacon released their action RPG on December 3. Follow Eline, a wandering Soul Whisperer, through Avaris as a spreading affliction transforms its inhabitants. Fight alongside allies in real-time combat and explore a fantasy setting influenced by Japanese RPGs. A free demo is available. Steam confirms a <b>10% introductory discount until December 17</b> for both standard and deluxe editions.",
       "categories": [
-        "Releases"
+        "Releases",
+        "Deals & Events"
       ],
       "game": {
         "name": "Edge of Memories",
@@ -88,7 +89,9 @@
         }
       ],
       "publishedAt": "2026-12-03T08:58:15Z",
-      "featured": false
+      "featured": false,
+      "changeType": "updated",
+      "updatedAt": "2026-12-03T14:01:51Z"
     },
     {
       "id": "dragon-quest-monsters-withered-world-pc-release-december-3-2026",
@@ -141,6 +144,37 @@
       ],
       "publishedAt": "2026-12-03T08:58:15Z",
       "featured": false
+    },
+    {
+      "id": "caves-of-qud-diaspora-playable-plants-animals-december-2026",
+      "headline": "Caves of Qud: Diaspora adds playable mutant animals and plants on December 9",
+      "summary": "Freehold Games' first expansion enters Early Access on December 9. In a December 1 interview, its creators explained how a separate expansion lets them explore more complex character designs and smaller-scale stories about migration, commerce and climate. The Steam listing describes nine animal and four plant character stocks, new progression systems and mutations, a spear skill tree, new equipment and improved road and river networks. The developers estimate roughly a year in Early Access, with more content planned.",
+      "categories": [
+        "Announcements",
+        "Updates"
+      ],
+      "game": {
+        "name": "Caves of Qud",
+        "id": "caves-of-qud"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/roguelike/we-are-getting-more-deranged-caves-of-quds-upcoming-dlc-is-letting-its-devs-get-even-weirder/",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5249200/2f5f5aefa3c53c9ac9cd4ecf3128b36bc049b73c/header.jpg?t=1796144280",
+      "steamPages": [
+        {
+          "name": "Caves of Qud",
+          "url": "https://store.steampowered.com/app/333640/",
+          "releaseDate": "2024-12-05T00:00:00Z"
+        },
+        {
+          "name": "Caves of Qud: Diaspora",
+          "url": "https://store.steampowered.com/app/5249200/",
+          "releaseDate": "2026-12-09T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-03T14:01:51Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-03T14:01:51Z"
     }
   ]
 }
