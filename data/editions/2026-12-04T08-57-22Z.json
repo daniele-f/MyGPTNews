@@ -2,7 +2,7 @@
   "id": "2026-12-04T08:57:22Z",
   "date": "2026-12-04",
   "publishedAt": "2026-12-04T08:57:22Z",
-  "updatedAt": "2026-12-04T08:57:22Z",
+  "updatedAt": "2026-12-04T14:02:19Z",
   "stories": [
     {
       "id": "prison-architect-2-spring-2027-release-window",
@@ -100,6 +100,21 @@
       ],
       "publishedAt": "2026-12-04T08:57:22Z",
       "featured": false
+    },
+    {
+      "id": "itch-io-february-2027-festival",
+      "headline": "itch.io announces a February 2027 indie games festival",
+      "summary": "Following Valve's cancellation of its February Steam Next Fest, itch.io is planning its own festival for late February 2027. The event will feature previously unreleased playable projects and substantial updates to existing games, promoted on the homepage and a dedicated festival page. Developers can submit draft or restricted pages ahead of the February 15 deadline. Entries must disclose AI use and will be screened for spam and low-effort bulk submissions. The exact festival dates have not yet been announced. [Official festival page](https://itch.io/jam/new-games-demos-and-more)",
+      "categories": [
+        "Deals & Events",
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/software/platforms/itch-io-steps-up-after-steam-steps-back-announces-a-games-festival-of-its-own-coming-in-february/",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/MzEmQe5m4W2B8ccsdcNUCU.jpg",
+      "publishedAt": "2026-12-04T14:02:19Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-04T14:02:19Z"
     }
   ]
 }
