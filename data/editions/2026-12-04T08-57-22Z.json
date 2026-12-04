@@ -1,0 +1,105 @@
+{
+  "id": "2026-12-04T08:57:22Z",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-04T08:57:22Z",
+  "updatedAt": "2026-12-04T08:57:22Z",
+  "stories": [
+    {
+      "id": "prison-architect-2-spring-2027-release-window",
+      "headline": "Prison Architect 2 returns with a spring 2027 release window",
+      "summary": "Paradox Interactive announced a new launch window at the December 3 PC Gaming Show: Most Wanted. The management sequel introduces multi-storey 3D construction, individual inmate traits and relationships, a prison economy and a career mode spanning multiple facilities. The publisher targets spring 2027 on PC, PS5 and Xbox Series X/S, with a suggested European launch price of €39.99. An exact release date remains unannounced.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Prison Architect 2",
+        "id": "prison-architect-2"
+      },
+      "sourceUrl": "https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/prison-architect-2-is-coming-spring-2027",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1257610/c886f7fcb2f6133c618015c2c7ae3bc3ac5f7ee6/header.jpg?t=1796331377",
+      "steamPages": [
+        {
+          "name": "Prison Architect 2",
+          "url": "https://store.steampowered.com/app/1257610/"
+        }
+      ],
+      "publishedAt": "2026-12-04T08:57:22Z",
+      "featured": true
+    },
+    {
+      "id": "talos-principle-3-march-11-2027-release",
+      "headline": "The Talos Principle 3 confirms March 11, 2027 launch",
+      "summary": "Croteam's final entry in its philosophical puzzle trilogy is scheduled to launch on March 11, 2027, according to its official Steam listing and release-date announcement. The first-person adventure takes players across more than a dozen worlds with new puzzle mechanics, a mysterious Anomaly and questions about consciousness and existence. PC, PS5 and Xbox releases are planned.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "The Talos Principle 3",
+        "id": "the-talos-principle-3"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/3703630/",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3703630/1585834a5d472da0123a0e2d016b526d558714af/header.jpg?t=1796332144",
+      "steamPages": [
+        {
+          "name": "The Talos Principle 3",
+          "url": "https://store.steampowered.com/app/3703630/",
+          "releaseDate": "2027-03-11T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-04T08:57:22Z",
+      "featured": false
+    },
+    {
+      "id": "long-rest-tavern-january-21-2027-demo",
+      "headline": "Dungeons & Dragons: Long Rest Tavern gets a January 21 release date and free demo",
+      "summary": "Homo Ludens and Dotemu announced a January 21, 2027 launch at the December 3 showcase. A free demo is already available on Steam. Players manage an inn in Faerûn, prepare food and drinks, decorate rooms and balance staffing, supplies and finances. The demo can also generate a time-lapse GIF of the tavern's development.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Dungeons & Dragons: Long Rest Tavern",
+        "id": "dungeons-and-dragons-long-rest-tavern"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/2837690/view/684146439115244055",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2837690/b7091f5d930bc200586caac01f7fcc52034fcecc/header.jpg?t=1796328856",
+      "steamPages": [
+        {
+          "name": "Dungeons & Dragons: Long Rest Tavern",
+          "url": "https://store.steampowered.com/app/2837690/",
+          "releaseDate": "2027-01-21T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-04T08:57:22Z",
+      "featured": false
+    },
+    {
+      "id": "ready-or-not-fifth-gate-release-december-3-2026",
+      "headline": "Ready or Not launches The Fifth Gate expansion alongside free update 1.6",
+      "summary": "VOID Interactive released its fourth expansion on December 3. The paid DLC includes three missions and five cosmetics; multiplayer participants can access the new missions when the host owns the expansion. The accompanying free update introduces four new in-game weapons, non-verbal communication features, AI fixes and mission-editor improvements. The expansion is not included in the Digital Deluxe Edition.",
+      "categories": [
+        "Releases",
+        "Updates"
+      ],
+      "game": {
+        "name": "Ready or Not",
+        "id": "ready-or-not"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/1144200/view/717922801603839713",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
+      "steamPages": [
+        {
+          "name": "Ready or Not",
+          "url": "https://store.steampowered.com/app/1144200/",
+          "releaseDate": "2023-12-13T00:00:00Z"
+        },
+        {
+          "name": "Ready or Not: The Fifth Gate",
+          "url": "https://store.steampowered.com/app/5354180/",
+          "releaseDate": "2026-12-03T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-04T08:57:22Z",
+      "featured": false
+    }
+  ]
+}
