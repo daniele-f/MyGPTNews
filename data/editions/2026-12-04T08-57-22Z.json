@@ -2,7 +2,7 @@
   "id": "2026-12-04T08:57:22Z",
   "date": "2026-12-04",
   "publishedAt": "2026-12-04T08:57:22Z",
-  "updatedAt": "2026-12-04T14:02:19Z",
+  "updatedAt": "2026-12-04T19:00:31Z",
   "stories": [
     {
       "id": "prison-architect-2-spring-2027-release-window",
@@ -115,6 +115,60 @@
       "featured": false,
       "changeType": "new",
       "updatedAt": "2026-12-04T14:02:19Z"
+    },
+    {
+      "id": "gta-vi-pc-commercial-release-takedown-december-2026",
+      "headline": "Grand Theft Auto VI PC release referenced in Take-Two's legal notices",
+      "summary": "PC Gamer reported on December 3 that Take-Two's December 1 copyright takedown notices against unofficial console-to-PC projects refer to the company's own future commercial release. This is strong evidence of a planned PC version, but Rockstar has not formally announced its release date, PC specifications or storefronts. The official game website still lists PS5 and Xbox Series X/S only.",
+      "categories": [
+        "Announcements",
+        "Industry News"
+      ],
+      "game": {
+        "name": "Grand Theft Auto VI",
+        "id": "grand-theft-auto-vi",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ.jpg",
+      "publishedAt": "2026-12-04T19:00:31Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-04T19:00:31Z"
+    },
+    {
+      "id": "wow-forever-stamina-health-hotfix-december-2026",
+      "headline": "World of Warcraft: Forever raises player health in sweeping balance hotfix",
+      "summary": "Blizzard's December 1 hotfix increases health gained per point of Stamina above 20 from 10 to 15. The developer expects typical leveling characters to gain around 25% health and level-60 characters in dungeon or Honor gear around 35%. Food, bandages, healing potions and mana drinks receive 25% boosts, while outdoor enemies deal 20% more damage and enemies in level-50+ dungeons deal 10% more. The changes are intended in part to reduce the lethality of burst damage in PvP. [Official hotfix notes](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026)",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "World of Warcraft: Forever",
+        "id": "world-of-warcraft-forever",
+        "url": "https://worldofwarcraft.blizzard.com/en-us/forever/"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/9MviixFtL2uKjrGW4rRVsA.png",
+      "publishedAt": "2026-12-04T19:00:31Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-04T19:00:31Z"
+    },
+    {
+      "id": "halo-methodical-games-next-entry-december-2026",
+      "headline": "Activision appoints Methodical Games to develop the next Halo game",
+      "summary": "On December 3, Activision announced that Methodical Games will lead development of the next Halo title as a dedicated franchise studio. Based in Raleigh, North Carolina, the team includes developers with experience across Titanfall, Halo, Destiny and other major multiplayer franchises. The upcoming game's name, platforms and release window remain unannounced. [Official announcement](https://blog.activision.com/activision/2026/methodical-games-joins-activision-to-lead-development-of-the-next-halo)",
+      "categories": [
+        "Industry News",
+        "Announcements"
+      ],
+      "sourceUrl": "https://www.videogameschronicle.com/news/activision-reveals-new-studio-to-lead-next-halo-game/",
+      "imageUrl": "https://www.videogameschronicle.com/files/2026/12/Methodical-TOUT-320x180.jpg",
+      "publishedAt": "2026-12-04T19:00:31Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-04T19:00:31Z"
     }
   ]
 }
