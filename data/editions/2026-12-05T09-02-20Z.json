@@ -2,7 +2,7 @@
   "id": "2026-12-05T09:02:20Z",
   "date": "2026-12-05",
   "publishedAt": "2026-12-05T09:02:20Z",
-  "updatedAt": "2026-12-05T09:02:20Z",
+  "updatedAt": "2026-12-05T13:55:21Z",
   "stories": [
     {
       "id": "divinity-larian-most-wanted-december-2026",
@@ -70,6 +70,84 @@
           "releaseDate": "2026-12-05T00:00:00Z"
         }
       ]
+    },
+    {
+      "id": "dispatch-season-2-confirmed-december-2026",
+      "headline": "Dispatch confirms Season 2 with choices carrying over",
+      "summary": "AdHoc Studio announced the sequel on December 3 at its Dispatch: Night Shift event. Decisions made in the first season will influence the continuation, and Aaron Paul will return as Robert Robertson III. AdHoc remains both developer and publisher. Development is in its early stages; release timing, platforms and whether the sequel will be episodic have not been announced.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Dispatch",
+        "id": "dispatch"
+      },
+      "sourceUrl": "https://adhocstudio.com/news/dispatch-season-2-confirmed",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://adhoc-studios-website-assets.lon1.digitaloceanspaces.com/ea875b537a09867e8b8f91464f1630bc.png",
+      "steamPages": [
+        {
+          "name": "Dispatch",
+          "url": "https://store.steampowered.com/app/2592160/",
+          "releaseDate": "2025-10-22T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-05T13:55:21Z"
+    },
+    {
+      "id": "resident-evil-requiem-story-dlc-progress-december-2026",
+      "headline": "Resident Evil Requiem producer says story DLC development is progressing",
+      "summary": "Producer Masato Kumazawa told reporters following the PlayStation Partner Awards that development of the previously announced story expansion is going smoothly. Capcom has not revealed the expansion's plot or release date. The December 4 report is a progress update, not a new DLC announcement.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Resident Evil Requiem",
+        "id": "resident-evil-requiem"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+      "steamPages": [
+        {
+          "name": "Resident Evil Requiem",
+          "url": "https://store.steampowered.com/app/3764200/",
+          "releaseDate": "2026-02-26T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-05T13:55:21Z"
+    },
+    {
+      "id": "steam-november-2026-release-discoverability-alinea-analysis",
+      "headline": "83% of November Steam releases fell short of 10 concurrent players, analysis finds",
+      "summary": "Alinea Analytics counted 11,127 Steam releases in November, including demos and DLC as well as games. Only 1,925 reached at least 10 simultaneous players, according to a December 3 VGC report. The findings point to discoverability problems amid a growing volume of releases; they do not establish that all low-performing releases use AI or that low concurrency directly measures revenue.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.videogameschronicle.com/news/83-of-steam-games-released-last-month-failed-to-hit-10-concurrent-players-analysis-finds/",
+      "publishedAt": "2026-12-03T11:11:00Z",
+      "featured": false,
+      "imageUrl": "https://www.videogameschronicle.com/files/2021/01/Steam-a-320x180.jpg",
+      "changeType": "new",
+      "updatedAt": "2026-12-05T13:55:21Z"
+    },
+    {
+      "id": "wholesome-snack-game-awards-edition-december-5-2026",
+      "headline": "Wholesome Snack returns today with a showcase of cozy games",
+      "summary": "The Game Awards edition of Wholesome Snack is scheduled for December 5. The Wholesome Games showcase highlights upcoming cozy and uplifting indie games. The organizer has linked the official broadcast on its website, with individual game announcements still to come.",
+      "categories": [
+        "Deals & Events"
+      ],
+      "sourceUrl": "https://wholesomegames.com/",
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://wholesomegames.com/assets/videos/video01_thumbnail.jpg?v=067e07c8",
+      "changeType": "new",
+      "updatedAt": "2026-12-05T13:55:21Z"
     }
   ]
 }
