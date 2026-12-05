@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-05T09:02:20Z",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-05T09:02:20Z",
+  "updatedAt": "2026-12-05T09:02:20Z",
+  "stories": [
+    {
+      "id": "divinity-larian-most-wanted-december-2026",
+      "headline": "Divinity reveals expanded RPG systems and more dialogue than Baldur's Gate 3",
+      "summary": "Larian's upcoming RPG topped the PC Gaming Show: Most Wanted countdown on December 3. A developer documentary details a more reactive narrative, improved facial animation through in-house motion capture and a script with more dialogue than Baldur's Gate 3. Newcomers will not need to play earlier Divinity games. Larian is also working on a tabletop RPG set in the universe. No release date has been announced.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Divinity",
+        "id": "divinity",
+        "url": "https://divinity.com/"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/rpg/divinity-has-more-lines-of-dialogue-than-baldurs-gate-3-and-will-let-you-customise-your-lizard-character-s-genitals-so-its-no-surprise-its-topped-the-pc-gaming-show-most-wanted-list-for-2026/",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "featured": true
+    },
+    {
+      "id": "digging-a-hole-together-launch-december-4-2026",
+      "headline": "A Game About Digging A Hole™ Together launches with four-player co-op",
+      "summary": "Released December 4, the standalone digging simulation lets up to four players excavate a beach, sell recovered resources, improve their tools and hunt for buried treasure. It supports solo play, online co-op, cross-platform multiplayer and controller support.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "A Game About Digging A Hole™ Together",
+        "id": "a-game-about-digging-a-hole-together"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/4018610/A_Game_About_Digging_A_Hole_Together/",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4018610/5cdba8a2426b6ec9a84c834deeda41a59f2f1895/header.jpg?t=1796392573",
+      "steamPages": [
+        {
+          "name": "A Game About Digging A Hole™ Together",
+          "url": "https://store.steampowered.com/app/4018610/",
+          "releaseDate": "2026-12-04T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tiny-bookshop-arts-and-crafts-december-5-2026",
+      "headline": "Tiny Bookshop targets December 5 for its Arts and Crafts expansion",
+      "summary": "The cozy bookshop management game's DLC adds two locations, a primary school and an artists' quarter, more than 30 decorative items, 24 interchangeable wagon parts, new quests and a new pet. The expansion begins in the fifth in-game week and supports existing saves. Steam still lists it as awaiting release at the time of this check.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Tiny Bookshop",
+        "id": "tiny-bookshop"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/5060390/",
+      "publishedAt": "2026-12-05T09:02:20Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5060390/709846fb09d378e96d1c67ddce2c673a428cd8b5/header.jpg?t=1795447088",
+      "steamPages": [
+        {
+          "name": "Tiny Bookshop",
+          "url": "https://store.steampowered.com/app/2133760/",
+          "releaseDate": "2025-08-07T00:00:00Z"
+        },
+        {
+          "name": "Tiny Bookshop - Arts and Crafts",
+          "url": "https://store.steampowered.com/app/5060390/",
+          "releaseDate": "2026-12-05T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
