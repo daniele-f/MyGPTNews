@@ -2,7 +2,7 @@
   "id": "2026-12-05T09:02:20Z",
   "date": "2026-12-05",
   "publishedAt": "2026-12-05T09:02:20Z",
-  "updatedAt": "2026-12-05T13:55:21Z",
+  "updatedAt": "2026-12-05T19:00:30Z",
   "stories": [
     {
       "id": "divinity-larian-most-wanted-december-2026",
@@ -45,8 +45,8 @@
     },
     {
       "id": "tiny-bookshop-arts-and-crafts-december-5-2026",
-      "headline": "Tiny Bookshop targets December 5 for its Arts and Crafts expansion",
-      "summary": "The cozy bookshop management game's DLC adds two locations, a primary school and an artists' quarter, more than 30 decorative items, 24 interchangeable wagon parts, new quests and a new pet. The expansion begins in the fifth in-game week and supports existing saves. Steam still lists it as awaiting release at the time of this check.",
+      "headline": "Tiny Bookshop launches its Arts and Crafts expansion",
+      "summary": "The cozy bookshop management game's DLC is now available on Steam. It adds a primary school and an artists' quarter, more than 30 decorative items, 24 interchangeable wagon parts, new quests and a new pet. The expansion begins in the fifth in-game week and supports existing saves, although players who have finished the story are advised to start a new playthrough.",
       "categories": [
         "Updates"
       ],
@@ -57,7 +57,7 @@
       "sourceUrl": "https://store.steampowered.com/app/5060390/",
       "publishedAt": "2026-12-05T09:02:20Z",
       "featured": false,
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5060390/709846fb09d378e96d1c67ddce2c673a428cd8b5/header.jpg?t=1795447088",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5060390/709846fb09d378e96d1c67ddce2c673a428cd8b5/header.jpg?t=1796490398",
       "steamPages": [
         {
           "name": "Tiny Bookshop",
@@ -69,7 +69,9 @@
           "url": "https://store.steampowered.com/app/5060390/",
           "releaseDate": "2026-12-05T00:00:00Z"
         }
-      ]
+      ],
+      "changeType": "updated",
+      "updatedAt": "2026-12-05T19:00:30Z"
     },
     {
       "id": "dispatch-season-2-confirmed-december-2026",
@@ -137,17 +139,33 @@
     },
     {
       "id": "wholesome-snack-game-awards-edition-december-5-2026",
-      "headline": "Wholesome Snack returns today with a showcase of cozy games",
-      "summary": "The Game Awards edition of Wholesome Snack is scheduled for December 5. The Wholesome Games showcase highlights upcoming cozy and uplifting indie games. The organizer has linked the official broadcast on its website, with individual game announcements still to come.",
+      "headline": "Wholesome Snack showcases 28 cozy games, including new release dates",
+      "summary": "The December 5 Game Awards edition of Wholesome Snack featured 28 games with releases, demos and updates. Highlights include Sandcastle, a physics-based beach building sandbox launching December 15 with a demo available; Little Sheep Valley, a ranch-builder launching February 4, 2027 with an updated demo; and WATERFUL, an oasis-building puzzle game planned for 2027 with playtest sign-ups. The [full broadcast replay](https://www.youtube.com/watch?v=ZjszXAWjBTY) is available.",
       "categories": [
         "Deals & Events"
       ],
       "sourceUrl": "https://wholesomegames.com/",
       "publishedAt": "2026-12-05T00:00:00Z",
       "featured": false,
-      "imageUrl": "https://wholesomegames.com/assets/videos/video01_thumbnail.jpg?v=067e07c8",
-      "changeType": "new",
-      "updatedAt": "2026-12-05T13:55:21Z"
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/rBmEVvxqf6vrroNAQ6daXc.jpg",
+      "changeType": "updated",
+      "updatedAt": "2026-12-05T19:00:30Z",
+      "steamPages": [
+        {
+          "name": "Sandcastle",
+          "url": "https://store.steampowered.com/app/3216520/",
+          "releaseDate": "2026-12-15T00:00:00Z"
+        },
+        {
+          "name": "Little Sheep Valley – Cozy ranch-builder",
+          "url": "https://store.steampowered.com/app/4075740/",
+          "releaseDate": "2027-02-04T00:00:00Z"
+        },
+        {
+          "name": "WATERFUL: a tiny oasis builder",
+          "url": "https://store.steampowered.com/app/4414110/"
+        }
+      ]
     }
   ]
 }
