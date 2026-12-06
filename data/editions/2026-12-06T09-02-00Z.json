@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-06T09:02:00Z",
+  "date": "2026-12-06",
+  "publishedAt": "2026-12-06T09:02:00Z",
+  "updatedAt": "2026-12-06T09:02:00Z",
+  "stories": [
+    {
+      "id": "crusader-kings-iii-silk-silver-ai-writing-rewrite-december-2026",
+      "headline": "Crusader Kings III: Silk & Silver will receive rewritten events after AI writing controversy",
+      "summary": "Game director Alexander Oltner acknowledged on December 4 that he used AI for ideas and phrasing in some events for the expansion, then approved the text without the usual independent review. Paradox plans to rewrite the affected events and put the revisions through its full review process. The studio also intends to close the gap in its content approval procedure. No date for the rewrites has been announced.",
+      "categories": [
+        "Updates",
+        "Industry News"
+      ],
+      "game": {
+        "name": "Crusader Kings III: Silk & Silver",
+        "id": "crusader-kings-iii-silk-silver"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX.jpg",
+      "steamPages": [
+        {
+          "name": "Crusader Kings III",
+          "url": "https://store.steampowered.com/app/1158310/",
+          "releaseDate": "2020-09-01T00:00:00Z"
+        },
+        {
+          "name": "Crusader Kings III: Silk & Silver",
+          "url": "https://store.steampowered.com/app/4232910/",
+          "releaseDate": "2026-11-17T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "power-rangers-battle-for-the-grid-delisting-server-shutdown-december-2026",
+      "headline": "Power Rangers: Battle for the Grid will shut down online services on December 31",
+      "summary": "nWay announced on December 4 that the fighting game and its DLC would be removed from digital storefronts, with timing varying by platform. Online matchmaking, lobbies, crossplay and leaderboards are scheduled to end on December 31. Existing owners can retain purchased DLC, offline progress, local versus, arcade, story and training modes, and can redownload the game from their libraries. The Steam page still displayed purchase options when checked on December 6, so the final delisting time remains uncertain.",
+      "categories": [
+        "Industry News",
+        "Updates"
+      ],
+      "game": {
+        "name": "Power Rangers: Battle for the Grid",
+        "id": "power-rangers-battle-for-the-grid"
+      },
+      "sourceUrl": "https://battleforthegrid.com/blogs/news/an-update-on-power-rangers-battle-for-the-grid",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1110100/header.jpg?t=1621987614",
+      "steamPages": [
+        {
+          "name": "Power Rangers: Battle for the Grid",
+          "url": "https://store.steampowered.com/app/1110100/",
+          "releaseDate": "2019-09-24T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
