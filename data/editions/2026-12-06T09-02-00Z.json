@@ -2,7 +2,7 @@
   "id": "2026-12-06T09:02:00Z",
   "date": "2026-12-06",
   "publishedAt": "2026-12-06T09:02:00Z",
-  "updatedAt": "2026-12-06T13:57:47Z",
+  "updatedAt": "2026-12-06T18:58:41Z",
   "stories": [
     {
       "id": "crusader-kings-iii-silk-silver-ai-writing-rewrite-december-2026",
@@ -83,6 +83,51 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-06T13:57:47Z"
+    },
+    {
+      "id": "fortnite-infinite-first-person-battle-royale-december-2026",
+      "headline": "Fortnite Infinite launches with consecutive-match runs and first-person Battle Royale",
+      "summary": "Epic Games launched Fortnite Infinite on December 5. Winning a Battle Royale match now lets players enter an ongoing match with their previous loadout, beginning a run that can be paused between matches. Their arrival unlocks powerful Infinite Rarity weapons for everyone. The new Barrier Bay map can have multiple separate safe zones and winners. A limited-time first-person Zero Build mode offers a new way to play, while ranked matches retain the traditional perspective.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Fortnite",
+        "id": "fortnite",
+        "url": "https://www.fortnite.com/"
+      },
+      "sourceUrl": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize%3Dfit%3Aclip%2Cwidth%3A1920/quality%3Dvalue%3A80/cmxamlj9m0cbe07oiazkga7mm",
+      "changeType": "new",
+      "updatedAt": "2026-12-06T18:58:41Z"
+    },
+    {
+      "id": "tabletop-simulator-2-0-public-beta-ai-assets-response-december-2026",
+      "headline": "Tabletop Simulator 2.0 enters public beta as developer denies AI-generated assets",
+      "summary": "Berserk Games has opened the public beta for its major 2.0 overhaul, featuring a redesigned customizable interface, a new object editor, support for 16 players, improved VR and refreshed physics. After community concerns about AI usage, creator Jason Henry stated on December 5 that the game contains no AI-generated assets. The update does support connecting external AI assistants for modding via CLI and MCP; this is distinct from the developer's claim about its own assets. Players can opt into the public beta via Steam's Game Version & Betas settings. A final release date has not been announced.",
+      "categories": [
+        "Updates",
+        "Industry News"
+      ],
+      "game": {
+        "name": "Tabletop Simulator",
+        "id": "tabletop-simulator"
+      },
+      "sourceUrl": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+      "publishedAt": "2026-12-06T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX.jpg",
+      "steamPages": [
+        {
+          "name": "Tabletop Simulator",
+          "url": "https://store.steampowered.com/app/286160/",
+          "releaseDate": "2015-06-05T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-06T18:58:41Z"
     }
   ]
 }
