@@ -2,14 +2,15 @@
   "id": "2026-12-07T13:55:20Z",
   "date": "2026-12-07",
   "publishedAt": "2026-12-07T13:55:20Z",
-  "updatedAt": "2026-12-07T13:55:20Z",
+  "updatedAt": "2026-12-07T19:02:01Z",
   "stories": [
     {
       "id": "trollheim-gnomes-early-access-2026-12-07",
-      "headline": "TROLLHEIM: GNOMES is scheduled to enter Early Access today",
-      "summary": "Trollheim and Off-leash Interactive have announced a December 7 Early Access release for their Nordic folklore-inspired survival crafting adventure. Players explore a forest, gather resources, build treetop homes and encounter mythical beings, either alone or with up to seven friends. A free demo is available, but its progress does not transfer to Early Access. The Steam store was still showing the game as upcoming when checked.",
+      "headline": "TROLLHEIM: GNOMES launches in Early Access with a 20% introductory discount",
+      "summary": "Trollheim and Off-leash Interactive have released their Nordic folklore-inspired survival crafting adventure in Early Access on December 7. Players explore a forest, gather resources, build treetop homes and encounter mythical beings, alone or with up to seven friends. A free demo is available, but its progress does not transfer to Early Access. The developers expect Early Access to last 12–18 months. Steam showed a <b>20% introductory discount through December 21</b> when checked on December 7.",
       "categories": [
-        "Releases"
+        "Releases",
+        "Deals & Events"
       ],
       "game": {
         "name": "TROLLHEIM: GNOMES",
@@ -18,14 +19,16 @@
       "sourceUrl": "https://store.steampowered.com/news/app/4139890/view/680768739393667809",
       "publishedAt": "2026-12-03T22:00:00Z",
       "featured": true,
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4139890/1a3cb05936972ba2b742397dc9c3b4fa07eee51d/header.jpg?t=1796403083",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4139890/b80fdc41bbafc01d03602f612dcbcde71f56525b/header_alt_assets_2.jpg?t=1796652202",
       "steamPages": [
         {
           "name": "TROLLHEIM: GNOMES",
           "url": "https://store.steampowered.com/app/4139890/",
           "releaseDate": "2026-12-07T00:00:00Z"
         }
-      ]
+      ],
+      "changeType": "updated",
+      "updatedAt": "2026-12-07T19:02:01Z"
     },
     {
       "id": "the-regreening-launch-2026-12-05",
