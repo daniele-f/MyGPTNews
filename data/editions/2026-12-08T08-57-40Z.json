@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-08T08:57:40Z",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-08T08:57:40Z",
+  "updatedAt": "2026-12-08T08:57:40Z",
+  "stories": [
+    {
+      "id": "blizzcon-2028-dates-blizzard-showcase-2027",
+      "headline": "BlizzCon skips 2027 and returns on November 18–19, 2028",
+      "summary": "Blizzard has confirmed its next convention for November 18–19, 2028, at the Anaheim Convention Center. In the first half of 2027, developer-led Blizzard Showcase presentations will instead share game news and upcoming content. Exact dates for those presentations have not been announced. The year-end announcement also looks back at BlizzCon 2026 and player milestones across Blizzard's franchises.",
+      "categories": [
+        "Announcements",
+        "Deals & Events"
+      ],
+      "sourceUrl": "https://news.blizzard.com/en-gb/article/24315747/celebrating-2026-thank-you-for-an-incredible-year",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://bnetcmsus-a.akamaihd.net/cms/gallery/NFME7FALK3GP1796249399672.jpg"
+    },
+    {
+      "id": "star-wars-galactic-racer-speed-legends-2026-12-07",
+      "headline": "Star Wars: Galactic Racer adds free Speed Legends content and private lobbies",
+      "summary": "The December 7 update adds playable podracers Mawhonic and Clegg Holdfast, eight single-player scenarios, private multiplayer parties for up to six players, input rebinding and 25 multiplayer ranks. The base game was also discounted by 20% on Steam when checked on December 8, with the promotion scheduled to end December 9 at 19:00.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "STAR WARS: Galactic Racer™",
+        "id": "star-wars-galactic-racer",
+        "headlineName": "Star Wars: Galactic Racer"
+      },
+      "sourceUrl": "https://www.videogameschronicle.com/news/star-wars-galactic-racer-gets-free-speed-legends-update-adding-new-racers-scenarios-and-private-lobbies/",
+      "publishedAt": "2026-12-07T10:27:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4078430/e1017a02f2a3747c9059d255136fa1331e189b16/header_alt_assets_0.jpg?t=1796644697",
+      "steamPages": [
+        {
+          "name": "STAR WARS: Galactic Racer™",
+          "url": "https://store.steampowered.com/app/4078430/",
+          "releaseDate": "2026-10-06T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "guns-of-eschaton-launch-2026-12-07",
+      "headline": "Guns of Eschaton is available on Steam with a 10% launch discount",
+      "summary": "Eschatology Entertainment's first-person soulslike takes place in a supernatural, devastated Wild West. The game supports solo and online co-op progression, as well as online PvP, and features tactical combat and character builds. Steam lists the release date as December 7 and displayed a 10% introductory offer through December 21 when checked on December 8. A demo is available.",
+      "categories": [
+        "Releases",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Guns of Eschaton",
+        "id": "guns-of-eschaton"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/3734220/Guns_of_Eschaton/",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796687988",
+      "steamPages": [
+        {
+          "name": "Guns of Eschaton",
+          "url": "https://store.steampowered.com/app/3734220/",
+          "releaseDate": "2026-12-07T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "dont-fret-release-2026-12-08",
+      "headline": "Don't Fret is scheduled to launch today",
+      "summary": "Scary Kid Studios' first-person horror adventure puts players in the role of a living guitar trapped inside a sinister music school. Musical puzzles, noise-based distractions and stealth help players uncover the school's secrets. The developer announced a December 8 release at 19:00, and Steam still listed the game as unreleased when checked this morning. A demo is available.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Don't Fret",
+        "id": "dont-fret"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/2716830/Dont_Fret/",
+      "publishedAt": "2026-12-08T08:57:40Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2716830/4e7219a9e7033d739b1a0dd750463e05b1bb04fb/header.jpg?t=1796697545",
+      "steamPages": [
+        {
+          "name": "Don't Fret",
+          "url": "https://store.steampowered.com/app/2716830/",
+          "releaseDate": "2026-12-08T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
