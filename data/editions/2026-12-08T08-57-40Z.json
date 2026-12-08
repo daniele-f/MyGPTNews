@@ -2,7 +2,7 @@
   "id": "2026-12-08T08:57:40Z",
   "date": "2026-12-08",
   "publishedAt": "2026-12-08T08:57:40Z",
-  "updatedAt": "2026-12-08T08:57:40Z",
+  "updatedAt": "2026-12-08T14:01:33Z",
   "stories": [
     {
       "id": "blizzcon-2028-dates-blizzard-showcase-2027",
@@ -88,6 +88,58 @@
           "releaseDate": "2026-12-08T00:00:00Z"
         }
       ]
+    },
+    {
+      "id": "hell-let-loose-vietnam-update-2-0-launch",
+      "headline": "Hell Let Loose: Vietnam launches Update 2.0 with Khe Sanh and dynamic weather",
+      "summary": "The December 7 update introduces the Khe Sanh battlefield, a new Assault experience with monsoon weather, ANZAC forces, seven additional weapons, party chat, quick deployment and improvements to healing and tunnels. The base game showed a 20% Steam discount through December 17 when checked on December 8.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Hell Let Loose: Vietnam",
+        "id": "hell-let-loose-vietnam"
+      },
+      "sourceUrl": "https://www.hellletloose.com/blog/hllv-update-2",
+      "publishedAt": "2026-12-07T11:12:21Z",
+      "featured": false,
+      "imageUrl": "https://26630753.fs1.hubspotusercontent-eu1.net/hubfs/26630753/Hell%20Let%20Loose%20Vietnam/2.0/Def%20Brief%20website%20HLLV-3.png",
+      "steamPages": [
+        {
+          "name": "Hell Let Loose: Vietnam",
+          "url": "https://store.steampowered.com/app/3079210/",
+          "releaseDate": "2026-08-13T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-08T14:01:33Z"
+    },
+    {
+      "id": "war-thunder-forum-closure-2026-12-07",
+      "headline": "War Thunder will close its official forum and delete its archive",
+      "summary": "Gaijin announced that the forum will become read-only on December 28, 2026, and be removed after February 8, 2027, including posts, comments and messages. Player accounts, progress and in-game items are unaffected. The developer is moving discussions to Discord and advises players to save anything they want to keep. Redeeming the code FORUM before closure grants a commemorative decal and title.",
+      "categories": [
+        "Industry News",
+        "Announcements"
+      ],
+      "game": {
+        "name": "War Thunder",
+        "id": "war-thunder"
+      },
+      "sourceUrl": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://staticfiles.warthunder.com/upload/image/0_2026/12_December/Forum/forum_2aad712fc9d8ccdfd9b483820f66c4ed.jpg",
+      "steamPages": [
+        {
+          "name": "War Thunder",
+          "url": "https://store.steampowered.com/app/236390/",
+          "releaseDate": "2013-08-15T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-08T14:01:33Z"
     }
   ]
 }
