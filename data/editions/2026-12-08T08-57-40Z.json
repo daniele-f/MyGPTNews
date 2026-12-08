@@ -2,7 +2,7 @@
   "id": "2026-12-08T08:57:40Z",
   "date": "2026-12-08",
   "publishedAt": "2026-12-08T08:57:40Z",
-  "updatedAt": "2026-12-08T14:01:33Z",
+  "updatedAt": "2026-12-08T19:02:54Z",
   "stories": [
     {
       "id": "blizzcon-2028-dates-blizzard-showcase-2027",
@@ -68,10 +68,11 @@
     },
     {
       "id": "dont-fret-release-2026-12-08",
-      "headline": "Don't Fret is scheduled to launch today",
-      "summary": "Scary Kid Studios' first-person horror adventure puts players in the role of a living guitar trapped inside a sinister music school. Musical puzzles, noise-based distractions and stealth help players uncover the school's secrets. The developer announced a December 8 release at 19:00, and Steam still listed the game as unreleased when checked this morning. A demo is available.",
+      "headline": "Don't Fret launches with a 20% introductory discount",
+      "summary": "Scary Kid Studios' first-person horror adventure puts players in the role of a living guitar trapped inside a sinister music school. Musical puzzles, noise-based distractions and stealth help players uncover the school's secrets. Steam confirms the game launched on December 8 and displayed a 20% introductory discount through December 22 when checked that evening. A free demo remains available.",
       "categories": [
-        "Releases"
+        "Releases",
+        "Deals & Events"
       ],
       "game": {
         "name": "Don't Fret",
@@ -80,14 +81,16 @@
       "sourceUrl": "https://store.steampowered.com/app/2716830/Dont_Fret/",
       "publishedAt": "2026-12-08T08:57:40Z",
       "featured": false,
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2716830/4e7219a9e7033d739b1a0dd750463e05b1bb04fb/header.jpg?t=1796697545",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2716830/4e7219a9e7033d739b1a0dd750463e05b1bb04fb/header.jpg?t=1796753503",
       "steamPages": [
         {
           "name": "Don't Fret",
           "url": "https://store.steampowered.com/app/2716830/",
           "releaseDate": "2026-12-08T00:00:00Z"
         }
-      ]
+      ],
+      "changeType": "updated",
+      "updatedAt": "2026-12-08T19:02:54Z"
     },
     {
       "id": "hell-let-loose-vietnam-update-2-0-launch",
