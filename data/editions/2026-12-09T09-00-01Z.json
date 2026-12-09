@@ -2,7 +2,7 @@
   "id": "2026-12-09T09:00:01Z",
   "date": "2026-12-09",
   "publishedAt": "2026-12-09T09:00:01Z",
-  "updatedAt": "2026-12-09T14:01:31Z",
+  "updatedAt": "2026-12-09T19:01:25Z",
   "stories": [
     {
       "id": "guild-wars-2-hall-of-monuments-guild-wars-3-rewards-december-2026",
@@ -87,8 +87,8 @@
     },
     {
       "id": "professor-layton-new-world-of-steam-december-9-2026-release",
-      "headline": "Professor Layton and the New World of Steam is scheduled to launch today",
-      "summary": "LEVEL5's puzzle adventure is scheduled to arrive on Steam on December 9. Layton and Luke investigate a mystery in Steam Bison, an American town shaped by advances in steam technology. QuizKnock designed the largest puzzle collection in the series, with additional daily puzzles planned for more than a year after launch. Steam still listed the game as upcoming when checked this morning.",
+      "headline": "Professor Layton and the New World of Steam is now available",
+      "summary": "LEVEL5's puzzle adventure launched on Steam on December 9. Layton and Luke investigate a mystery in Steam Bison, an American town shaped by advances in steam technology. QuizKnock designed the largest puzzle collection in the series, with additional daily puzzles planned for more than a year after launch. Steam now lists the game as released and available to purchase.",
       "categories": [
         "Releases"
       ],
@@ -99,14 +99,16 @@
       "sourceUrl": "https://store.steampowered.com/app/3384600/",
       "publishedAt": "2026-12-09T00:00:00Z",
       "featured": false,
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3384600/7ca8815e48a947c0b2890a56fb115f03d1cf02c9/header.jpg?t=1796208543",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3384600/7ca8815e48a947c0b2890a56fb115f03d1cf02c9/header.jpg?t=1796829310",
       "steamPages": [
         {
           "name": "Professor Layton and the New World of Steam",
           "url": "https://store.steampowered.com/app/3384600/",
           "releaseDate": "2026-12-09T00:00:00Z"
         }
-      ]
+      ],
+      "changeType": "updated",
+      "updatedAt": "2026-12-09T19:01:25Z"
     },
     {
       "id": "cyberpunk-2077-patch-2-51-december-2026",
@@ -133,6 +135,25 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-09T14:01:31Z"
+    },
+    {
+      "id": "wow-forever-crafting-reputation-hotfix-december-2026",
+      "headline": "World of Warcraft: Forever reworks crafting reputation and boosts pet health",
+      "summary": "Blizzard's December 8 hotfix reduces material costs for many reputation recipes and increases rewards from Craftsman's Writs, which are now one-time quests. Two new quests award a combined 7,000 reputation with the Azeroth Commerce Authority. Hunter and Warlock pets gain 25% more base health and health scaling, while their auto-attack damage is reduced by 20% to correct an earlier bug. [Official hotfix notes](https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026)",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "World of Warcraft: Forever",
+        "id": "world-of-warcraft-forever",
+        "url": "https://worldofwarcraft.blizzard.com/en-us/forever/"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/X3sGbSyKzBsWnDpLiW576C.png",
+      "changeType": "new",
+      "updatedAt": "2026-12-09T19:01:25Z"
     }
   ]
 }
