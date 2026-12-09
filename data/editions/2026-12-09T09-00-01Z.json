@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-09T09:00:01Z",
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-09T09:00:01Z",
+  "updatedAt": "2026-12-09T09:00:01Z",
+  "stories": [
+    {
+      "id": "guild-wars-2-hall-of-monuments-guild-wars-3-rewards-december-2026",
+      "headline": "Guild Wars 2 now lets players earn cosmetic rewards for Guild Wars 3",
+      "summary": "ArenaNet launched the permanent Hall of Monuments on December 8. Players can track achievements in Fundamentals, PvP and World vs. World to earn cosmetics for Guild Wars 2 and its upcoming sequel. Some achievements count past progress. Seven more achievement categories are planned over the next year, beginning with Central Tyria in February 2027, alongside a reworked Zhaitan encounter. The Wintersday festival also runs until January 5.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Guild Wars 2",
+        "id": "guild-wars-2"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/9iU3Q8cggPVZjhpxu34Nz4.jpg",
+      "steamPages": [
+        {
+          "name": "Guild Wars 2",
+          "url": "https://store.steampowered.com/app/1284210/",
+          "releaseDate": "2022-08-23T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "arkheron-bonfire-studios-closure-december-31-2026",
+      "headline": "Arkheron servers will close on December 31 as Bonfire Studios shuts down",
+      "summary": "Bonfire Studios announced on December 8 that its Early Access launch failed to attract enough players and revenue to sustain development. The studio intends to refund all game and additional-content purchases, with refund procedures still being arranged. All modes are playable free through the Friend Pass until the shutdown. A final update is planned for December 9, adding two playable Eternals, Derus and Horizon.",
+      "categories": [
+        "Industry News",
+        "Updates"
+      ],
+      "game": {
+        "name": "Arkheron",
+        "id": "arkheron"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/3333850/view/699909037811043081",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg?t=1796697311",
+      "steamPages": [
+        {
+          "name": "Arkheron",
+          "url": "https://store.steampowered.com/app/3333850/",
+          "releaseDate": "2026-11-27T00:00:00Z"
+        }
+      ],
+      "relatedArticleIds": [
+        "arkheron-early-access-friend-pass-november-27-2026"
+      ]
+    },
+    {
+      "id": "rogue-trader-processional-of-the-damned-release-december-2026",
+      "headline": "Warhammer 40,000: Rogue Trader releases its final story expansion",
+      "summary": "Processional of the Damned arrived on December 8, sending players into an unsettling graveyard of lost starships. The fourth story expansion introduces Stella, a new companion, and the Zealot archetype, alongside new equipment and encounters. The base game was listed at 75% off on Steam when checked on December 9, with the promotion scheduled to end December 17.",
+      "categories": [
+        "Updates",
+        "Releases",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Warhammer 40,000: Rogue Trader",
+        "id": "warhammer-40000-rogue-trader"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/2186680/view/697657238000504132",
+      "publishedAt": "2026-12-08T15:06:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5247570/5f9cf9c5b7dca9291c040278d07ded637733e1e2/header.jpg?t=1796804670",
+      "steamPages": [
+        {
+          "name": "Warhammer 40,000: Rogue Trader",
+          "url": "https://store.steampowered.com/app/2186680/",
+          "releaseDate": "2023-12-07T00:00:00Z"
+        },
+        {
+          "name": "Warhammer 40,000: Rogue Trader - Processional of the Damned",
+          "url": "https://store.steampowered.com/app/5247570/",
+          "releaseDate": "2026-12-08T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "professor-layton-new-world-of-steam-december-9-2026-release",
+      "headline": "Professor Layton and the New World of Steam is scheduled to launch today",
+      "summary": "LEVEL5's puzzle adventure is scheduled to arrive on Steam on December 9. Layton and Luke investigate a mystery in Steam Bison, an American town shaped by advances in steam technology. QuizKnock designed the largest puzzle collection in the series, with additional daily puzzles planned for more than a year after launch. Steam still listed the game as upcoming when checked this morning.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Professor Layton and the New World of Steam",
+        "id": "professor-layton-and-the-new-world-of-steam"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/3384600/",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3384600/7ca8815e48a947c0b2890a56fb115f03d1cf02c9/header.jpg?t=1796208543",
+      "steamPages": [
+        {
+          "name": "Professor Layton and the New World of Steam",
+          "url": "https://store.steampowered.com/app/3384600/",
+          "releaseDate": "2026-12-09T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
