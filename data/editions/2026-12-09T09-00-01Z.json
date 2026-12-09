@@ -2,7 +2,7 @@
   "id": "2026-12-09T09:00:01Z",
   "date": "2026-12-09",
   "publishedAt": "2026-12-09T09:00:01Z",
-  "updatedAt": "2026-12-09T09:00:01Z",
+  "updatedAt": "2026-12-09T14:01:31Z",
   "stories": [
     {
       "id": "guild-wars-2-hall-of-monuments-guild-wars-3-rewards-december-2026",
@@ -107,6 +107,32 @@
           "releaseDate": "2026-12-09T00:00:00Z"
         }
       ]
+    },
+    {
+      "id": "cyberpunk-2077-patch-2-51-december-2026",
+      "headline": "Cyberpunk 2077 patch 2.51 expands cross-platform mod support",
+      "summary": "CD Projekt RED released patch 2.51 on December 8, adding over 70 mods and addressing mod installation, removal and save compatibility issues. The update also rebalances dual-wielded weapons, fixes quest progression bugs, improves HDR calibration and addresses PC-specific rendering issues. Steam advertised a 70% discount on the base game when checked on December 9.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Cyberpunk 2077",
+        "id": "cyberpunk-2077"
+      },
+      "sourceUrl": "https://www.cyberpunk.net/en/news/52183/patch-2-51-hits-cyberpunk-2077-across-all-platforms",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://common.cdn.cdpr.app/news/8710a3457b68c2834dbf6d7ff435ef50_q90_1280x720.png",
+      "steamPages": [
+        {
+          "name": "Cyberpunk 2077",
+          "url": "https://store.steampowered.com/app/1091500/",
+          "releaseDate": "2020-12-09T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-09T14:01:31Z"
     }
   ]
 }
