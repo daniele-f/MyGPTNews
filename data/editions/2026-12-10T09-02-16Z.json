@@ -2,7 +2,7 @@
   "id": "2026-12-10T09:02:16Z",
   "date": "2026-12-10",
   "publishedAt": "2026-12-10T09:02:16Z",
-  "updatedAt": "2026-12-10T09:02:16Z",
+  "updatedAt": "2026-12-10T14:03:07Z",
   "stories": [
     {
       "id": "game-awards-2026-livestream-december-10",
@@ -98,6 +98,70 @@
           "releaseDate": "2026-12-09T00:00:00Z"
         }
       ]
+    },
+    {
+      "id": "twin-peaks-the-game-announcement-december-9-2026",
+      "headline": "Twin Peaks: The Game brings retro detective horror to PC and consoles",
+      "summary": "Revealed at Day of the Devs on December 9, the licensed adventure follows Agent Dale Cooper between the second and third seasons of the television series. It combines crime-scene investigation, suspect interviews, puzzles and survival horror with PS1-inspired visuals. PC, PS5, Xbox Series X/S and Switch 2 versions are planned; no release date has been announced.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Twin Peaks: The Game",
+        "id": "twin-peaks-the-game"
+      },
+      "sourceUrl": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/",
+      "publishedAt": "2026-12-09T17:18:00Z",
+      "featured": false,
+      "imageUrl": "https://www.videogameschronicle.com/files/2026/12/twin-peaks-the-game-320x180.jpg",
+      "steamPages": [
+        {
+          "name": "Twin Peaks: The Game",
+          "url": "https://store.steampowered.com/app/3886550/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-10T14:03:07Z"
+    },
+    {
+      "id": "archeage-chronicles-first-major-update-december-10-2026",
+      "headline": "ArcheAge Chronicles gets its first major Early Access update",
+      "summary": "The December 10 update adds the four-player Karshid raid, new crafting recipes and equipment, female Warrior characters, appearance editing and shareable customization codes. Account storage and shared housing facilities make it easier to manage multiple characters on the same server. Christmas quests are also available in Seaglass Harbor.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "ArcheAge Chronicles",
+        "id": "archeage-chronicles"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/3218230/view/667258574082146503",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218230/header.jpg?t=1796200369",
+      "steamPages": [
+        {
+          "name": "ArcheAge Chronicles",
+          "url": "https://store.steampowered.com/app/3218230/",
+          "releaseDate": "2026-11-03T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-10T14:03:07Z"
+    },
+    {
+      "id": "sony-playstation-disc-order-deadline-december-2027",
+      "headline": "Sony sets December 2027 deadline for ordering new PlayStation game discs",
+      "summary": "VGC reports that Sony has told publishers to submit final orders for new PS4 and PS5 game discs by December 1, 2027, with code and artwork approval recommended by November 22. Existing physical titles can still be reordered after the deadline, and discs ordered in time may be released later. The move is part of Sony's previously announced phase-out of physical releases for new games.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.videogameschronicle.com/news/sony-gives-game-publishers-their-final-deadline-date-for-ordering-new-playstation-game-discs/",
+      "publishedAt": "2026-12-09T10:11:00Z",
+      "featured": false,
+      "imageUrl": "https://www.videogameschronicle.com/files/2026/07/does-disc-of-a-game-take-up-less-space-than-its-digital-v0-b1diq4na4spa1-320x180.webp",
+      "changeType": "new",
+      "updatedAt": "2026-12-10T14:03:07Z"
     }
   ]
 }
