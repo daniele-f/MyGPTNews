@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-10T09:02:16Z",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-10T09:02:16Z",
+  "updatedAt": "2026-12-10T09:02:16Z",
+  "stories": [
+    {
+      "id": "game-awards-2026-livestream-december-10",
+      "headline": "The Game Awards 2026 streams live overnight",
+      "summary": "The annual awards and world premiere showcase begins at <b>01:30 on December 11</b>. Expect awards, new game trailers, musical performances and guest appearances. The event is free to watch on its official website, YouTube and Twitch.",
+      "categories": [
+        "Announcements",
+        "Deals & Events"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/d3GDWQw79MfNTGgYBGiFA9.jpg"
+    },
+    {
+      "id": "valve-wolfire-antitrust-jury-trial-may-2027",
+      "headline": "Valve's Steam antitrust lawsuit is scheduled for jury trial in May 2027",
+      "summary": "The class-action case initiated by Wolfire Games in April 2021 is scheduled to go before a jury on May 17, 2027, with a trial expected to last three weeks. The plaintiffs allege that Valve abuses its position in PC game distribution through Steam. The case became a class action in 2024; the allegations have not been adjudicated at trial.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/KoswZZmqCzxjxs2RmESmDa.jpg"
+    },
+    {
+      "id": "citystate-metropolis-early-access-december-10-2026",
+      "headline": "Citystate Metropolis enters Early Access today",
+      "summary": "The city-building simulation is scheduled to launch on December 10 with flexible zoning, customizable buildings, curved roads, a terrain editor with dynamic water, economic simulation and modding tools. Railways, subways, airports and several other transport features are planned for later updates. The developer expects Early Access to last approximately 18 months.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Citystate Metropolis",
+        "id": "citystate-metropolis"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/2828020/view/684145170657051127",
+      "publishedAt": "2026-11-18T17:31:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg?t=1796869737",
+      "steamPages": [
+        {
+          "name": "Citystate Metropolis",
+          "url": "https://store.steampowered.com/app/2828020/",
+          "releaseDate": "2026-12-10T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "meltdown-crew-release-december-10-2026",
+      "headline": "Meltdown Crew brings chaotic six-player co-op to Steam today",
+      "summary": "The physics-based cooperative game is scheduled to launch on December 10. Up to six players operate a fictional nuclear power plant, respond to equipment failures and communicate through proximity voice chat and in-game telephones. The game also supports solo play.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Meltdown Crew",
+        "id": "meltdown-crew"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/4824220/",
+      "publishedAt": "2026-12-10T09:02:16Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4824220/be20def0e7a94da0b6b512ed76841153554de996/header.jpg?t=1796826891",
+      "steamPages": [
+        {
+          "name": "Meltdown Crew",
+          "url": "https://store.steampowered.com/app/4824220/",
+          "releaseDate": "2026-12-10T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "torii-beyond-the-gates-early-access-december-9-2026",
+      "headline": "Torii: Beyond The Gates launches in Early Access",
+      "summary": "The hand-drawn action Metroidvania launched December 9. Its initial version includes four interconnected gates, more than 20 boss encounters and a talent system, with approximately ten hours of content according to the developer. The introductory Steam discount is <b>25% until December 16</b>.",
+      "categories": [
+        "Releases",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Torii: Beyond The Gates",
+        "id": "torii-beyond-the-gates"
+      },
+      "sourceUrl": "https://store.steampowered.com/app/3933180/",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3933180/72b1e228a2dc09154a5b564b309df25e03c5e718/header.jpg?t=1796886017",
+      "steamPages": [
+        {
+          "name": "Torii: Beyond The Gates",
+          "url": "https://store.steampowered.com/app/3933180/",
+          "releaseDate": "2026-12-09T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
