@@ -1,36 +1,57 @@
 import '../styles.css';
 import { bindStoryShare } from './story-share';
+import { changesSince, dayVersion, openingIndex, refreshDay, watchFeed } from './feed-refresh';
 import { loadJson } from './data';
 import { articleRoute } from './routes';
 import { dailyDates, dailyStories } from './daily-feed';
-import { calendarMonthView, homeView, stageView } from './home-view';
+import { calendarMonthView, homeView, stageView, railView, storyProgressView, dayNavigationView } from './home-view';
 import { dismissSwipeHint, markRead, rememberSelectedStory, selectedStoryForDay, swipeHintDismissed } from './state';
 import { resolveDayRoute } from './day-route';
-import { bindStorySwipe, initialStoryIndex, isEditableTarget, storyDirectionForKey, storyNavigationTarget, storyStageScrollAmountForKey, type StoryDirection } from './story-navigation';
+import { bindStorySwipe, isEditableTarget, storyDirectionForKey, storyNavigationTarget, storyStageScrollAmountForKey, type StoryDirection } from './story-navigation';
 import { developmentFixtures } from './dev-fixtures';
 
 const app = document.querySelector('#app') as HTMLElement;
 const currentBrusselsDay = () => new Intl.DateTimeFormat('en-CA', { timeZone:'Europe/Brussels', year:'numeric', month:'2-digit', day:'2-digit' }).format(new Date());
 
 try {
+  const fresh = (path: string) => loadJson(path, { cache: 'no-cache', signal: AbortSignal.timeout(20000) });
   const today = currentBrusselsDay();
   const fixtures = import.meta.env.DEV ? developmentFixtures(today) : null;
-  const archive: any = fixtures ? fixtures.archive : await loadJson('data/archive.json');
+  const archive: any = fixtures ? fixtures.archive : await fresh('data/archive.json');
   if (!archive.editions.length) throw Error('No gaming editions have been published yet.');
   const route = articleRoute();
   const selectedDate = resolveDayRoute(location.search, archive.editions);
   if (!selectedDate) throw Error('That edition is unavailable.');
-  const dayMetas = archive.editions.filter((edition: any) => edition.date === selectedDate);
+  let dayMetas = archive.editions.filter((edition: any) => edition.date === selectedDate);
   const meta = route ? archive.editions.find((edition: any) => edition.id === route.edition) : dayMetas[0];
   if (!meta) throw Error('That edition is unavailable.');
-  const editions = fixtures?.editions || new Map<string, any>(await Promise.all(dayMetas.map(async (dayMeta: any): Promise<[string, any]> => [dayMeta.id, await loadJson(dayMeta.path)])));
-  const stories = dailyStories(dayMetas, editions, selectedDate);
-  const availableDates = dailyDates(archive.editions);
+  let editions = fixtures?.editions || new Map<string, any>(await Promise.all(dayMetas.map(async (dayMeta: any): Promise<[string, any]> => [dayMeta.id, await fresh(dayMeta.path)])));
+  let stories = dailyStories(dayMetas, editions, selectedDate);
+  let availableDates = dailyDates(archive.editions);
   const routeStory = route && stories.find((story: any) => story.id === route.article && story.editionId === route.edition);
-  // An explicit date selection always starts at the first story, not the last story viewed that day.
-  const isDateNavigation = !route && new URLSearchParams(location.search).has('date');
-  let selectedIndex = isDateNavigation ? 0 : initialStoryIndex(stories, routeStory?.id || selectedStoryForDay(selectedDate));
+  const navigation = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
+  const isDateNavigation = !route && new URLSearchParams(location.search).has('date') && navigation?.type === 'navigate';
+  const saved = selectedStoryForDay(selectedDate, dayVersion(dayMetas));
+  let selectedIndex = openingIndex(stories, routeStory?.id, isDateNavigation, saved);
+  let acknowledged = stories;
+  const notice = document.createElement('button');
+  notice.className = 'feed-update';
+  notice.type = 'button';
+  notice.hidden = true;
+  let missingStory = false;
+  let noticeDate = selectedDate;
+  const remember = () => {
+    if (!stories[selectedIndex]) return;
+    markRead(stories[selectedIndex].id);
+    rememberSelectedStory(selectedDate, stories[selectedIndex].id, dayVersion(dayMetas));
+    if (selectedIndex === 0 && !missingStory) {
+      acknowledged = stories;
+      if (noticeDate === selectedDate) notice.hidden = true;
+    }
+  };
   app.innerHTML = homeView(stories, meta.id, meta.updatedAt, availableDates, selectedDate, today, selectedIndex);
+  app.append(notice);
+  remember();
   const shareDialog = bindStoryShare(app);
   const mobile = window.matchMedia('(max-width: 800px)');
   // Date links load a new document. Restore the story-stage position after rendering,
@@ -56,7 +77,7 @@ try {
         .then(() => { swipeHint.hidden = true; });
     });
   }
-  const progress = app.querySelector<HTMLElement>('[data-story-progress]');
+  let progress = app.querySelector<HTMLElement>('[data-story-progress]');
   const progressStage = app.querySelector<HTMLElement>('[data-story-stage]');
   let progressHideTimer: number | undefined;
   const revealProgress = () => {
@@ -90,7 +111,7 @@ try {
     }
     revealProgress();
   };
-  progress?.addEventListener('click', event => {
+  app.addEventListener('click', event => {
     const button = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-progress-index]');
     if (!button) return;
     const index = Number(button.dataset.progressIndex);
@@ -112,12 +133,11 @@ try {
   const activate = (index: number, direction: StoryDirection | 'direct' = 'direct', focusDirection?: StoryDirection) => {
     const story = stories[index];
     if (!story) return;
-    markRead(story.id);
-    rememberSelectedStory(selectedDate, story.id);
     const stage = app.querySelector('[data-story-stage]') as HTMLElement;
     if (!stage) return;
     const storyChanged = index !== selectedIndex;
     selectedIndex = index;
+    remember();
     updateProgress(index);
     stage.innerHTML = stageView(story, meta.id, selectedIndex, stories.length);
     if (storyChanged) scrollToStoryStart(stage);
@@ -142,7 +162,7 @@ try {
     const index = Number(button.dataset.storyIndex);
     activate(index, index < selectedIndex ? 'previous' : index > selectedIndex ? 'next' : 'direct');
   };
-  app.querySelectorAll<HTMLElement>('.rail-story').forEach(button => {
+  const bindRail = () => app.querySelectorAll<HTMLElement>('.rail-story').forEach(button => {
     button.addEventListener('click', event => {
       if ((event.target as HTMLElement).closest('a')) return;
       activateRailStory(button);
@@ -153,6 +173,7 @@ try {
       activateRailStory(button);
     });
   });
+  bindRail();
   const stageContainer = app.querySelector('[data-story-stage]') as HTMLElement | null;
   if (stageContainer) {
     let scrollbarHideTimer: number | undefined;
@@ -296,14 +317,83 @@ try {
   });
   document.addEventListener('click', event => { if (!picker.hidden && !event.composedPath().includes(picker) && !event.composedPath().includes(trigger)) closePicker(); });
   document.addEventListener('keydown', event => { if (event.key === 'Escape' && !picker.hidden) { closePicker(); trigger.focus(); } });
-  if (route) {
-    const story = stories.find((item: any) => item.id === route.article && item.editionId === route.edition);
-    if (story) {
-      markRead(story.id);
-      activate(stories.indexOf(story));
-      requestAnimationFrame(() => (document.querySelector(`#article-${CSS.escape(story.id)}`) as HTMLElement | null)?.focus());
-    }
+  if (routeStory) {
+    requestAnimationFrame(() => document.getElementById('article-' + routeStory.id)?.focus());
   }
+  notice.addEventListener('click', () => {
+    if (noticeDate !== selectedDate || missingStory) {
+      location.assign('?date=' + encodeURIComponent(noticeDate));
+      return;
+    }
+    const atStart = selectedIndex === 0;
+    activate(0);
+    if (atStart && stageContainer) scrollToStoryStart(stageContainer);
+  });
+
+  const showNotice = (date: string, label: string) => {
+    noticeDate = date;
+    notice.textContent = '↑ ' + label;
+    notice.hidden = false;
+  };
+  const initialLatest = archive.editions[0];
+  if (!fixtures) watchFeed(async () => {
+    const next = (await fresh('data/archive.json')).editions;
+    const latest = next[0];
+    const dates = dailyDates(next);
+    const nextMetas = next.filter(item => item.date === selectedDate);
+    const refreshed = await refreshDay(dayMetas, nextMetas, editions, fresh);
+    if (document.hidden || swipeSettling || previewDirection || shareDialog.open || !picker.hidden) return;
+    const now = currentBrusselsDay();
+    if (dates.join() !== availableDates.join()) {
+      availableDates = dates;
+      const template = document.createElement('template');
+      template.innerHTML = dayNavigationView(dates, selectedDate, now);
+      const steps = template.content.querySelectorAll('.day-step');
+      app.querySelectorAll('.day-step').forEach((step, i) => step.replaceWith(steps[i]));
+      picker.innerHTML = calendarMonthView(dates, selectedDate, picker.dataset.month!, now);
+    }
+    if (refreshed && stageContainer) {
+      const updated = dailyStories(nextMetas, refreshed, selectedDate);
+      const index = updated.findIndex(item => item.id === stories[selectedIndex]?.id);
+      if (index < 0) {
+        showNotice(selectedDate, 'Edition updated');
+        missingStory = true;
+        return;
+      }
+      missingStory = false;
+      const { added, updated: revisions } = changesSince(acknowledged, updated);
+      const rail = app.querySelector<HTMLElement>('.story-rail')!;
+      const selectedRow = rail.querySelector<HTMLElement>('[aria-pressed="true"]');
+      const offset = (selectedRow?.offsetTop || 0) - (rail.querySelector('.rail-stories')?.scrollTop || 0);
+      const activeId = document.activeElement?.closest<HTMLElement>('.rail-story')?.dataset.storyId;
+      const markup = railView(updated, meta.id, selectedDate === now, index);
+      stories = updated;
+      selectedIndex = index;
+      dayMetas = nextMetas;
+      editions = refreshed;
+      rail.outerHTML = markup;
+      bindRail();
+      const list = app.querySelector<HTMLElement>('.rail-stories')!;
+      list.scrollTop = (list.querySelector<HTMLElement>('[aria-pressed="true"]')?.offsetTop || 0) - offset;
+      if (activeId) list.querySelector<HTMLElement>('[data-story-id="' + CSS.escape(activeId) + '"]')?.focus({ preventScroll: true });
+      progress?.remove();
+      stageContainer.parentElement!.insertAdjacentHTML('beforebegin', storyProgressView(index, stories.length));
+      progress = app.querySelector<HTMLElement>('[data-story-progress]');
+      updateProgress(index);
+      // Keep the open article intact, even if its text was revised.
+      const current = stageContainer.querySelector('.stage-story')!;
+      current.classList.toggle('is-first', index === 0);
+      current.classList.toggle('is-last', index === stories.length - 1);
+      current.querySelector<HTMLButtonElement>('[data-stage-previous]')!.disabled = index === 0;
+      current.querySelector<HTMLButtonElement>('[data-stage-next]')!.disabled = index === stories.length - 1;
+      if (added.length) showNotice(selectedDate, added.length === 1 ? '1 new story' : added.length + ' new stories');
+      else if (revisions.length) showNotice(selectedDate, revisions.length === 1 ? '1 updated story' : revisions.length + ' updated stories');
+    }
+    if (latest.date !== selectedDate && (latest.date > initialLatest.date ||
+        (latest.date === initialLatest.date && latest.updatedAt > initialLatest.updatedAt))) {
+      showNotice(latest.date, latest.date > initialLatest.date ? 'New edition available' : 'Latest edition updated');
+    }
+  });
 } catch (error: any) {
   app.innerHTML = `<main class="state"><h1>News Game+</h1><p>${error.message}</p><a href="./">News archive</a></main>`;
 }
