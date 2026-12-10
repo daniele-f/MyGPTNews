@@ -9,7 +9,7 @@ For this scheduled run, read and follow `AGENTS.md`, `PREFERENCES.md`, `SOURCES.
 
 For new stories and revisions to Steam links, record each verified Steam app page as a named `steamPages` entry per `PUBLISHING.md`. Keep the original article URL in `sourceUrl`. The site builds the Links section and the shareable permalink from the edition data, so keep those links out of the summary.
 
-Before adding a story, inspect every edition under `data/editions/` through the connected GitHub integration and check its ID and source URL against the complete archive, including previous days. Apply the same normalization semantics documented by `normalizeUrl` in `scripts/lib/url.ts`; read that file from GitHub when needed. Follow the archive-wide duplicate checks in `PUBLISHING.md`; skip previously covered reporting rather than assigning a new ID or changing its source URL.
+Before adding a story, follow the archive-wide cache procedure in `PUBLISHING.md`. List every edition and blob SHA from a pinned GitHub `main` snapshot. Reuse matching ID and normalized URL pairs from `publisher-cache:duplicates.json` only after checking the normalizer version and each file's SHA. Read misses and today's edition in full, falling back to direct reads for any unavailable or invalid cache. Check both IDs and normalized URLs across the entire archive and recheck freshness before committing.
 
 Follow the daily-edition rules in `PUBLISHING.md`: the first run for a Europe/Brussels calendar day creates the day's timestamped edition, and later runs edit that same file only. Never create a second edition for the same Brussels date.
 

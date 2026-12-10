@@ -1,0 +1,47 @@
+name: Refresh publisher duplicate cache
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/editions/**'
+      - 'scripts/lib/url.ts'
+      - 'scripts/lib/duplicate-cache.ts'
+      - 'scripts/build-duplicate-cache.ts'
+      - '.github/workflows/duplicate-cache.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publisher-duplicate-cache
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Publish only the duplicate index on publisher-cache
+        shell: bash
+        run: |
+          branch=refs/heads/publisher-cache
+          previous="$RUNNER_TEMP/previous.json"
+          : > "$previous"
+          parent=()
+          if git ls-remote --exit-code origin "$branch" > /dev/null; then
+            git fetch --depth=1 origin "$branch"
+            parent=(-p FETCH_HEAD)
+            git show FETCH_HEAD:duplicates.json > "$previous" || : > "$previous"
+          fi
+          node_modules/.bin/tsx scripts/build-duplicate-cache.ts < "$previous" > "$RUNNER_TEMP/duplicates.json"
+          blob=$(git hash-object -w "$RUNNER_TEMP/duplicates.json")
+          tree=$(printf '100644 blob %s\tduplicates.json\n' "$blob" | git mktree)
+          if [[ ${#parent[@]} -gt 0 && "$tree" == "$(git rev-parse FETCH_HEAD^{tree})" ]]; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m "Refresh duplicate cache for $(git rev-parse HEAD)")
+          git push origin "$commit:$branch"
