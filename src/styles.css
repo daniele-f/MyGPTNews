@@ -131,7 +131,7 @@ body:has(.search-page){background:var(--color-background);color:var(--color-text
   font: inherit;
   font-weight: 700;
   white-space: nowrap;
-  box-shadow: 0 4px 18px #0006;
+  box-shadow: 0 4px 18px var(--color-shadow);
   cursor: pointer;
 }
 .feed-update:hover { background: var(--color-text); }
