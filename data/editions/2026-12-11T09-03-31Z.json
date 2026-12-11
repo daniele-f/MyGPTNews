@@ -2,7 +2,7 @@
   "id": "2026-12-11T09:03:31Z",
   "date": "2026-12-11",
   "publishedAt": "2026-12-11T09:03:31Z",
-  "updatedAt": "2026-12-11T14:04:03Z",
+  "updatedAt": "2026-12-11T18:57:51Z",
   "stories": [
     {
       "id": "the-witcher-4-2028-world-on-the-brink-december-2026",
@@ -295,6 +295,56 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-11T14:04:03Z"
+    },
+    {
+      "id": "silksong-sea-of-sorrow-launch-december-11-2026",
+      "headline": "Hollow Knight: Silksong launches free Sea of Sorrow expansion",
+      "summary": "Team Cherry has released Sea of Sorrow as a free update for all owners. The expansion takes Hornet across Pharloom's forgotten ocean, with new quests, foes, tools, a crest and music by Christopher Larkin. The adventure can be accessed midway through Act 2; later in the game a new wish on Bellhart's wishwall signals the entrance. The base game was also discounted by 25% on Steam when checked on December 11.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Hollow Knight: Silksong",
+        "id": "hollow-knight-silksong"
+      },
+      "sourceUrl": "https://www.teamcherry.com.au/blog/sos-release",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://images.squarespace-cdn.com/content/v1/606d4deb4db8c15ea53b3624/af1cac65-0389-434e-9af2-c643639076c2/banner2.jpg",
+      "steamPages": [
+        {
+          "name": "Hollow Knight: Silksong",
+          "url": "https://store.steampowered.com/app/1030300/",
+          "releaseDate": "2025-09-04T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-11T18:57:51Z"
+    },
+    {
+      "id": "the-fall-of-sil-myrrha-announcement-december-2026",
+      "headline": "The Fall of Sil Myrrha revealed by Chants of Sennaar creators",
+      "summary": "Rundisc and Focus Entertainment announced a new puzzle adventure set in a city neighboring Sennaar. Players follow four interconnected characters, decipher forgotten languages, operate intricate devices and make choices that affect the city's fate. It is planned for Steam, PS5, Xbox Series and Nintendo Switch 2, without a confirmed release date.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "The Fall of Sil Myrrha",
+        "id": "the-fall-of-sil-myrrha"
+      },
+      "sourceUrl": "https://www.focus-entmt.com/en/news/the-fall-of-sil-myrrha-rundiscs-next-puzzle-gem-revealed-at-the-game-awards",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.focus-home.com/fhi-fastforward-admin/resources/games/the-fall-of-sil-myrrha/images/10122026_a36d43bd6a6643a19c9fd9d8ac83bc2d.jpeg",
+      "steamPages": [
+        {
+          "name": "The Fall of Sil Myrrha",
+          "url": "https://store.steampowered.com/app/3225710/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-11T18:57:51Z"
     }
   ]
 }
