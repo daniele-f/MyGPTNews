@@ -2,7 +2,7 @@
   "id": "2026-12-11T09:03:31Z",
   "date": "2026-12-11",
   "publishedAt": "2026-12-11T09:03:31Z",
-  "updatedAt": "2026-12-11T09:03:31Z",
+  "updatedAt": "2026-12-11T14:04:03Z",
   "stories": [
     {
       "id": "the-witcher-4-2028-world-on-the-brink-december-2026",
@@ -246,6 +246,55 @@
           "releaseDate": "2027-01-21T00:00:00Z"
         }
       ]
+    },
+    {
+      "id": "besiege-together-four-player-coop-announcement-december-2026",
+      "headline": "Besiege Together announced with four-player cooperative siege building",
+      "summary": "Spiderling Studios revealed a standalone cooperative follow-up to Besiege. Up to four players can build and jointly operate physics-driven siege machines, from battering rams to airships, or construct separate vehicles and attack as a fleet. PC Gamer reports a late 2027 target; the Steam page does not yet list a release date.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Besiege Together",
+        "id": "besiege-together"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/action/besiege-together-brings-4-player-co-op-chaos-to-the-hit-medieval-destruction-simulator/",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3352490/0280990bd914862f04aadc14913632ab4e1674a1/header.jpg?t=1796949280",
+      "steamPages": [
+        {
+          "name": "Besiege Together",
+          "url": "https://store.steampowered.com/app/3352490/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-11T14:04:03Z"
+    },
+    {
+      "id": "arkheron-last-effort-to-avert-closure-december-2026",
+      "headline": "Arkheron developers make a final attempt to avert shutdown",
+      "summary": "Following a rise in player activity after the closure announcement, Bonfire Studios is making another attempt to keep its PvP action game alive. Developers are joining players in-game to build momentum. The game is free to play, but the December 31 server shutdown is still scheduled and no rescue has been confirmed.",
+      "categories": [
+        "Industry News",
+        "Updates"
+      ],
+      "game": {
+        "name": "Arkheron",
+        "id": "arkheron"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg?t=1796697311",
+      "steamPages": [
+        {
+          "name": "Arkheron",
+          "url": "https://store.steampowered.com/app/3333850/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-11T14:04:03Z"
     }
   ]
 }
