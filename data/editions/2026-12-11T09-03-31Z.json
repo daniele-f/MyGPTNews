@@ -1,0 +1,251 @@
+{
+  "id": "2026-12-11T09:03:31Z",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-11T09:03:31Z",
+  "updatedAt": "2026-12-11T09:03:31Z",
+  "stories": [
+    {
+      "id": "the-witcher-4-2028-world-on-the-brink-december-2026",
+      "headline": "The Witcher 4 targets 2028 with World on the Brink trailer",
+      "summary": "CD Projekt Red revealed a new cinematic trailer at The Game Awards and confirmed a 2028 release window. Ciri has become a professional monster slayer, confronting a world threatened by the return of the Conjunction of the Spheres and spreading supernatural anomalies.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "The Witcher 4",
+        "id": "the-witcher-4"
+      },
+      "sourceUrl": "https://www.thewitcher.com/us/en/news/52209/the-witcher-4-world-on-the-brink-the-game-awards-2026-cinematic-trailer",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://public.cdn.cdpr.app/common/news/c21a94dd9625efe5104ded0fbb516f52_q90_1920x1080.jpeg",
+      "steamPages": [
+        {
+          "name": "The Witcher 4",
+          "url": "https://store.steampowered.com/app/5660540/"
+        }
+      ]
+    },
+    {
+      "id": "gta-vi-eight-game-awards-2026-wins",
+      "headline": "Grand Theft Auto VI wins Game of the Year and seven other awards",
+      "summary": "Rockstar's Grand Theft Auto VI won eight awards at The Game Awards 2026, including Game of the Year, Best Performance for Manni L. Perez, Best Score and Music, and Best Audio Design.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "Grand Theft Auto VI",
+        "id": "grand-theft-auto-vi"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/cWQtsePKMixyJeFwH4MJ5X.jpg"
+    },
+    {
+      "id": "bioshock-remake-and-memento-mori-game-awards-2026",
+      "headline": "BioShock remake and BioShock: Memento Mori revealed",
+      "summary": "2K announced a ground-up remake of the original BioShock, targeting early 2028, alongside the next mainline game, BioShock: Memento Mori. The new installment is planned to follow the remake, but no specific launch date was announced.",
+      "categories": [
+        "Announcements"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original-revealed-at-the-game-awards/",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1796955507",
+      "steamPages": [
+        {
+          "name": "BioShock remake",
+          "url": "https://store.steampowered.com/app/4029400/"
+        }
+      ]
+    },
+    {
+      "id": "kotor-remake-2027-release-window-december-2026",
+      "headline": "Star Wars: Knights of the Old Republic Remake targets 2027",
+      "summary": "Saber Interactive's remake received a new trailer and a 2027 release window. It features rebuilt visuals and audio, a fully voiced protagonist, and real-time combat with tactical pausing. The RPG is planned for PC, PlayStation 5, Xbox Series X|S and Nintendo Switch 2, with a day-one Game Pass launch.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Star Wars: Knights of the Old Republic Remake",
+        "id": "star-wars-knights-of-the-old-republic-remake"
+      },
+      "sourceUrl": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
+      "publishedAt": "2026-12-11T04:02:00Z",
+      "featured": false,
+      "imageUrl": "https://www.videogameschronicle.com/files/2026/12/star-wars-kotor-320x180.jpg",
+      "steamPages": [
+        {
+          "name": "Star Wars: Knights of the Old Republic Remake",
+          "url": "https://store.steampowered.com/app/2715540/"
+        }
+      ]
+    },
+    {
+      "id": "armored-core-prisoners-vigil-announced-december-2026",
+      "headline": "Armored Core Prisoner's Vigil brings cooperative mech combat in 2027",
+      "summary": "Bandai Namco announced a new Armored Core game with a branching story, expanded mech customization, PvP and cooperative missions. The Remote Wingmate System allows players to fight together, with cross-play support. Release is planned for 2027.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "ARMORED CORE PRISONER'S VIGIL",
+        "id": "armored-core-prisoners-vigil",
+        "headlineName": "Armored Core Prisoner's Vigil"
+      },
+      "sourceUrl": "https://en.bandainamcoent.eu/armored-core/news/players-fight-together-or-alone-armored-core-prisoners-vigil-new-entry-the",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4413800/e35fa9639eae51b5a1ca87bf7773ff3dd07ab4d1/header.jpg?t=1796959493",
+      "steamPages": [
+        {
+          "name": "ARMORED CORE PRISONER'S VIGIL",
+          "url": "https://store.steampowered.com/app/4413800/"
+        }
+      ]
+    },
+    {
+      "id": "exodus-demo-and-release-date-december-2026",
+      "headline": "EXODUS launches a free demo ahead of April 7 release",
+      "summary": "Archetype Entertainment opened preorders and released a free demo for its cinematic science-fiction RPG. The demo takes players to the Khonsu orbital array as Jun, accompanied by Suliman and Elise. The full game launches April 7, 2027.",
+      "categories": [
+        "Announcements",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "EXODUS",
+        "id": "exodus"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/3230960/view/701034303005395655",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3230960/c7daff445142b7d24677b2e962bd84314da0b813/header.jpg?t=1796958691",
+      "steamPages": [
+        {
+          "name": "EXODUS",
+          "url": "https://store.steampowered.com/app/3230960/",
+          "releaseDate": "2027-04-07T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "the-simpsons-hit-and-run-remaster-summer-2027",
+      "headline": "The Simpsons: Hit & Run returns in summer 2027",
+      "summary": "Beenox is bringing back the classic Springfield driving adventure with modernized graphics and controls. The remaster is planned for PC and consoles in summer 2027, with further details scheduled for April 19.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "The Simpsons: Hit & Run",
+        "id": "the-simpsons-hit-and-run"
+      },
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/10/the-simpsons-hit-run-returns-summer-2027/",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://xboxwire.thesourcemediaassets.com/sites/2/2027/12/Simpsons_HitRun_Logo_RGB-aee2256a1ca0921daaca-1600x900.jpg",
+      "steamPages": [
+        {
+          "name": "The Simpsons: Hit & Run",
+          "url": "https://store.steampowered.com/app/4231510/"
+        }
+      ]
+    },
+    {
+      "id": "witchfire-1-0-february-2027-release-date",
+      "headline": "Witchfire 1.0 moves to February 16, 2027",
+      "summary": "The Astronauts announced a new full-release date for its dark fantasy first-person shooter. The game remains available in Early Access and is currently offered at a <b>30% Steam discount until December 16</b> (checked December 11).",
+      "categories": [
+        "Announcements",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Witchfire",
+        "id": "witchfire"
+      },
+      "sourceUrl": "https://www.theastronauts.com/2026/12/witchfire-1-0-release-date-trailer-tga-2026/",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://www.theastronauts.com/wordpress/wp-content/uploads/2026/12/Outskirts.jpg",
+      "steamPages": [
+        {
+          "name": "Witchfire",
+          "url": "https://store.steampowered.com/app/3156770/"
+        }
+      ]
+    },
+    {
+      "id": "it-takes-another-two-2028-announcement",
+      "headline": "It Takes Another Two announced for 2028",
+      "summary": "Hazelight revealed a new cooperative adventure starring Cody and his daughter Rose. The game supports local split-screen and online co-op, and is planned for PC and consoles in 2028.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "It Takes Another Two",
+        "id": "it-takes-another-two"
+      },
+      "sourceUrl": "https://www.videogameschronicle.com/news/it-takes-another-two-announced-at-the-game-awards/",
+      "publishedAt": "2026-12-11T02:55:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4377440/0cb3a8003d45231764f47e95fdc1450f4ca304f6/header.jpg?t=1796956795",
+      "steamPages": [
+        {
+          "name": "It Takes Another Two",
+          "url": "https://store.steampowered.com/app/4377440/"
+        }
+      ]
+    },
+    {
+      "id": "judas-2027-launch-window-december-2026",
+      "headline": "Judas confirms 2027 release window",
+      "summary": "Ghost Story Games' narrative first-person shooter targets a 2027 launch. Players navigate the dying Mayflower spaceship, choose allies among its three former leaders, and have their choices tracked by a hand-implanted SOUL system.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Judas",
+        "id": "judas"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388860/93e7815cd551e5e796310ae2a8c6efd980b463dc/header.jpg?t=1796959613",
+      "steamPages": [
+        {
+          "name": "Judas",
+          "url": "https://store.steampowered.com/app/388860/"
+        }
+      ]
+    },
+    {
+      "id": "forza-horizon-6-racers-paradise-january-2027",
+      "headline": "Forza Horizon 6: Racers Paradise expansion arrives January 21",
+      "summary": "The expansion takes drivers to Okinawa on January 21, 2027, featuring the series' largest expansion map, four racing scenes, Knockout races and ten cars. A free accompanying update adds customizable underglow, color-shifting paints and music.",
+      "categories": [
+        "Announcements",
+        "Updates"
+      ],
+      "game": {
+        "name": "Forza Horizon 6",
+        "id": "forza-horizon-6"
+      },
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6_Exp-1-Reveal_KeyArt_Horizontal_1920x1080_RGB-441796eaff3f9b82b895-1600x900.jpg",
+      "steamPages": [
+        {
+          "name": "Forza Horizon 6",
+          "url": "https://store.steampowered.com/app/2483190/",
+          "releaseDate": "2026-05-18T00:00:00Z"
+        },
+        {
+          "name": "Forza Horizon 6: Racers Paradise",
+          "url": "https://store.steampowered.com/app/4439240/",
+          "releaseDate": "2027-01-21T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
