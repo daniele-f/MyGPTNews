@@ -2,7 +2,7 @@
   "id": "2026-12-12T09:00:57Z",
   "date": "2026-12-12",
   "publishedAt": "2026-12-12T09:00:57Z",
-  "updatedAt": "2026-12-12T14:02:06Z",
+  "updatedAt": "2026-12-12T18:56:48Z",
   "stories": [
     {
       "id": "poe2-1-0-free-to-play-launch-december-11-2026",
@@ -144,6 +144,89 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-12T14:02:06Z"
+    },
+    {
+      "id": "monster-hunter-wilds-ascendance-open-beta-december-2026",
+      "headline": "Monster Hunter Wilds: Ascendance opens its free expansion beta",
+      "summary": "Capcom's open beta is available on Steam, PS5 and Xbox Series X/S until December 15 at 05:59. Players can hunt Araketa and Teostra, experiment with the new Boosted Actions and earn participation bonuses including Downy Crake layered armor and item packs. The full expansion is planned for 2027. The Switch 2 version is not part of this test.",
+      "categories": [
+        "Deals & Events",
+        "Updates"
+      ],
+      "game": {
+        "name": "Monster Hunter Wilds: Ascendance",
+        "id": "monster-hunter-wilds-ascendance"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/2246340/view/692028372031636480",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4829700/6a3eec73bed78fafa128e24dddb872df87832dff/header.jpg?t=1788503895",
+      "steamPages": [
+        {
+          "name": "Monster Hunter Wilds: Ascendance",
+          "url": "https://store.steampowered.com/app/4829700/"
+        },
+        {
+          "name": "Monster Hunter Wilds",
+          "url": "https://store.steampowered.com/app/2246340/",
+          "releaseDate": "2025-02-27T00:00:00Z"
+        }
+      ],
+      "relatedArticleIds": [
+        "monster-hunter-wilds-ascendance-steam-beta-listing-november-2026"
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-12T18:56:48Z"
+    },
+    {
+      "id": "windblown-full-release-date-march-2027",
+      "headline": "Windblown leaves Early Access on March 4, 2027",
+      "summary": "Motion Twin has confirmed the full release date of its fast-paced action roguelite for solo play or online groups of three. The new trailer previews the final biome and boss, and the developers confirm that existing Early Access saves will carry over. Steam lists a 30% discount until December 17, verified December 12.",
+      "categories": [
+        "Announcements",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Windblown",
+        "id": "windblown"
+      },
+      "sourceUrl": "https://steamcommunity.com/app/1911610/announcements/",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1911610/ae70171c0e4537eef2a01ed8d79fe0aa8f3435d9/header.jpg?t=1796996262",
+      "steamPages": [
+        {
+          "name": "Windblown",
+          "url": "https://store.steampowered.com/app/1911610/",
+          "releaseDate": "2027-03-04T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-12T18:56:48Z"
+    },
+    {
+      "id": "resident-evil-veronica-fall-2027-release-window",
+      "headline": "Resident Evil Veronica targets an autumn 2027 release",
+      "summary": "Capcom revealed a new trailer at The Game Awards for its remake of Resident Evil Code: Veronica, showing Claire Redfield, Steve Burnside and Alfred Ashford. The Steam listing confirms modernized gameplay, a reworked story and updated visuals as Claire attempts to escape Rockfort Island. The release window is autumn 2027, with no exact date announced.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Resident Evil Veronica",
+        "id": "resident-evil-veronica"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/2cC8qvNvG4R82eCGMx6iqZ.png",
+      "steamPages": [
+        {
+          "name": "Resident Evil Veronica",
+          "url": "https://store.steampowered.com/app/4824610/Resident_Evil_Veronica/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-12T18:56:48Z"
     }
   ]
 }
