@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-12T09:00:57Z",
+  "date": "2026-12-12",
+  "publishedAt": "2026-12-12T09:00:57Z",
+  "updatedAt": "2026-12-12T09:00:57Z",
+  "stories": [
+    {
+      "id": "poe2-1-0-free-to-play-launch-december-11-2026",
+      "headline": "Path of Exile 2 officially leaves Early Access and goes free-to-play",
+      "summary": "Steam now confirms the full release is available to play for free, following the scheduled December 11 launch at 20:00. Version 1.0 completes the six-act campaign, introduces the Duelist and Shadow classes and begins the Conquerors of Wraeclast challenge league. The launch also brings 25 Steam achievements, Steam Deck support and two weeks of Twitch Drops. The first watch-time reward, the Caged Hatchling back attachment, is available until December 19 at 12:00.",
+      "categories": [
+        "Releases",
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Path of Exile 2",
+        "id": "path-of-exile-2"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/2694490/view/561424071056687771",
+      "publishedAt": "2026-12-11T19:00:00Z",
+      "featured": true,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797031047",
+      "steamPages": [
+        {
+          "name": "Path of Exile 2",
+          "url": "https://store.steampowered.com/app/2694490/",
+          "releaseDate": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "relatedArticleIds": [
+        "poe2-exilecon-2026-december-11-full-launch"
+      ]
+    },
+    {
+      "id": "tales-of-the-abyss-reprise-announced-december-2026",
+      "headline": "Tales of the Abyss Reprise brings the classic RPG back in 2027",
+      "summary": "Bandai Namco unveiled a remake of the 2005 role-playing game at The Game Awards. The new version rebuilds the visuals and expands real-time combat with switchable fighting styles, ally assists, wall-running and new sword techniques. Steam lists a 2027 release window, with no specific day announced.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Tales of the Abyss Reprise",
+        "id": "tales-of-the-abyss-reprise"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/rpg/one-of-the-best-tales-games-ever-is-getting-a-remake-20-years-later/",
+      "publishedAt": "2026-12-12T09:00:57Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2574710/e3c14fea128f3a508f3eca2fe7b251e7e22bb13c/header.jpg?t=1797010833",
+      "steamPages": [
+        {
+          "name": "Tales of the Abyss Reprise",
+          "url": "https://store.steampowered.com/app/2574710/"
+        }
+      ]
+    },
+    {
+      "id": "dead-rising-wreckoning-announced-december-2026",
+      "headline": "Dead Rising Wreckoning brings Frank West back in 2028",
+      "summary": "Capcom revealed a new mainline Dead Rising at The Game Awards. Frank West investigates Cinecadia, an artificial island filled with film sets spanning different genres and historical periods. Players will improvise weapons from the surroundings while facing zombie hordes. The newly available Steam listing confirms a 2028 release window.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Dead Rising Wreckoning",
+        "id": "dead-rising-wreckoning"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years/",
+      "publishedAt": "2026-12-12T09:00:57Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/L869wEdmFp9RFihj8rwbv6.png",
+      "steamPages": [
+        {
+          "name": "Dead Rising Wreckoning",
+          "url": "https://store.steampowered.com/app/4270810/"
+        }
+      ]
+    }
+  ]
+}
