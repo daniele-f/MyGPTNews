@@ -2,7 +2,7 @@
   "id": "2026-12-12T09:00:57Z",
   "date": "2026-12-12",
   "publishedAt": "2026-12-12T09:00:57Z",
-  "updatedAt": "2026-12-12T09:00:57Z",
+  "updatedAt": "2026-12-12T14:02:06Z",
   "stories": [
     {
       "id": "poe2-1-0-free-to-play-launch-december-11-2026",
@@ -75,6 +75,75 @@
           "url": "https://store.steampowered.com/app/4270810/"
         }
       ]
+    },
+    {
+      "id": "wow-forever-raid-and-alchemy-hotfix-december-11-2026",
+      "headline": "World of Warcraft: Forever makes raids easier and cuts consumable costs",
+      "summary": "Blizzard's December 10 and 11 hotfixes reduce enemy melee damage by 25% in Hyjal Summit and Barrow Deeps, lower several bosses' health and further reduce Anara Chillwind's spell damage. Stat-boosting elixirs that previously lasted 30 minutes now last an hour, many flask and potion recipes require fewer materials, and Damaged Undermine Supply Crates yield more valuable crafting ingredients.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "World of Warcraft: Forever",
+        "id": "world-of-warcraft-forever",
+        "url": "https://worldofwarcraft.blizzard.com/en-us/forever/"
+      },
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-12T14:02:06Z"
+    },
+    {
+      "id": "injustice-3-release-date-announced-december-2026",
+      "headline": "Injustice 3 launches on April 27, 2027",
+      "summary": "NetherRealm Studios revealed the conclusion to its DC fighting game series at The Game Awards. Batman leads a resistance against Superman's Regime, with new and returning fighters, customizable gear and cross-platform multiplayer. Steam pre-orders are available, and the Premium Edition offers advance access beginning April 22, 2027.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Injustice™ 3",
+        "headlineName": "Injustice 3",
+        "id": "injustice-3"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/4266320/view/677391786182706256",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4266320/27ed8ef8e5dd1aca73fd737a9f7f3a73d7d6b5b1/header.jpg?t=1797015369",
+      "steamPages": [
+        {
+          "name": "Injustice™ 3",
+          "url": "https://store.steampowered.com/app/4266320/",
+          "releaseDate": "2027-04-27T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-12T14:02:06Z"
+    },
+    {
+      "id": "deadlock-holiday-greetings-2026",
+      "headline": "Deadlock launches its winter event with collectible holiday gifts",
+      "summary": "Valve's festive update transforms Manhattan with snow, decorations and an ice skating rink. Winning matches during the event earns progress toward three collectible Hideout decorations, which can be opened from December 25. Players on the naughty list may receive coal instead. The event runs through January 12, 2027; Deadlock itself remains in invite-only playtesting.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Deadlock",
+        "id": "deadlock"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/708916870625886389",
+      "publishedAt": "2026-12-10T20:23:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg?t=1790716179",
+      "steamPages": [
+        {
+          "name": "Deadlock",
+          "url": "https://store.steampowered.com/app/1422450/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-12T14:02:06Z"
     }
   ]
 }
