@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-13T08:59:16Z",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-13T08:59:16Z",
+  "updatedAt": "2026-12-13T08:59:16Z",
+  "stories": [
+    {
+      "id": "control-resonant-demo-update-1-5-december-2026",
+      "headline": "CONTROL Resonant gets a free demo and a major update",
+      "summary": "Remedy released a free demo containing the opening mission, a training arena for experimenting with abilities and an additional story mission. Opening-mission progress transfers to the full game. Update 1.5 adds a more accessible Story Mode, Photo Mode, cosmetics and performance improvements. Steam listed a 20% discount through December 17 when checked on December 13.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "CONTROL Resonant",
+        "id": "control-resonant"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/CXGp73XHJmyU6RY9MzfGzM.jpg",
+      "steamPages": [
+        {
+          "name": "CONTROL Resonant",
+          "url": "https://store.steampowered.com/app/3669870/"
+        }
+      ]
+    },
+    {
+      "id": "ace-attorney-next-chapter-announced-december-2026",
+      "headline": "Ace Attorney: Next Chapter announced with series creator returning",
+      "summary": "Capcom revealed a new courtroom adventure directed and written by series creator Shu Takumi, with veteran artist Kazuya Nuri also returning. Stephen Fu voices Phoenix Wright. The game is headed to PC, PlayStation 5, Xbox Series X|S and Nintendo Switch 2. A release date has not been announced.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Ace Attorney: Next Chapter",
+        "id": "ace-attorney-next-chapter"
+      },
+      "sourceUrl": "https://captown.capcom.com/en/theaters/aceattorney/70",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5785190/344d9b96c246016d5f6b73ad151829fb775561ab/header.jpg?t=1796977624",
+      "steamPages": [
+        {
+          "name": "Ace Attorney: Next Chapter",
+          "url": "https://store.steampowered.com/app/5785190/"
+        }
+      ]
+    },
+    {
+      "id": "sega-universe-fan-vote-2027-december-2026",
+      "headline": "Sega asks fans which classic franchises should return to the spotlight",
+      "summary": "Sega Universe invites fans to select three series from 36 candidates, with the ten most popular joining its 2027 featured lineup. The initiative is aimed at entertainment beyond games, so the vote does not guarantee new games or remakes.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+      "publishedAt": "2026-12-13T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/tGP4ss3Zs7bmR9BVfRDa73.jpg"
+    },
+    {
+      "id": "gog-winter-sale-december-2026",
+      "headline": "GOG Winter Sale runs through January 1",
+      "summary": "GOG has launched its annual winter sale, with hundreds of heavily discounted PC games. PC Gamer counted more than 600 games below two Canadian dollars on December 11. Regional prices vary. The promotion runs until January 1, 2027.",
+      "categories": [
+        "Deals & Events"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/5ksqqteshZoFah4KsLm8Vo.jpg"
+    }
+  ]
+}
