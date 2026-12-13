@@ -2,7 +2,7 @@
   "id": "2026-12-13T08:59:16Z",
   "date": "2026-12-13",
   "publishedAt": "2026-12-13T08:59:16Z",
-  "updatedAt": "2026-12-13T08:59:16Z",
+  "updatedAt": "2026-12-13T14:00:07Z",
   "stories": [
     {
       "id": "control-resonant-demo-update-1-5-december-2026",
@@ -72,6 +72,73 @@
       "publishedAt": "2026-12-11T00:00:00Z",
       "featured": false,
       "imageUrl": "https://cdn.mos.cms.futurecdn.net/5ksqqteshZoFah4KsLm8Vo.jpg"
+    },
+    {
+      "id": "eve-online-account-data-breach-december-2026",
+      "headline": "EVE Online discloses account data breach",
+      "summary": "Fenris Creations disclosed on December 11 that an incident on December 5 exposed email addresses, usernames and character names for most accounts, and names and birth dates for some older accounts. The vulnerability was closed on December 9. The developer says passwords, payment information and in-game assets were not affected. Affected players are being notified directly and are advised to enable two-factor authentication and watch for phishing attempts.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "EVE Online",
+        "id": "eve-online"
+      },
+      "sourceUrl": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/fed1ea9b01dd6564101518a5201740fb44929fb4/header.jpg?t=1794836994",
+      "steamPages": [
+        {
+          "name": "EVE Online",
+          "url": "https://store.steampowered.com/app/8500/EVE_Online/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-13T14:00:07Z"
+    },
+    {
+      "id": "marathon-cryo-archive-march-2027-roadmap-december-2026",
+      "headline": "Marathon outlines Cryo Archive and March progression overhaul",
+      "summary": "Bungie says Cryo Archive arrives in Expedition mode on December 15, with crews working together to raid vaults. March 2027 plans include a new zone for Expedition and Extraction, individual Runner Shell skill trees with free respecs, dedicated Flash Boost slots and 6v6 Deathmatch. Steam listed a free trial through December 16 and a 50% discount through December 17 when checked on December 13.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Marathon",
+        "id": "marathon"
+      },
+      "sourceUrl": "https://www.bungie.net/7/en-us/News/Article/symbiosis_to_evolved",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg?t=1796939866",
+      "steamPages": [
+        {
+          "name": "Marathon",
+          "url": "https://store.steampowered.com/app/3065800",
+          "releaseDate": "2026-03-05T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-13T14:00:07Z"
+    },
+    {
+      "id": "lord-of-the-rings-legolas-announced-december-2026",
+      "headline": "The Lord of the Rings: Legolas announced by Crystal Dynamics",
+      "summary": "Crystal Dynamics unveiled a new game centered on the Elven archer at The Game Awards on December 11. The brief cinematic teaser offered a first look at Legolas. Platforms and a release date have not been confirmed.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "The Lord of the Rings: Legolas",
+        "id": "the-lord-of-the-rings-legolas"
+      },
+      "sourceUrl": "https://www.videogameschronicle.com/news/crystal-dynamics-reveals-new-lord-of-the-rings-game-focused-on-legolas/",
+      "publishedAt": "2026-12-11T02:15:00Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-13T14:00:07Z"
     }
   ]
 }
