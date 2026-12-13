@@ -2,7 +2,7 @@
   "id": "2026-12-13T08:59:16Z",
   "date": "2026-12-13",
   "publishedAt": "2026-12-13T08:59:16Z",
-  "updatedAt": "2026-12-13T14:00:07Z",
+  "updatedAt": "2026-12-13T18:57:41Z",
   "stories": [
     {
       "id": "control-resonant-demo-update-1-5-december-2026",
@@ -139,6 +139,66 @@
       "featured": false,
       "changeType": "new",
       "updatedAt": "2026-12-13T14:00:07Z"
+    },
+    {
+      "id": "palworld-epic-games-store-launch-december-2026",
+      "headline": "Palworld heads to Epic Games Store on December 15",
+      "summary": "Pocketpair confirmed the December 15 Epic Games Store launch. Purchases through Epic include Fortnite's Depresso outfit and matching espresso emote, scheduled to begin arriving on December 18 at 01:00. Steam owners do not receive that purchase bonus. Steam listed a 30% discount at €20.29 through December 17 when checked on December 13.",
+      "categories": [
+        "Announcements",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Palworld",
+        "id": "palworld"
+      },
+      "sourceUrl": "https://www.pocketpair.jp/en/game-news/palworld-launches-on-the-epic-games-store-december-15/",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.getshifter.co/4cf51f4bd2c52300046e22057221adc8e88f21a9/uploads/2026/12/EGS_Palworld-1-1024x576.png",
+      "steamPages": [
+        {
+          "name": "Palworld",
+          "url": "https://store.steampowered.com/app/1623730/",
+          "releaseDate": "2026-07-09T00:00:00Z"
+        }
+      ],
+      "price": {
+        "amount": 20.29,
+        "currency": "EUR",
+        "discountPercent": 30,
+        "checkedAt": "2026-12-13T18:57:41Z"
+      },
+      "changeType": "new",
+      "updatedAt": "2026-12-13T18:57:41Z"
+    },
+    {
+      "id": "the-witcher-4-character-builds-interactive-scenes-december-2026",
+      "headline": "The Witcher 4 takes character-building cues from Cyberpunk 2077",
+      "summary": "Narrative director Philipp Weber explained that Ciri's swordsmanship and magical abilities will support different approaches to quests. CD Projekt Red also wants gameplay decisions, not just dialogue choices, to influence the story where appropriate. The studio plans to combine classic cinematic cutscenes with lessons learned from Cyberpunk 2077's interactive scenes.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "The Witcher 4",
+        "id": "the-witcher-4"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/D6fcS3BVEv8tL3xkLXtkeP.jpg",
+      "steamPages": [
+        {
+          "name": "The Witcher 4",
+          "url": "https://store.steampowered.com/app/5660540/"
+        },
+        {
+          "name": "Cyberpunk 2077",
+          "url": "https://store.steampowered.com/app/1091500/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-13T18:57:41Z"
     }
   ]
 }
