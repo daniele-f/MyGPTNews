@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-14T09:00:08Z",
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-14T09:00:08Z",
+  "updatedAt": "2026-12-14T09:00:08Z",
+  "stories": [
+    {
+      "id": "silver-palace-global-launch-2026-12-14",
+      "headline": "Silver Palace launches worldwide on PC, PS5 and mobile",
+      "summary": "Elementa's free-to-play detective action RPG launched on December 14 at 04:00 for PC, PlayStation 5, Android and iOS. The Victorian-inspired city of Silvernia combines open-world investigation with real-time party combat. Launch events and login rewards include the five-star character Cynthia II and her signature Motive. PC players can download the game from its official website or the Epic Games Store.",
+      "categories": [
+        "Releases",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Silver Palace",
+        "id": "silver-palace",
+        "url": "https://silverpalace.elementagames.com/en-us/"
+      },
+      "sourceUrl": "https://silverpalace.elementagames.com/en-us/news?id=120",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": true
+    },
+    {
+      "id": "lords-of-the-fallen-ii-release-date-2027-04-29",
+      "headline": "Lords of the Fallen II sets April 29 release date",
+      "summary": "CI Games confirmed an April 29, 2027 launch for its dark fantasy action RPG on PC, PS5 and Xbox Series X/S, with a Switch 2 version to follow. The new gameplay trailer shows expanded combat and executions across Axiom and Umbral. Steam pre-orders are open, and all editions include the Crusader's Scythe and Devil Horns emote as pre-order bonuses.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Lords of the Fallen II",
+        "id": "lords-of-the-fallen-ii"
+      },
+      "sourceUrl": "https://www.lordsofthefallen.com/news/lords-of-the-fallen-ii-everything-you-need-to-know/",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://lotf2-space.lon1.cdn.digitaloceanspaces.com/3e44baf9025af4a2f18023a6224876b5.jpg",
+      "steamPages": [
+        {
+          "name": "Lords of the Fallen II",
+          "url": "https://store.steampowered.com/app/4767480/Lords_of_the_Fallen_II/",
+          "releaseDate": "2027-04-29T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "bioshock-remake-rapture-combat-narrative-details-2026-12-11",
+      "headline": "BioShock remake expands Rapture and modernizes combat",
+      "summary": "Following the Game Awards reveal, Certain Affinity's art director described how the remake will expand the original vision of Rapture. Combat will feature smarter enemies and simultaneous use of weapons and plasmids. The developers also plan to deepen the narrative and give player choices more weight while preserving key moments from the original. The remake remains targeted for early 2028.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "BioShock",
+        "id": "bioshock"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1797026376",
+      "steamPages": [
+        {
+          "name": "BioShock",
+          "url": "https://store.steampowered.com/app/4029400/"
+        }
+      ],
+      "relatedArticleIds": [
+        "bioshock-remake-and-memento-mori-game-awards-2026"
+      ]
+    },
+    {
+      "id": "gzdoom-repository-archived-2026-12-12",
+      "headline": "GZDoom repository archived as UZDoom continues development",
+      "summary": "The GitHub repository for the influential Doom source port was archived on December 12, making it read-only. The move follows a community split in October 2025 that led contributors to establish the UZDoom fork. Existing GZDoom releases remain available, and mod development can continue through UZDoom. Archiving does not rule out a future restoration of the original repository.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
+      "publishedAt": "2026-12-13T00:00:00Z",
+      "featured": false
+    }
+  ]
+}
