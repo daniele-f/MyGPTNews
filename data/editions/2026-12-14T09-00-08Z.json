@@ -2,7 +2,7 @@
   "id": "2026-12-14T09:00:08Z",
   "date": "2026-12-14",
   "publishedAt": "2026-12-14T09:00:08Z",
-  "updatedAt": "2026-12-14T13:56:41Z",
+  "updatedAt": "2026-12-14T18:59:31Z",
   "stories": [
     {
       "id": "silver-palace-global-launch-2026-12-14",
@@ -160,6 +160,66 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-14T13:56:41Z"
+    },
+    {
+      "id": "divinity-pax-east-gameplay-reveal-2027-04-22",
+      "headline": "Divinity will debut live gameplay at PAX East on April 22",
+      "summary": "Larian Studios confirmed that its next RPG will receive its first live gameplay demonstration at PAX East on April 22, 2027. The presentation will run for more than an hour, with attendees helping to choose dialogue and actions in-game. The reveal will also be livestreamed. Larian describes Divinity as its largest and most reactive RPG to date.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Divinity",
+        "id": "divinity",
+        "url": "https://divinity.com/"
+      },
+      "sourceUrl": "https://divinity.com/news/divinity-community-update-1_153",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/2qA4x2XKKyvHrjZBnQPMkn.jpg",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-14T18:59:31Z"
+    },
+    {
+      "id": "star-wars-knights-of-the-old-republic-remake-combat-mechanics-2026-12-14",
+      "headline": "Knights of the Old Republic Remake retains tactical combat without D&D rules",
+      "summary": "Speaking to PC Gamer, Saber Interactive's game directors confirmed that the remake retains party-based, real-time combat with tactical pausing, but no longer uses Dungeons & Dragons as its underlying ruleset. Character builds, statistics and tactical decisions remain important. The team is also drawing on selected ideas from Knights of the Old Republic 2.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Star Wars: Knights of the Old Republic Remake",
+        "id": "star-wars-knights-of-the-old-republic-remake",
+        "headlineName": "Knights of the Old Republic Remake",
+        "url": "https://www.starwars.com/games-apps/star-wars-knights-of-the-old-republic-remake"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/YmkcyuuxhRBgPE8XbLp6Ci.png",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-14T18:59:31Z"
+    },
+    {
+      "id": "nway-studio-closure-2026-12-14",
+      "headline": "Power Rangers developer nWay is closing after 15 years",
+      "summary": "CEO Steve Kuroki announced that nWay is closing and its final two games, Power Rangers: Legacy Wars and Power Rangers: Battle for the Grid, will lose online services by the end of 2026. Battle for the Grid remains listed on Steam as of December 14 despite its planned delisting. Its online services are scheduled to end December 31.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1110100/header.jpg?t=1621987614",
+      "steamPages": [
+        {
+          "name": "Power Rangers: Battle for the Grid",
+          "url": "https://store.steampowered.com/app/1110100/",
+          "releaseDate": "2019-09-24T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-14T18:59:31Z"
     }
   ]
 }
