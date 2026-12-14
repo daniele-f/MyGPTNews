@@ -2,7 +2,7 @@
   "id": "2026-12-14T09:00:08Z",
   "date": "2026-12-14",
   "publishedAt": "2026-12-14T09:00:08Z",
-  "updatedAt": "2026-12-14T09:00:08Z",
+  "updatedAt": "2026-12-14T13:56:41Z",
   "stories": [
     {
       "id": "silver-palace-global-launch-2026-12-14",
@@ -79,6 +79,87 @@
       "sourceUrl": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
       "publishedAt": "2026-12-13T00:00:00Z",
       "featured": false
+    },
+    {
+      "id": "final-fantasy-vii-revelation-pc-system-requirements-2026-12-14",
+      "headline": "Final Fantasy VII Revelation requires 250 GB of SSD storage",
+      "summary": "Square Enix revealed PC specifications for the final chapter of its remake trilogy. All three graphics tiers require 250 GB of available SSD space and 16 GB of RAM. The minimum target is 1080p at 30 FPS with an RTX 2060, RX 6600 or Arc A580. The recommended tier targets 1080p at 60 FPS with an RTX 3060 or RX 7600 XT. The game launches on April 8, 2027.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "FINAL FANTASY VII REVELATION",
+        "id": "final-fantasy-vii-revelation",
+        "headlineName": "Final Fantasy VII Revelation"
+      },
+      "sourceUrl": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/uF2XfcsQfehZqyDk9BSemN.jpg",
+      "steamPages": [
+        {
+          "name": "FINAL FANTASY VII REVELATION",
+          "url": "https://store.steampowered.com/app/4354570/FINAL_FANTASY_VII_REVELATION/",
+          "releaseDate": "2027-04-08T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-14T13:56:41Z"
+    },
+    {
+      "id": "hitman-world-of-assassination-standoff-coop-2028-2026-12-11",
+      "headline": "HITMAN World of Assassination reveals 2027 targets and moves co-op to 2028",
+      "summary": "IO Interactive announced four new Elusive Targets for 2027, beginning in February with The Standoff featuring Giancarlo Esposito. The mission will be free to play through the game or its demo on PC. The studio also confirmed that co-op is now targeted for 2028. World of Assassination has reached 88 million players and 28 million units sold.",
+      "categories": [
+        "Announcements",
+        "Industry News"
+      ],
+      "game": {
+        "name": "HITMAN World of Assassination",
+        "id": "hitman-world-of-assassination"
+      },
+      "sourceUrl": "https://ioi.dk/hitman/news/2026/hitman-ioi-access-announcements",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cms.ioi.dk/media/crsjanib/88millionagents.png?hmac=83158b79e8e4e94300647b460285107e37b4003423d24a6d611d8da69b32c2d7&quality=78",
+      "steamPages": [
+        {
+          "name": "HITMAN World of Assassination",
+          "url": "https://store.steampowered.com/app/1659040/HITMANWorldof_Assassination/",
+          "releaseDate": "2022-01-20T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-14T13:56:41Z"
+    },
+    {
+      "id": "halo-campaign-evolved-firefight-december-15-theater-scoring-2026",
+      "headline": "Halo: Campaign Evolved confirms December 15 Firefight update and Theater mode",
+      "summary": "Halo Studios confirmed that its free Winter Update arrives December 15, with ten Firefight maps and multiple cooperative survival variants. The update also restores Theater playback for Campaign and Firefight and introduces scoring and time targets across all 13 campaign missions, with 27 associated achievements.",
+      "categories": [
+        "Updates",
+        "Announcements"
+      ],
+      "game": {
+        "name": "Halo: Campaign Evolved",
+        "id": "halo-campaign-evolved"
+      },
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2806050/30d8542d35d7919b34e5f5dbe955d04c3f99e6da/header.jpg?t=1786379031",
+      "steamPages": [
+        {
+          "name": "Halo: Campaign Evolved",
+          "url": "https://store.steampowered.com/app/2806050/HaloCampaignEvolved/",
+          "releaseDate": "2026-07-28T00:00:00Z"
+        }
+      ],
+      "relatedArticleIds": [
+        "halo-campaign-evolved-firefight-four-player-pve-winter-2026"
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-14T13:56:41Z"
     }
   ]
 }
