@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-15T09:01:33Z",
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-15T09:01:33Z",
+  "updatedAt": "2026-12-15T09:01:33Z",
+  "stories": [
+    {
+      "id": "frostpunk-2-the-surge-launch-2026-12-14",
+      "headline": "Frostpunk 2: The Surge is out now",
+      "summary": "11 bit studios released the final story expansion on December 14. The three-act campaign takes players to Tesla Valley in 1899, where survivors must choose between establishing a technologically protected settlement and repairing the Titan to continue south. New electrical grids, wind turbines, batteries, underground expeditions and district automation expand city management. The base game is also 55% off on Steam until December 17.",
+      "categories": [
+        "Releases",
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Frostpunk 2",
+        "id": "frostpunk-2"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/1601580/view/711168758665709440",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4124760/d1675cb3d6d8baed9e6909612effaf3a3dae42e6/header.jpg?t=1797271304",
+      "steamPages": [
+        {
+          "name": "Frostpunk 2",
+          "url": "https://store.steampowered.com/app/1601580/",
+          "releaseDate": "2024-09-20T00:00:00Z"
+        },
+        {
+          "name": "Frostpunk 2: The Surge",
+          "url": "https://store.steampowered.com/app/4124760/",
+          "releaseDate": "2026-12-14T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "hollow-knight-silksong-patch-1-1-33404",
+      "headline": "Hollow Knight: Silksong fixes Sea of Sorrow bugs in patch 1.1.33404",
+      "summary": "Team Cherry released a PC patch on December 14 addressing problems introduced by the free Sea of Sorrow expansion. The update fixes the blank High Halls map, malfunctioning Gamorga doors, missing tools after Flinncatching deaths, and several boss and collision issues. Fishing probabilities and underwater sound effects have also been adjusted.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Hollow Knight: Silksong",
+        "id": "hollow-knight-silksong"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/1030300/view/679643473055319888",
+      "publishedAt": "2026-12-14T08:45:30Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+      "steamPages": [
+        {
+          "name": "Hollow Knight: Silksong",
+          "url": "https://store.steampowered.com/app/1030300/",
+          "releaseDate": "2025-09-04T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
