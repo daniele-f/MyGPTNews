@@ -2,7 +2,7 @@
   "id": "2026-12-15T09:01:33Z",
   "date": "2026-12-15",
   "publishedAt": "2026-12-15T09:01:33Z",
-  "updatedAt": "2026-12-15T13:56:03Z",
+  "updatedAt": "2026-12-15T18:59:16Z",
   "stories": [
     {
       "id": "frostpunk-2-the-surge-launch-2026-12-14",
@@ -101,6 +101,73 @@
       "imageUrl": "https://cdn.mos.cms.futurecdn.net/irLNNbGC9mEpQToqm3vq8T.png",
       "changeType": "new",
       "updatedAt": "2026-12-15T13:56:03Z"
+    },
+    {
+      "id": "total-war-warhammer-iii-siege-rework-update-9-1-december-2026",
+      "headline": "Total War: WARHAMMER III previews its siege overhaul for update 9.1",
+      "summary": "Creative Assembly's December 15 showcase detailed the siege redesign planned for February 2027. Armies will construct ladders before battle rather than producing them at walls, gates will gain defensive weapons, selected Skaven and Skink units will be able to climb walls, and certain ghost units can pass through fortifications. The changes are still being refined.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Total War: WARHAMMER III",
+        "id": "total-war-warhammer-iii"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/strategy/total-war-warhammers-new-siege-rework-includes-gates-that-fight-back-rats-climbing-walls-and-ghost-units-ignoring-them-entirely/",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/header.jpg?t=1795791045",
+      "steamPages": [
+        {
+          "name": "Total War: WARHAMMER III",
+          "url": "https://store.steampowered.com/app/1142710/",
+          "releaseDate": "2022-02-16T00:00:00Z"
+        }
+      ],
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-15T18:59:16Z"
+    },
+    {
+      "id": "total-war-warhammer-40000-aeldari-orks-pre-alpha-december-2026",
+      "headline": "Total War: WARHAMMER 40,000 reveals Aeldari and Ork battles",
+      "summary": "Creative Assembly showed pre-alpha footage of three custom battles at its December 15 showcase. Aeldari forces included Howling Banshees, Wraithlords and the Avatar of Khaine, with Webway Gates offering situational reinforcement opportunities. The Ork footage revealed Ghazghkull Thraka and an asteroid-dropping ability that can bring units onto the battlefield. No release date has been announced.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Total War: WARHAMMER 40,000",
+        "id": "total-war-warhammer-40000"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/strategy/total-war-warhammer-40k-gives-us-our-first-look-at-the-aeldari-and-orks-going-toe-to-toe-including-ghazghkull-thraka/",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4199910/fcb5b083b8f42f5dde4480aefa0294420ddf6b19/header.jpg?t=1784712557",
+      "steamPages": [
+        {
+          "name": "Total War: WARHAMMER 40,000",
+          "url": "https://store.steampowered.com/app/4199910/"
+        }
+      ],
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-15T18:59:16Z"
+    },
+    {
+      "id": "metroid-ravenous-direct-january-7-2027-announced",
+      "headline": "Metroid Ravenous gets a dedicated Nintendo Direct on January 7",
+      "summary": "Nintendo announced a roughly 15-minute presentation for January 7, 2027 at 15:00, focusing on Samus Aran's upcoming 2D adventure. The game remains scheduled for January 28 exclusively on Nintendo Switch 2, with new abilities that let Samus consume enemies alongside her familiar weapons.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Metroid Ravenous",
+        "id": "metroid-ravenous",
+        "url": "https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/"
+      },
+      "sourceUrl": "https://www.nintendo.com/us/whatsnew/tune-in-to-the-metroid-ravenous-direct-on-jan-7-at-6am-pt/",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-15T18:59:16Z"
     }
   ]
 }
