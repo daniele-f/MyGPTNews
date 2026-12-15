@@ -2,7 +2,7 @@
   "id": "2026-12-15T09:01:33Z",
   "date": "2026-12-15",
   "publishedAt": "2026-12-15T09:01:33Z",
-  "updatedAt": "2026-12-15T09:01:33Z",
+  "updatedAt": "2026-12-15T13:56:03Z",
   "stories": [
     {
       "id": "frostpunk-2-the-surge-launch-2026-12-14",
@@ -56,6 +56,51 @@
           "releaseDate": "2025-09-04T00:00:00Z"
         }
       ]
+    },
+    {
+      "id": "palworld-side-by-side-v1-1-launch-2026-12-15",
+      "headline": "Palworld launches Side by Side with recruitable Tower Bosses",
+      "summary": "Pocketpair released v1.1 on December 15, the first major update since the full release. New missions let players recruit every Tower Boss, while additional story content, 22 Pal skins, furniture and Extreme difficulty for selected bosses expand the game. Production queues, batch changes to base Pals and other quality-of-life improvements streamline everyday play. The level cap is unchanged. The base game was also 30% off on Steam when checked.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Palworld",
+        "id": "palworld"
+      },
+      "sourceUrl": "https://pocketpair.jp/en/game-news/palworld-side-by-side-is-out-now/",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.getshifter.co/4cf51f4bd2c52300046e22057221adc8e88f21a9/uploads/2026/12/Palworld1.1_KV-1024x576.png",
+      "steamPages": [
+        {
+          "name": "Palworld",
+          "url": "https://store.steampowered.com/app/1623730/",
+          "releaseDate": "2026-07-09T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-15T13:56:03Z"
+    },
+    {
+      "id": "world-of-warcraft-midnight-eclipse-delay-december-2026",
+      "headline": "World of Warcraft: Midnight delays Eclipse and rethinks patch cadence",
+      "summary": "Blizzard is moving the 12.2 Eclipse content update from late January to mid-February 2027, with the extra development time reserved for polish rather than additional content. The studio will also reconsider its roughly eight-week update cycle for modern World of Warcraft, prioritising quality while avoiding long content droughts. The February release date remains tentative.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "World of Warcraft: Midnight",
+        "id": "world-of-warcraft-midnight",
+        "url": "https://worldofwarcraft.blizzard.com/en-us/midnight"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/irLNNbGC9mEpQToqm3vq8T.png",
+      "changeType": "new",
+      "updatedAt": "2026-12-15T13:56:03Z"
     }
   ]
 }
