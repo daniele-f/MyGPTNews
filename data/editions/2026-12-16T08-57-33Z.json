@@ -2,7 +2,7 @@
   "id": "2026-12-16T08:57:33Z",
   "date": "2026-12-16",
   "publishedAt": "2026-12-16T08:57:33Z",
-  "updatedAt": "2026-12-16T14:04:01Z",
+  "updatedAt": "2026-12-16T18:56:18Z",
   "stories": [
     {
       "id": "steam-replay-2026-winter-sale-steam-awards",
@@ -77,6 +77,87 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-16T14:04:01Z"
+    },
+    {
+      "id": "ea-savvy-entertainment-reorganization-december-2026",
+      "headline": "Electronic Arts to join Savvy Entertainment under Andrew Wilson",
+      "summary": "Saudi Arabia's Public Investment Fund announced a proposed reorganization bringing Electronic Arts into Savvy Entertainment alongside Scopely and ESL FACEIT Group. EA CEO Andrew Wilson will also lead the new platform. The companies are expected to retain their individual brands and operating autonomy within the group's governance structure.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/o9tP4wjvnzfaShCeWxMMZH.jpg",
+      "changeType": "new",
+      "updatedAt": "2026-12-16T18:56:18Z"
+    },
+    {
+      "id": "path-of-exile-2-post-launch-endgame-balance-december-2026",
+      "headline": "Path of Exile 2 plans major post-launch endgame balance changes",
+      "summary": "Grinding Gear Games plans to halve the gold cost of recruiting and upgrading troops in Conquerors of Wraeclast, introduce stronger troop variants and make the final battle less punishing. Maps omitted at launch will also be introduced. Shadow is getting improvements against groups of enemies, while Duelist's Cyclone will become faster and more damaging. These adjustments are planned for the coming days rather than already live.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Path of Exile 2",
+        "id": "path-of-exile-2"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/PhVjZbGy2wt3kcRcFUPNc7.jpg",
+      "steamPages": [
+        {
+          "name": "Path of Exile 2",
+          "url": "https://store.steampowered.com/app/2694490/",
+          "releaseDate": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-16T18:56:18Z"
+    },
+    {
+      "id": "vampire-survivors-terraria-final-update-roadmap-2026",
+      "headline": "Vampire Survivors announces Terraria expansion and official mod support",
+      "summary": "Poncle's paid Final Update expansion is planned for February 2027, with more than 80 weapons and evolutions and biomes that rearrange between runs. The December 15 Biggus Discus patch adds four characters, three weapons, three Darkanas and Steam Workshop character support. Two further base-game patches and another expansion are planned, ideally by the end of 2027.",
+      "categories": [
+        "Announcements",
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Vampire Survivors",
+        "id": "vampire-survivors"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/1794680/view/694278269818635021",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5241360/8d58983ee2c6bcb89912fa5ff41e2051b780da52/header.jpg?t=1797343292",
+      "steamPages": [
+        {
+          "name": "Vampire Survivors",
+          "url": "https://store.steampowered.com/app/1794680/",
+          "releaseDate": "2022-10-20T00:00:00Z"
+        },
+        {
+          "name": "Vampire Survivors: Final Update",
+          "url": "https://store.steampowered.com/app/5241360/Vampire_Survivors_Final_Update/"
+        },
+        {
+          "name": "Terraria",
+          "url": "https://store.steampowered.com/app/105600/",
+          "releaseDate": "2011-05-16T00:00:00Z"
+        }
+      ],
+      "price": {
+        "amount": 3.74,
+        "currency": "EUR",
+        "discountPercent": 25,
+        "checkedAt": "2026-12-16T18:56:18Z"
+      },
+      "changeType": "new",
+      "updatedAt": "2026-12-16T18:56:18Z"
     }
   ]
 }
