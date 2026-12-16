@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-16T08:57:33Z",
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-16T08:57:33Z",
+  "updatedAt": "2026-12-16T08:57:33Z",
+  "stories": [
+    {
+      "id": "steam-replay-2026-winter-sale-steam-awards",
+      "headline": "Steam Replay 2026 is live ahead of the Winter Sale and Steam Awards",
+      "summary": "Valve has released its annual personal gaming recap, adding a look at completed achievement sets this year. The Steam Winter Sale begins December 17 at 19:00 and runs through January 4, 2027. Steam Awards nominees are revealed December 17; voting closes January 2, when winners are announced at 19:00. Valve will also publish its Best of Steam 2026 overview on December 29.",
+      "categories": [
+        "Deals & Events",
+        "Industry News"
+      ],
+      "sourceUrl": "https://store.steampowered.com/news/app/593110/view/685272339021037992",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "featured": true
+    },
+    {
+      "id": "star-wars-the-old-republic-masters-of-the-force-update-8-0",
+      "headline": "Star Wars: The Old Republic launches Masters of the Force update 8.0",
+      "summary": "The December 15 update expands the MMORPG with the Galaxy in Chaos storyline, Ryloth and more than 40 new dynamic encounters. The level cap rises to 85, with two upgraded abilities at level 83. A revamped gear system, three-boss eight-player operation, optional overworld difficulty settings and Classic and Expert Ventures broaden progression. The annual Life Day event also returns.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Star Wars: The Old Republic",
+        "id": "star-wars-the-old-republic"
+      },
+      "sourceUrl": "https://www.swtor.com/patchnotes/game-update-8-0-masters-of-the-force/",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1286830/header.jpg?t=1797379265",
+      "steamPages": [
+        {
+          "name": "Star Wars: The Old Republic",
+          "url": "https://store.steampowered.com/app/1286830/",
+          "releaseDate": "2011-12-20T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "xbox-labs-rust-pc-app-preview-december-2026",
+      "headline": "Xbox Labs previews a faster Windows gaming app rebuilt in Rust",
+      "summary": "Xbox Insiders can try a new Rust-based Xbox PC app by joining the Xbox Labs group under the PC Gaming preview. Microsoft reports up to 60% faster initial loading and up to 70% lower memory use versus the November 2026 app. A development benchmark reached the home screen in 1.7 seconds, but results vary by hardware and configuration. This is an optional early preview, not a general release.",
+      "categories": [
+        "Industry News",
+        "Updates"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/WC6bGUCypPXHqMYFTQMMSk.jpg"
+    }
+  ]
+}
