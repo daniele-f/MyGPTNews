@@ -2,7 +2,7 @@
   "id": "2026-12-16T08:57:33Z",
   "date": "2026-12-16",
   "publishedAt": "2026-12-16T08:57:33Z",
-  "updatedAt": "2026-12-16T08:57:33Z",
+  "updatedAt": "2026-12-16T14:04:01Z",
   "stories": [
     {
       "id": "steam-replay-2026-winter-sale-steam-awards",
@@ -51,6 +51,32 @@
       "publishedAt": "2026-12-15T00:00:00Z",
       "featured": false,
       "imageUrl": "https://cdn.mos.cms.futurecdn.net/WC6bGUCypPXHqMYFTQMMSk.jpg"
+    },
+    {
+      "id": "sbox-free-to-play-december-2026",
+      "headline": "s&box goes free to play on Steam",
+      "summary": "Facepunch Studios removed the entry price on December 15. The Garry's Mod successor offers a renewed sandbox mode, Steam Workshop integration and tools for creating games. Its open-source Borealis renderer replaces the Source 2 renderer; Facepunch reports that Construct rose from 41 to 72 FPS on Steam Deck in its tests. Existing owners receive exclusive clothing and player model skins.",
+      "categories": [
+        "Deals & Events",
+        "Updates"
+      ],
+      "game": {
+        "name": "s&box",
+        "id": "sbox"
+      },
+      "sourceUrl": "https://sbox.game/news/free-to-play",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590830/950e1a6fc78471d0e622e7f1c41ef2532b0e4ec3/header.jpg?t=1797350395",
+      "steamPages": [
+        {
+          "name": "s&box",
+          "url": "https://store.steampowered.com/app/590830/",
+          "releaseDate": "2026-04-28T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-16T14:04:01Z"
     }
   ]
 }
