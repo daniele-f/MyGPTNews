@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-17T09:04:00Z",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-17T09:04:00Z",
+  "updatedAt": "2026-12-17T09:04:00Z",
+  "stories": [
+    {
+      "id": "squadron-42-june-2027-release-date-december-2026",
+      "headline": "Squadron 42 sets June 30, 2027 release date",
+      "summary": "Cloud Imperium Games has announced June 30, 2027 as the planned launch date for its standalone single-player space adventure, first announced in 2012. Players enlist in the UEE Navy and progress through a cinematic campaign combining ship combat, on-foot action and interactions with the crew. Steam wishlisting is available; the listed PC requirements include 16 GB of RAM and 200 GB of SSD storage at minimum. The date remains a planned release, not a guarantee.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Squadron 42",
+        "id": "squadron-42"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/xujwArJRuRerpwz6BhxiUn.jpg",
+      "steamPages": [
+        {
+          "name": "Squadron 42",
+          "url": "https://store.steampowered.com/app/4045720/",
+          "releaseDate": "2027-06-30T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "soulframe-preludes-17-5-thawtide-december-2026",
+      "headline": "Soulframe launches Preludes 17.5: A Thawtide Most Fowl",
+      "summary": "Digital Extremes has released its winter update for Open Preludes. A seasonal quest line tasks players with freeing trapped cardinals and unlocks repeatable activities and rewards including Faider's Crook and Faider's Fowl Armour. The update also adds snowfall, frozen waterways, cosmetic cloaks and facial markings, plus recurring Votives in cleansed regions. Thawtide runs until January 27, 2027. The full game is not yet available on Steam; Open Preludes access is handled through the official site.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Soulframe",
+        "id": "soulframe"
+      },
+      "sourceUrl": "https://www.soulframe.com/en/news/10000090/a-thawtide-most-fowl",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://www-static.soulframe.com/mainframe/news-assets/2026/90/responsive/01M9XDPVH9YRES8VK8A3RJTYYG___desktop_1200_675.webp",
+      "steamPages": [
+        {
+          "name": "Soulframe",
+          "url": "https://store.steampowered.com/app/4095380/"
+        }
+      ]
+    },
+    {
+      "id": "pragmata-three-million-sales-december-2026",
+      "headline": "PRAGMATA surpasses three million copies sold",
+      "summary": "Capcom's original science-fiction action-adventure has surpassed three million copies sold, according to PC Gamer's December 16 reporting on the publisher's announcement. The game had already reached 2.5 million sales by July. Its combat combines third-person shooting with hacking puzzles as Hugh and Diana navigate a lunar facility. Capcom has hinted at the possibility of expanding the franchise, but no sequel has been confirmed.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "PRAGMATA",
+        "id": "pragmata"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/DxMSRZdDDPki4VkVe8oL3f.jpg",
+      "steamPages": [
+        {
+          "name": "PRAGMATA",
+          "url": "https://store.steampowered.com/app/3357650/"
+        }
+      ]
+    }
+  ]
+}
