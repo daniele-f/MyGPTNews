@@ -2,7 +2,7 @@
   "id": "2026-12-17T09:04:00Z",
   "date": "2026-12-17",
   "publishedAt": "2026-12-17T09:04:00Z",
-  "updatedAt": "2026-12-17T14:03:57Z",
+  "updatedAt": "2026-12-17T19:00:00Z",
   "stories": [
     {
       "id": "squadron-42-june-2027-release-date-december-2026",
@@ -125,6 +125,58 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-17T14:03:57Z"
+    },
+    {
+      "id": "steam-winter-sale-2026-live-december-17",
+      "headline": "Steam Winter Sale 2026 is live, with Steam Awards voting open",
+      "summary": "Valve's winter sale opened on December 17 with discounts on thousands of PC games, and runs until January 4, 2027 at 19:00. Voting in the Steam Awards is now open, with winners due January 2 at 19:00. The tenth anniversary includes a Hall of Fame category for previous Game of the Year winners. Browse the [Steam store](https://store.steampowered.com/) for current regional offers.",
+      "categories": [
+        "Deals & Events"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/G7NbZ2yghHahJFD5etbckd.jpg",
+      "changeType": "new",
+      "updatedAt": "2026-12-17T19:00:00Z"
+    },
+    {
+      "id": "blackfrost-first-gameplay-reveal-december-2026",
+      "headline": "BLACKFROST: The Long Dark 2 reveals its first extended gameplay",
+      "summary": "Hinterland unveiled more than 20 minutes of gameplay on December 16, focusing on survival in a frozen wilderness. The demonstration shows tree felling, splitting firewood, individually placed fuel and a temperature simulation that responds to insulation and open doors. Fires can be tailored for warmth, concealment or signalling. The sequel supports solo play and online co-op, and Steam lists an Early Access launch in 2027 without a specific day.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "BLACKFROST: The Long Dark 2",
+        "id": "blackfrost-the-long-dark-2"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/tZV9pWJmDPWcQTbL6fZ9f9.jpg",
+      "steamPages": [
+        {
+          "name": "BLACKFROST: The Long Dark 2",
+          "url": "https://store.steampowered.com/app/1586260/BLACKFROST_The_Long_Dark_2/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-17T19:00:00Z"
+    },
+    {
+      "id": "gamemaker-restructuring-layoffs-december-2026",
+      "headline": "GameMaker announces layoffs and company restructuring",
+      "summary": "GameMaker head Russel Kay confirmed job cuts as the company restructures its business to remain sustainable. The number of affected employees was not disclosed. The engine's smaller core team will continue product development and community collaboration. The announcement follows earlier changes to the licensing model for its next-generation runtime, though the company did not identify those changes as the cause of the layoffs.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/9fdcac4b56f642b31b2b4cb17fdd63f6.jpg",
+      "changeType": "new",
+      "updatedAt": "2026-12-17T19:00:00Z"
     }
   ]
 }
