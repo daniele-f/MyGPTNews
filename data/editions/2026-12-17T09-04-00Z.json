@@ -2,7 +2,7 @@
   "id": "2026-12-17T09:04:00Z",
   "date": "2026-12-17",
   "publishedAt": "2026-12-17T09:04:00Z",
-  "updatedAt": "2026-12-17T09:04:00Z",
+  "updatedAt": "2026-12-17T14:03:57Z",
   "stories": [
     {
       "id": "squadron-42-june-2027-release-date-december-2026",
@@ -71,6 +71,60 @@
           "url": "https://store.steampowered.com/app/3357650/"
         }
       ]
+    },
+    {
+      "id": "nioh-3-bloody-insurrection-launch-december-2026",
+      "headline": "Nioh 3 launches Bloody Insurrection, its final story expansion",
+      "summary": "Koei Tecmo confirmed the second DLC is now available on PC and PS5 on December 17. Set in Shimabara in 1638, it concludes the conspiracy introduced in Hell Rising and adds new enemies, Guardian Spirits, martial arts and magic. The Battlefield of Carnage adds an endgame challenge with floor bosses, while Nioh's Journey unlocks the highest-rarity Ethereal equipment for players who own both DLCs and have completed Enlightened One's Journey. The Complete Edition is planned for January 28, 2027, including the franchise's Xbox debut.",
+      "categories": [
+        "Releases",
+        "Updates"
+      ],
+      "game": {
+        "name": "Nioh 3",
+        "id": "nioh-3"
+      },
+      "sourceUrl": "https://koei-tecmo-europe-pressroom.prezly.com/a-bloody-insurrection-awaits-in-nioh-3s-second-dlc-now-available",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4003960/263e6848efa304cf715a733b3406038c201285a4/header.jpg?t=1797485572",
+      "steamPages": [
+        {
+          "name": "Nioh 3 Bloody Insurrection",
+          "url": "https://store.steampowered.com/app/4003960/"
+        },
+        {
+          "name": "Nioh 3",
+          "url": "https://store.steampowered.com/app/3681010/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-17T14:03:57Z"
+    },
+    {
+      "id": "marathon-free-starter-edition-march-2027",
+      "headline": "Marathon announces a free Starter Edition for March 2027",
+      "summary": "Bungie plans to launch a free Starter Edition alongside the Evolved update in March 2027. New players will be able to join friends, earn loot and sample activities on Tau Ceti IV, with an option to upgrade to the full game. Existing owners retain their current access. The exact selection of free activities and launch day have not yet been announced; this is not a switch to an entirely free-to-play model.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Marathon",
+        "id": "marathon"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/dqZaALCQZnYquUqr5afbRF.jpg",
+      "steamPages": [
+        {
+          "name": "Marathon",
+          "url": "https://store.steampowered.com/app/3065800/",
+          "releaseDate": "2026-03-05T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-17T14:03:57Z"
     }
   ]
 }
