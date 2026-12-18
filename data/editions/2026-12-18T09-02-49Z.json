@@ -2,7 +2,7 @@
   "id": "2026-12-18T09:02:49Z",
   "date": "2026-12-18",
   "publishedAt": "2026-12-18T09:02:49Z",
-  "updatedAt": "2026-12-18T09:02:49Z",
+  "updatedAt": "2026-12-18T14:04:15Z",
   "stories": [
     {
       "id": "wow-forever-hardcore-ruleset-february-2027",
@@ -59,6 +59,87 @@
       "sourceUrl": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
       "publishedAt": "2026-12-17T15:08:00Z",
       "featured": false
+    },
+    {
+      "id": "guild-wars-3-vahti-playable-species-december-2026",
+      "headline": "Guild Wars 3 reveals the vahti as its fourth playable species",
+      "summary": "ArenaNet revealed the vahti on December 17, a nomadic people originating from the Vael and new to the series. They join humans, kodan and asura as the four playable species at launch. Beta testing is planned to begin in autumn 2027, while the full release date remains unannounced.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Guild Wars 3",
+        "id": "guild-wars-3"
+      },
+      "sourceUrl": "https://www.guildwars3.com/en/news/playable-species-spotlight-vahti",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://d169gnos68toqd.cloudfront.net/moon-announce/attachments/lojkfgz6sm58gx6anpabsgjb-species-lineup.full.png",
+      "steamPages": [
+        {
+          "name": "Guild Wars 3",
+          "url": "https://store.steampowered.com/app/4743930/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-18T14:04:15Z"
+    },
+    {
+      "id": "company-of-heroes-definitive-edition-february-2027-release-date",
+      "headline": "Company of Heroes - Definitive Edition launches February 11, 2027",
+      "summary": "Relic Entertainment confirmed the PC release date on December 17. The modernization bundles the original game and both expansions, adds improved textures and lighting, 64-bit support, ultrawide interface improvements, customizable controls and a new Ruthless AI difficulty. Multiplayer supports up to eight players. Owners of the original on Steam are eligible for a 30% veteran discount; the announced US price is $29.99.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Company of Heroes - Definitive Edition",
+        "id": "company-of-heroes-definitive-edition"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/4691270/view/693154906269286932",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4691270/dfd016c3d497bd55a3f501ac38b013cb2e4c0461/header.jpg?t=1797523117",
+      "steamPages": [
+        {
+          "name": "Company of Heroes - Definitive Edition",
+          "url": "https://store.steampowered.com/app/4691270/",
+          "releaseDate": "2027-02-11T00:00:00Z"
+        },
+        {
+          "name": "Company of Heroes",
+          "url": "https://store.steampowered.com/app/228200/",
+          "releaseDate": "2006-09-11T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-18T14:04:15Z"
+    },
+    {
+      "id": "steam-client-offline-mode-improvements-december-2026",
+      "headline": "Steam update lets Steam Deck enter Offline Mode without internet access",
+      "summary": "Valve's December 16 client update removes the previous restriction on entering Offline Mode in Big Picture Mode and on Steam Deck after losing connectivity. Steam also saves achievement artwork and profile avatars locally and retains most previously loaded game activity entries. Games that independently require online services are not made playable offline by this change.",
+      "categories": [
+        "Updates"
+      ],
+      "sourceUrl": "https://store.steampowered.com/news/app/593110/view/678517573151623452",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-18T14:04:15Z"
+    },
+    {
+      "id": "sony-ps6-transition-memory-costs-december-2026",
+      "headline": "Sony CEO sees no need to rush the PlayStation 6 transition",
+      "summary": "Sony president Hiroki Totoki says strong PS5 engagement and rising memory costs reduce the urgency of a generational transition. He said PS5 sales have reached 100 million units and that Sony has secured a portion of the memory it expects to need next fiscal year. Pricing and profitability remain concerns. No PlayStation 6 launch date or price was announced.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://www.videogameschronicle.com/files/2024/09/playstation-30th-annivesary-pre-orders-320x180.jpg",
+      "changeType": "new",
+      "updatedAt": "2026-12-18T14:04:15Z"
     }
   ]
 }
