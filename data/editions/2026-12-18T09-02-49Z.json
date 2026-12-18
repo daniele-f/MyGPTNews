@@ -2,7 +2,7 @@
   "id": "2026-12-18T09:02:49Z",
   "date": "2026-12-18",
   "publishedAt": "2026-12-18T09:02:49Z",
-  "updatedAt": "2026-12-18T14:04:15Z",
+  "updatedAt": "2026-12-18T19:01:17Z",
   "stories": [
     {
       "id": "wow-forever-hardcore-ruleset-february-2027",
@@ -140,6 +140,107 @@
       "imageUrl": "https://www.videogameschronicle.com/files/2024/09/playstation-30th-annivesary-pre-orders-320x180.jpg",
       "changeType": "new",
       "updatedAt": "2026-12-18T14:04:15Z"
+    },
+    {
+      "id": "007-first-light-sequel-announced-december-2026",
+      "headline": "007 First Light sequel confirmed by IO Interactive",
+      "summary": "IO Interactive and Amazon MGM Studios confirmed on December 18 that a follow-up to the Bond origin story is in development. IO Interactive will develop and publish the sequel, building on the original's international adventure, gadgets and flexible approach to missions. The original exceeded five million copies sold as of December 15. No sequel release date or platforms were announced. The original is scheduled to arrive on Nintendo Switch 2 on March 18, 2027.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "007 First Light",
+        "id": "007-first-light"
+      },
+      "sourceUrl": "https://ioi.dk/007firstlightgame/news/2026/007-first-light-sequel-announced",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cms.ioi.dk/media/42go2mm4/sequel_announcementlogo_1500.jpg?hmac=2727fa78acbd18e659a3f4ce93ccfe4e816070aff9b3bbfd24692d0c6e4b486b&quality=78",
+      "steamPages": [
+        {
+          "name": "007 First Light",
+          "url": "https://store.steampowered.com/app/3768760/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-18T19:01:17Z"
+    },
+    {
+      "id": "queens-domain-500k-sales-december-2026",
+      "headline": "Queen's Domain surpasses 500,000 copies sold",
+      "summary": "Freshly Baked Games announced the milestone on December 17, less than seven weeks after the retro fantasy action RPG launched on October 30. The two-person development team also released an accolades trailer. The game combines interconnected exploration and stamina-based combat, and the developer announced a 20% Steam Winter Sale discount running through January 4, 2027. No platform-specific sales breakdown was disclosed.",
+      "categories": [
+        "Industry News",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Queen's Domain",
+        "id": "queens-domain"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/1799840/view/687525406740316366",
+      "publishedAt": "2026-12-17T14:31:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn.jpg",
+      "steamPages": [
+        {
+          "name": "Queen's Domain",
+          "url": "https://store.steampowered.com/app/1799840/",
+          "releaseDate": "2026-10-30T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-18T19:01:17Z"
+    },
+    {
+      "id": "destiny-2-fan-restoration-projects-end-december-2026",
+      "headline": "Destiny 2 fan restoration projects end after talks with Bungie",
+      "summary": "Project Dawn, Project Sunrise and Project Golden Age announced that they are ending development after meeting with Bungie to discuss the franchise's future. Dawn aimed to restore the Red War campaign, Sunrise worked on archived and custom content, and Golden Age pursued a PC port of the original Destiny. The teams described their decisions as voluntary rather than the result of legal threats. Bungie's own plans to restore vaulted content are still in development.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "Destiny 2",
+        "id": "destiny-2"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1085660/0ccf0dc0a8c4ec078db7ab99ddc820b2fa884441/header.jpg?t=1781815889",
+      "steamPages": [
+        {
+          "name": "Destiny 2",
+          "url": "https://store.steampowered.com/app/1085660/",
+          "releaseDate": "2019-10-01T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-18T19:01:17Z"
+    },
+    {
+      "id": "cyan-worlds-rand-miller-retirement-december-2026",
+      "headline": "Myst co-creator Rand Miller retires from Cyan Worlds on January 1",
+      "summary": "Cyan Worlds co-founder Rand Miller will retire on January 1, 2027. Hannah Gamiel will take over as CEO and Eric A. Anderson has been promoted to chief creative officer. Both have led the studio's day-to-day operations since 2019. The team is focusing on a new game in the Myst universe, codenamed Mudfish, following its modern remakes of Myst and Riven. No release date for Mudfish has been announced.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/huj3bmg98bbtawEbyaFioM.jpg",
+      "steamPages": [
+        {
+          "name": "Myst",
+          "url": "https://store.steampowered.com/app/1255560/",
+          "releaseDate": "2021-08-26T00:00:00Z"
+        },
+        {
+          "name": "Riven",
+          "url": "https://store.steampowered.com/app/1712350/",
+          "releaseDate": "2024-06-25T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-18T19:01:17Z"
     }
   ]
 }
