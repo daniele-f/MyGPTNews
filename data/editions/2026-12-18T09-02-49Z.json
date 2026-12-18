@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-18T09:02:49Z",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-18T09:02:49Z",
+  "updatedAt": "2026-12-18T09:02:49Z",
+  "stories": [
+    {
+      "id": "wow-forever-hardcore-ruleset-february-2027",
+      "headline": "World of Warcraft: Forever announces Hardcore launch for February 5",
+      "summary": "Blizzard has scheduled the permanent-death ruleset for February 5, 2027 at 00:00. It is already available on the public test realm. Dead characters cannot resurrect in Hardcore, but can transfer to another ruleset and resume playing there; they cannot return to Hardcore. Existing non-Hardcore Legacy Points do not carry into the new mode, and 12 points will be available from Hardcore-exclusive achievements at launch.",
+      "categories": [
+        "Announcements",
+        "Updates"
+      ],
+      "game": {
+        "name": "World of Warcraft: Forever",
+        "id": "world-of-warcraft-forever",
+        "url": "https://worldofwarcraft.blizzard.com/en-us/forever/"
+      },
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "featured": true
+    },
+    {
+      "id": "runescape-linux-launcher-beta-december-2026",
+      "headline": "RuneScape launches its official Linux launcher beta",
+      "summary": "Jagex officially released a standalone Linux launcher beta on December 15 after a soft launch the day before. Testing has focused on recent Ubuntu versions, although other distributions may work. Known issues include software rendering on NVIDIA systems using Wayland, graphics settings failing to persist and occasional freezes on exit. Fixes are planned for 2027; native Vulkan support on Linux remains a future goal. The separate Steam listing still lists Windows and macOS rather than native Linux support.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "RuneScape",
+        "id": "runescape"
+      },
+      "sourceUrl": "https://rs.runescape.com/news/19772-the-runescape-linux-launcher-beta-is-here",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.runescape.com/assets/img/external/news/2026/12/checkinheader.png",
+      "steamPages": [
+        {
+          "name": "RuneScape",
+          "url": "https://store.steampowered.com/app/1343400/",
+          "releaseDate": "2020-10-14T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "gta-vi-circana-us-november-sales-record-december-2026",
+      "headline": "Grand Theft Auto VI drives record US games spending in November",
+      "summary": "Circana's November figures, reported on December 17, put US video game spending at $7.14 billion, up 31% year over year and above the previous November record of $6.97 billion in 2020. Rockstar's new release had the biggest US game launch by dollar sales and became the top-selling title on both PlayStation 5 and Xbox Series consoles in its first month. Hardware spending increased 56% to $1.1 billion, with Switch 2 leading unit and dollar sales.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "Grand Theft Auto VI",
+        "id": "grand-theft-auto-vi",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      "sourceUrl": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+      "publishedAt": "2026-12-17T15:08:00Z",
+      "featured": false
+    }
+  ]
+}
