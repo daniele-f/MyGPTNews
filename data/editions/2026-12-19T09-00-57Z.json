@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-19T09:00:57Z",
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-19T09:00:57Z",
+  "updatedAt": "2026-12-19T09:00:57Z",
+  "stories": [
+    {
+      "id": "ace-combat-8-free-demo-december-2026",
+      "headline": "ACE COMBAT 8: WINGS OF THEVE launches a free Steam demo",
+      "summary": "Bandai Namco released a free demo on December 18 covering the first four campaign missions and selected training sections. Campaign progress carries over to the full game; online mode is unavailable in the demo. The standard and Deluxe editions were also advertised at 30% off through January 4, 2027.",
+      "categories": [
+        "Deals & Events",
+        "Updates"
+      ],
+      "game": {
+        "name": "ACE COMBAT 8: WINGS OF THEVE",
+        "id": "ace-combat-8-wings-of-theve"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4.png",
+      "steamPages": [
+        {
+          "name": "ACE COMBAT 8: WINGS OF THEVE",
+          "url": "https://store.steampowered.com/app/2288340/"
+        }
+      ]
+    },
+    {
+      "id": "palworld-epic-delisting-fortnite-crossover-december-2026",
+      "headline": "Epic temporarily removes Palworld and cancels planned Fortnite crossover",
+      "summary": "After launching Palworld on its store on December 15, Epic removed it and cancelled the planned cosmetic promotion. Epic said purchasers would receive a refund and retain the game at no cost. The company intends to restore the listing, but did not disclose the cause or a return date. The game remains listed on Steam.",
+      "categories": [
+        "Industry News",
+        "Updates"
+      ],
+      "game": {
+        "name": "Palworld",
+        "id": "palworld"
+      },
+      "sourceUrl": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/ZrV4Hm6F2BXLbVX54J3eTh.jpg",
+      "steamPages": [
+        {
+          "name": "Palworld",
+          "url": "https://store.steampowered.com/app/1623730/"
+        }
+      ]
+    },
+    {
+      "id": "steam-next-fest-replacement-events-policy-december-2026",
+      "headline": "Valve rules out third-party demo festivals replacing February's Steam Next Fest",
+      "summary": "Valve is revising its policies for third-party Steam events, prioritizing defined themes and reducing overlap between showcases. Broad demo-focused events will not qualify under the updated requirements. Valve cited the same build-review backlog that led to the cancellation of February 2027's Next Fest, and will not accept proposed replacement events of that type.",
+      "categories": [
+        "Industry News",
+        "Deals & Events"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/rb6dXdQqbw9PMGNwL5V5ha.jpg"
+    },
+    {
+      "id": "torpedia-ahwoo-alpha-launch-december-2026",
+      "headline": "Torpedia launches on Ahwoo ahead of its planned Steam release",
+      "summary": "RocketWerkz's single-player submarine management game became available on Ahwoo on December 14. Players construct and upgrade a mobile underwater base, manage their crew and explore deeper waters. The developer plans a Steam release in early 2027. The launch is receiving fresh coverage following PC Gamer's December 19 report.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Torpedia",
+        "id": "torpedia",
+        "url": "https://ahwoo.com/app/511869/torpedia"
+      },
+      "sourceUrl": "https://ahwoo.com/news/6977487/torpedia/torpedia-available-now",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://media.ahwoo.com/01a27297-ab90-794d-a235-cdb7acdec1c1"
+    }
+  ]
+}
