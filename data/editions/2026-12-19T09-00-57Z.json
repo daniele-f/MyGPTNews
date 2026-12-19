@@ -2,7 +2,7 @@
   "id": "2026-12-19T09:00:57Z",
   "date": "2026-12-19",
   "publishedAt": "2026-12-19T09:00:57Z",
-  "updatedAt": "2026-12-19T09:00:57Z",
+  "updatedAt": "2026-12-19T14:07:13Z",
   "stories": [
     {
       "id": "ace-combat-8-free-demo-december-2026",
@@ -79,6 +79,57 @@
       "publishedAt": "2026-12-14T00:00:00Z",
       "featured": false,
       "imageUrl": "https://media.ahwoo.com/01a27297-ab90-794d-a235-cdb7acdec1c1"
+    },
+    {
+      "id": "vampire-party-free-launch-december-2026",
+      "headline": "Vampire Party launches free to keep for a limited time",
+      "summary": "Vampire Survivors developer poncle released a small party game on December 18. Up to four players compete by throwing rocks, missiles and special weapons, with local and online multiplayer and solo play. Steam is offering the game free to keep until December 20 at 17:00, after which it becomes a paid title.",
+      "categories": [
+        "Releases",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Vampire Party",
+        "id": "vampire-party"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/1794680/view/562550611789218288",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
+      "steamPages": [
+        {
+          "name": "Vampire Party",
+          "url": "https://store.steampowered.com/app/5711280/",
+          "releaseDate": "2026-12-18T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-19T14:07:13Z"
+    },
+    {
+      "id": "fallout-76-raven-rock-hideouts-roadmap-december-2026",
+      "headline": "Fallout 76 reveals Raven Rock expansion and opens Hideouts testing",
+      "summary": "Bethesda's December 18 directors' letter outlines plans for 2027. Raven Rock will expand the map into the Capital Wasteland and tell a story set before Fallout 3, with public testing planned for early 2027. Hideouts, a more challenging bounty-hunting activity featuring a rival hunter called The Drifter, is already available on the Steam Public Test Server and planned for spring. Bethesda is also exploring changes to raids and further pet and fishing improvements.",
+      "categories": [
+        "Announcements",
+        "Updates"
+      ],
+      "game": {
+        "name": "Fallout 76",
+        "id": "fallout-76"
+      },
+      "sourceUrl": "https://fallout.bethesda.net/en-EU/news/fallout-76-letter-from-the-directors-2026-recap",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "steamPages": [
+        {
+          "name": "Fallout 76",
+          "url": "https://store.steampowered.com/app/1151340/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-19T14:07:13Z"
     }
   ]
 }
