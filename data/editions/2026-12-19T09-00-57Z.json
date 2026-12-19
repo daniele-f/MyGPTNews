@@ -2,7 +2,7 @@
   "id": "2026-12-19T09:00:57Z",
   "date": "2026-12-19",
   "publishedAt": "2026-12-19T09:00:57Z",
-  "updatedAt": "2026-12-19T14:07:13Z",
+  "updatedAt": "2026-12-19T18:57:06Z",
   "stories": [
     {
       "id": "ace-combat-8-free-demo-december-2026",
@@ -130,6 +130,31 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-19T14:07:13Z"
+    },
+    {
+      "id": "raft-the-deep-expansion-announced-december-2026",
+      "headline": "Raft announces its first expansion, The Deep",
+      "summary": "Redbeet Interactive revealed The Deep on December 18, the first expansion for its ocean survival game. A diving bell transports survivors beneath the surface to explore new underwater biomes, submerged ruins and mysterious facilities, with puzzles and new story discoveries. The expansion is planned for early 2027; an exact release date and price have not been announced.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Raft",
+        "id": "raft"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf.jpg",
+      "steamPages": [
+        {
+          "name": "Raft",
+          "url": "https://store.steampowered.com/app/648800/",
+          "releaseDate": "2022-06-20T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-19T18:57:06Z"
     }
   ]
 }
