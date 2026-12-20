@@ -2,7 +2,7 @@
   "id": "2026-12-20T08:59:46Z",
   "date": "2026-12-20",
   "publishedAt": "2026-12-20T08:59:46Z",
-  "updatedAt": "2026-12-20T08:59:46Z",
+  "updatedAt": "2026-12-20T13:59:18Z",
   "stories": [
     {
       "id": "the-witcher-4-investigations-and-monster-hunting-december-2026",
@@ -77,6 +77,32 @@
         "bioshock-remake-and-memento-mori-game-awards-2026",
         "bioshock-remake-rapture-combat-narrative-details-2026-12-11"
       ]
+    },
+    {
+      "id": "megabonk-danidev-creator-reveal-december-2026",
+      "headline": "Megabonk creator revealed as YouTuber DaniDev",
+      "summary": "In a video published December 18, developer Dani confirmed he created the hit 3D action roguelike under the pseudonym vedinad to test whether a game could succeed without promotion to his existing audience. He reports that Megabonk has sold four million copies. The Steam listing now credits both vedinad and Dani, and the game was advertised at 45% off during the Steam Winter Sale when checked on December 20.",
+      "categories": [
+        "Industry News",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Megabonk",
+        "id": "megabonk"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/48BpkAiiiMwcokqnQauHvN.jpg",
+      "steamPages": [
+        {
+          "name": "Megabonk",
+          "url": "https://store.steampowered.com/app/3405340/",
+          "releaseDate": "2025-09-18T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-20T13:59:18Z"
     }
   ]
 }
