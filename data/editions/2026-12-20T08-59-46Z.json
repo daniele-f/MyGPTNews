@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-20T08:59:46Z",
+  "date": "2026-12-20",
+  "publishedAt": "2026-12-20T08:59:46Z",
+  "updatedAt": "2026-12-20T08:59:46Z",
+  "stories": [
+    {
+      "id": "the-witcher-4-investigations-and-monster-hunting-december-2026",
+      "headline": "The Witcher 4 aims for more reactive investigations and monster hunts",
+      "summary": "CD Projekt Red narrative director Philipp Weber says the team wants players' interpretation of clues to affect quest outcomes rather than simply collecting evidence to trigger a predetermined conclusion. Side quests will continue to explore different genres while retaining the series' tone. In a separate [developer interview](https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/), game director Sebastian Kalemba also confirmed new and redesigned returning monsters, with environmental sounds, scents and Ciri's focus mode intended to help players anticipate encounters.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "The Witcher 4",
+        "id": "the-witcher-4"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/R2DAkfnnn9DAxm2iG8wjcA.jpg",
+      "steamPages": [
+        {
+          "name": "The Witcher 4",
+          "url": "https://store.steampowered.com/app/5660540/"
+        }
+      ],
+      "relatedArticleIds": [
+        "the-witcher-4-2028-world-on-the-brink-december-2026",
+        "the-witcher-4-character-builds-interactive-scenes-december-2026"
+      ]
+    },
+    {
+      "id": "persona-4-revival-pc-system-requirements-december-2026",
+      "headline": "Persona 4 Revival reveals PC system requirements",
+      "summary": "Atlus has listed the remake's PC specifications on Steam. For 1080p at 30 FPS on low settings, the minimum is a Core i7-10700K or Ryzen 5 3600 paired with a GTX 1070 or RX 590. For 1080p at 60 FPS on high settings, it recommends a Core i7-12700K or Ryzen 7 7700X and an RTX 3070 Ti or RX 6750 XT. Both configurations require Windows 11, 16 GB of RAM, DirectX 12 and 65 GB of available storage.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Persona 4 Revival",
+        "id": "persona-4-revival"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/MMKtGTRMH4GYhxPut6LeF4.jpg",
+      "steamPages": [
+        {
+          "name": "Persona 4 Revival",
+          "url": "https://store.steampowered.com/app/2963950/"
+        }
+      ]
+    },
+    {
+      "id": "bioshock-remake-ken-levine-consultation-december-2026",
+      "headline": "BioShock remake: Ken Levine clarifies his limited involvement",
+      "summary": "The original BioShock creator says he spoke with 2K representatives for roughly half an hour about changes he might make to the original game, but is not substantially involved in the remake's development. He expressed interest in seeing the finished project. Certain Affinity and Lightkeeper are developing the remake, which is planned for early 2028.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "BioShock",
+        "id": "bioshock-remake"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1797288061",
+      "steamPages": [
+        {
+          "name": "BioShock",
+          "url": "https://store.steampowered.com/app/4029400/"
+        }
+      ],
+      "relatedArticleIds": [
+        "bioshock-remake-and-memento-mori-game-awards-2026",
+        "bioshock-remake-rapture-combat-narrative-details-2026-12-11"
+      ]
+    }
+  ]
+}
