@@ -2,7 +2,7 @@
   "id": "2026-12-21T08:59:43Z",
   "date": "2026-12-21",
   "publishedAt": "2026-12-21T08:59:43Z",
-  "updatedAt": "2026-12-21T14:00:00Z",
+  "updatedAt": "2026-12-21T19:04:38Z",
   "stories": [
     {
       "id": "star-wars-the-old-republic-2027-roadmap-directx-12",
@@ -67,6 +67,46 @@
       "imageUrl": "https://cdn.mos.cms.futurecdn.net/UDvzxaYfosU5XZWqWJs2cR.png",
       "changeType": "new",
       "updatedAt": "2026-12-21T14:00:00Z"
+    },
+    {
+      "id": "metal-gear-solid-master-collection-mgsm2fix-60fps-december-2026",
+      "headline": "Metal Gear Solid gets 60 FPS rendering with MGSM2Fix 4.0",
+      "summary": "The community-made MGSM2Fix mod adds interpolated 60 FPS rendering to the original Metal Gear Solid in the Master Collection without changing game speed. PAL versions gain an optional 60 Hz mode that raises their usual 25 FPS to 30 FPS. The mod also adds a correctly proportioned widescreen HUD, movement in first-person mode and assorted fixes. PC Gamer reported on December 19 that version 4.0.5 was available. This is an unofficial modification, not a Konami update.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "METAL GEAR SOLID - Master Collection Version",
+        "id": "metal-gear-solid-master-collection-version",
+        "headlineName": "Metal Gear Solid"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2131630/header.jpg?t=1782165092",
+      "steamPages": [
+        {
+          "name": "METAL GEAR SOLID - Master Collection Version",
+          "url": "https://store.steampowered.com/app/2131630/",
+          "releaseDate": "2023-10-24T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-21T19:04:38Z"
+    },
+    {
+      "id": "sony-playstation-us-tariff-refund-lawsuit-ruling-december-2026",
+      "headline": "US judge rules Sony does not owe PlayStation customers tariff refunds",
+      "summary": "A US federal judge rejected a consumer claim that Sony must pass government tariff refunds on to buyers of PlayStation consoles. The court found that the original sales contracts did not promise customers a payment if Sony later recovered the tariffs. Sony had previously estimated that it could receive approximately ¥80 billion in refunds, largely attributable to its gaming division. Separate claims involving Nintendo and Microsoft have not reached the same final outcome.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://www.videogameschronicle.com/files/2025/03/IMG_1331-e1778073030403-320x202.jpeg",
+      "changeType": "new",
+      "updatedAt": "2026-12-21T19:04:38Z"
     }
   ]
 }
