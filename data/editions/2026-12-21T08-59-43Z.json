@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-21T08:59:43Z",
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-21T08:59:43Z",
+  "updatedAt": "2026-12-21T08:59:43Z",
+  "stories": [
+    {
+      "id": "star-wars-the-old-republic-2027-roadmap-directx-12",
+      "headline": "Star Wars: The Old Republic outlines 2027 roadmap and DirectX 12 upgrades",
+      "summary": "In a December 20 anniversary letter, executive producer Keith Kanneg outlined plans for 2027. The MMORPG will continue its Masters of the Force storyline, introduce Master Mode for the Children of Nul Operation and revise Galactic Seasons and PvP seasonal content. The first DirectX 12 technical test is underway, with new shaders, lighting and performance improvements planned for next year. More roadmap details will follow in the first developer livestream of 2027.",
+      "categories": [
+        "Announcements",
+        "Updates"
+      ],
+      "game": {
+        "name": "Star Wars: The Old Republic",
+        "id": "star-wars-the-old-republic"
+      },
+      "sourceUrl": "https://www.swtor.com/info/news/a-letter-from-executive-producer-keith-kanneg-celebrating-swtors-15th-anniversary/",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://www.swtor.com/wp-content/uploads/2026/12/MastersofhteForce-2-1024x576.png",
+      "steamPages": [
+        {
+          "name": "Star Wars: The Old Republic",
+          "url": "https://store.steampowered.com/app/1286830/",
+          "releaseDate": "2011-12-20T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
