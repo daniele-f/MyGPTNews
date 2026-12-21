@@ -2,7 +2,7 @@
   "id": "2026-12-21T08:59:43Z",
   "date": "2026-12-21",
   "publishedAt": "2026-12-21T08:59:43Z",
-  "updatedAt": "2026-12-21T08:59:43Z",
+  "updatedAt": "2026-12-21T14:00:00Z",
   "stories": [
     {
       "id": "star-wars-the-old-republic-2027-roadmap-directx-12",
@@ -27,6 +27,46 @@
           "releaseDate": "2011-12-20T00:00:00Z"
         }
       ]
+    },
+    {
+      "id": "dokev-december-2026-gameplay-development-update",
+      "headline": "DokeV showcases new gameplay ahead of its 2028 release",
+      "summary": "Pearl Abyss released new work-in-progress gameplay footage on December 16, showing a Korean-inspired coastal city, skateboarding, bicycle traversal, combat alongside collectible Dokebi and activities including baseball, soccer and traditional Korean games. The studio is targeting a simultaneous worldwide PC and console launch in 2028. The new footage expands on the release window previously disclosed in its financial reporting.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "DokeV",
+        "id": "dokev",
+        "url": "https://dokev.pearlabyss.com/en/Main/Index"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/Bz7gG8oyZmS4gMcAf5CTTF.jpg",
+      "relatedArticleIds": [
+        "dokev-late-2028-pearl-abyss-ai-production-update"
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-21T14:00:00Z"
+    },
+    {
+      "id": "firestorm-totem-arts-free-pc-release-december-2026",
+      "headline": "Firestorm launches as a free 48-player Command & Conquer fan game",
+      "summary": "Totem Arts released Firestorm on December 18. The free PC game combines first-person combat with real-time strategy in the Tiberian Sun setting, with 48-player battles, customizable classes, base construction, resource gathering and controllable ground and air vehicles. Players can obtain it through the developer's own launcher rather than Steam. It is an unofficial fan project and is not endorsed by EA.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Firestorm",
+        "id": "firestorm"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/UDvzxaYfosU5XZWqWJs2cR.png",
+      "changeType": "new",
+      "updatedAt": "2026-12-21T14:00:00Z"
     }
   ]
 }
