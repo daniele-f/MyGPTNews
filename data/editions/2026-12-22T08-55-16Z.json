@@ -2,7 +2,7 @@
   "id": "2026-12-22T08:55:16Z",
   "date": "2026-12-22",
   "publishedAt": "2026-12-22T08:55:16Z",
-  "updatedAt": "2026-12-22T08:55:16Z",
+  "updatedAt": "2026-12-22T14:02:21Z",
   "stories": [
     {
       "id": "dune-awakening-companions-year-of-the-fremen-2027",
@@ -67,6 +67,25 @@
       "publishedAt": "2026-12-21T00:00:00Z",
       "featured": false,
       "imageUrl": "https://cdn.mos.cms.futurecdn.net/sBhdWNwskSVNzixNEqXPJP.jpg"
+    },
+    {
+      "id": "wow-forever-blizzard-balance-hotfix-cadence-december-2026",
+      "headline": "World of Warcraft: Forever plans to ease its rapid balance changes",
+      "summary": "Blizzard says the scale and frequency of the balance changes seen during the past month are not intended to continue. In a December 19 community letter, the team explained that early adjustments were necessary while players were leveling and gearing up. Recent hotfixes have changed raid difficulty, profession progression and baseline stamina. Blizzard intends to discuss future content and systems in the new year, but has not announced a specific patch schedule.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "World of Warcraft: Forever",
+        "id": "world-of-warcraft-forever",
+        "url": "https://worldofwarcraft.blizzard.com/en-us/forever/"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-rapid-fire-balance-changes-will-not-be-the-norm-going-forward-say-devs/",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/bfhGbCd7pmPGqWegbfudjC.png",
+      "changeType": "new",
+      "updatedAt": "2026-12-22T14:02:21Z"
     }
   ]
 }
