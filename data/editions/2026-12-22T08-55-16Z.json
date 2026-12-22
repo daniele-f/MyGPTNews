@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-22T08:55:16Z",
+  "date": "2026-12-22",
+  "publishedAt": "2026-12-22T08:55:16Z",
+  "updatedAt": "2026-12-22T08:55:16Z",
+  "stories": [
+    {
+      "id": "dune-awakening-companions-year-of-the-fremen-2027",
+      "headline": "Dune: Awakening unveils recruitable companions and its 2027 roadmap",
+      "summary": "On December 21, Funcom revealed a companion system arriving in early 2027 for both solo and multiplayer games. Players will rescue prisoners, rehabilitate them at their bases and develop their abilities through exploration and combat. Recruits can also work at stations to improve crafting efficiency or reduce energy use. Crossplay is scheduled for January, with two more major feature updates and an expansion planned for 2027. Funcom also announced a 50% holiday discount on Steam.",
+      "categories": [
+        "Announcements",
+        "Updates"
+      ],
+      "game": {
+        "name": "Dune: Awakening",
+        "id": "dune-awakening"
+      },
+      "sourceUrl": "https://pr.funcom.com/Dune-Awakening-introduces-Companions-in-early-2027",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://imgeucdn.gamespress.com/cdn/files/Funcom/2026/12/211241-7d8b649b/YEAR_OF_THE_FREMEN_1920x1080_-.png?bgcolor=transparent&format=png&mode=max&otf=y&quality=90&sky=c909278bbb59c3c32f4f90af54e78e427a839cc79b31ff66f8a70a7d93f2f23a&w=750",
+      "steamPages": [
+        {
+          "name": "Dune: Awakening",
+          "url": "https://store.steampowered.com/app/1172710/"
+        }
+      ]
+    },
+    {
+      "id": "destiny-2-bungie-future-development-focus-february-2027",
+      "headline": "Bungie promises a February update on the future of Destiny 2",
+      "summary": "Bungie product lead Josh Deane said the studio will devote most of its development resources to the future of Destiny in 2027, including restoring vaulted content and preparing for what comes after Destiny 2. Further details are expected in February; no successor or release date has been formally announced. Deane also reported stronger-than-expected engagement after Marathon's Symbiosis update and highlighted the game's planned March update.",
+      "categories": [
+        "Announcements",
+        "Industry News"
+      ],
+      "game": {
+        "name": "Destiny 2",
+        "id": "destiny-2"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/cWLUpPUGjpr98xYxK9yyTR.jpg",
+      "steamPages": [
+        {
+          "name": "Destiny 2",
+          "url": "https://store.steampowered.com/app/1085660/",
+          "releaseDate": "2019-10-01T00:00:00Z"
+        },
+        {
+          "name": "Marathon",
+          "url": "https://store.steampowered.com/app/3065800/",
+          "releaseDate": "2026-03-05T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "kim-swift-larkspur-interactive-new-studio-2026",
+      "headline": "Portal designer Kim Swift launches independent studio Larkspur Interactive",
+      "summary": "Kim Swift has revealed a new independent studio founded in March 2026 with former Xbox colleagues Omar Rodriguez and Patrick Shettlesworth. Larkspur Interactive intends to create welcoming multiplayer experiences based on original intellectual property. Its first game is in development and is expected to be announced in 2027. No title, release date or platforms have been disclosed.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/sBhdWNwskSVNzixNEqXPJP.jpg"
+    }
+  ]
+}
