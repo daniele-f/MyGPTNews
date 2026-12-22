@@ -2,7 +2,7 @@
   "id": "2026-12-22T08:55:16Z",
   "date": "2026-12-22",
   "publishedAt": "2026-12-22T08:55:16Z",
-  "updatedAt": "2026-12-22T14:02:21Z",
+  "updatedAt": "2026-12-22T18:55:31Z",
   "stories": [
     {
       "id": "dune-awakening-companions-year-of-the-fremen-2027",
@@ -86,6 +86,49 @@
       "imageUrl": "https://cdn.mos.cms.futurecdn.net/bfhGbCd7pmPGqWegbfudjC.png",
       "changeType": "new",
       "updatedAt": "2026-12-22T14:02:21Z"
+    },
+    {
+      "id": "mass-effect-universe-prototype-biotic-abilities-december-2026",
+      "headline": "Mass Effect Universe prototype footage reveals planned combat abilities",
+      "summary": "Former BioWare senior animator Charles Icay shared early gameplay clips from the cancelled Mass Effect project. They demonstrate an experimental biotic grenade that could incapacitate opponents or let the player teleport to its destination and trigger an area-of-effect attack. The footage is a look at abandoned development work, not an announcement that the game has resumed production.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "Mass Effect Universe",
+        "id": "mass-effect-universe"
+      },
+      "sourceUrl": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://www.videogameschronicle.com/files/2022/11/mass-effect-4-teaser-320x180.jpg",
+      "changeType": "new",
+      "updatedAt": "2026-12-22T18:55:31Z"
+    },
+    {
+      "id": "onimusha-way-of-the-sword-developers-future-franchise-december-2026",
+      "headline": "Onimusha: Way of the Sword developers hope for more frequent franchise releases",
+      "summary": "Director Satoru Nihei and producer Akihito Kadowaki would like the series to return more regularly following its revival in September. They discussed retaining distinctive mechanics such as the Oni Gauntlet while exploring fresh gameplay ideas, and expressed interest in other media. Way of the Sword has surpassed two million sales, according to VGC. No sequel or production schedule has been confirmed.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "Onimusha: Way of the Sword",
+        "id": "onimusha-way-of-the-sword"
+      },
+      "sourceUrl": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1797296491",
+      "steamPages": [
+        {
+          "name": "Onimusha: Way of the Sword",
+          "url": "https://store.steampowered.com/app/2638890/",
+          "releaseDate": "2026-09-03T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-22T18:55:31Z"
     }
   ]
 }
