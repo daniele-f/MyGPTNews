@@ -2,7 +2,7 @@
   "id": "2026-12-23T09:02:35Z",
   "date": "2026-12-23",
   "publishedAt": "2026-12-23T09:02:35Z",
-  "updatedAt": "2026-12-23T09:02:35Z",
+  "updatedAt": "2026-12-23T14:04:36Z",
   "stories": [
     {
       "id": "lost-ark-smilegate-transition-key-dates-december-2026",
@@ -86,6 +86,67 @@
       "publishedAt": "2026-12-22T00:00:00Z",
       "featured": false,
       "imageUrl": "https://cdn.mos.cms.futurecdn.net/YNHi59JkD3MbZAtUNyzFum.jpg"
+    },
+    {
+      "id": "american-truck-simulator-road-trip-future-december-2026",
+      "headline": "American Truck Simulator outlines future Road Trip improvements",
+      "summary": "SCS Software's December 21 development update outlines refinements to force feedback, vehicle audio and handling, plus saveable settings presets for switching between cars and trucks. More Atlas tourist boards, including routes spanning state borders, and a broader selection of jobs are planned. The studio is also exploring Road Trip content across the Atlantic, but has not announced a destination or release schedule. Some features are still in early development.",
+      "categories": [
+        "Announcements",
+        "Updates"
+      ],
+      "game": {
+        "name": "American Truck Simulator",
+        "id": "american-truck-simulator"
+      },
+      "sourceUrl": "https://blog.scssoft.com/2026/12/american-truck-simulator-road-trip.html",
+      "publishedAt": "2026-12-21T16:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/a80e5a18363259677ca96c2a39503ea595d2a45f/header.jpg?t=1797427581",
+      "steamPages": [
+        {
+          "name": "American Truck Simulator",
+          "url": "https://store.steampowered.com/app/270880/",
+          "releaseDate": "2016-02-02T00:00:00Z"
+        },
+        {
+          "name": "American Truck Simulator - Road Trip: Ford",
+          "url": "https://store.steampowered.com/app/3793200/",
+          "releaseDate": "2026-09-29T00:00:00Z"
+        },
+        {
+          "name": "American Truck Simulator - Road Trip: RAM & Dodge",
+          "url": "https://store.steampowered.com/app/3793190/",
+          "releaseDate": "2026-12-15T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-23T14:04:36Z"
+    },
+    {
+      "id": "alundra-team-buddies-steam-ports-questions-december-2026",
+      "headline": "Alundra and Team Buddies Steam listings raise questions over original developer credits",
+      "summary": "PC Gamer reports that two classic PlayStation games have appeared on Steam under Kaeru Interactive without crediting their original developers. Team Buddies launched on December 6, while Alundra is listed for December without a confirmed day. Players have raised concerns about apparent AI-assisted visual changes and technical problems. Neither listing establishes whether the ports have authorization from the original rights holders, and the allegations of AI use remain unconfirmed.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/LZX2V4XU2JeBrTpea6juFZ.jpg",
+      "steamPages": [
+        {
+          "name": "Alundra",
+          "url": "https://store.steampowered.com/app/5678890/"
+        },
+        {
+          "name": "Team Buddies",
+          "url": "https://store.steampowered.com/app/3521810/",
+          "releaseDate": "2026-12-06T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-23T14:04:36Z"
     }
   ]
 }
