@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-23T09:02:35Z",
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-23T09:02:35Z",
+  "updatedAt": "2026-12-23T09:02:35Z",
+  "stories": [
+    {
+      "id": "lost-ark-smilegate-transition-key-dates-december-2026",
+      "headline": "Lost Ark sets January 18 for its Smilegate transition",
+      "summary": "Amazon Games has confirmed that Western service transition maintenance begins January 18, 2027, with reopening targeted for January 20. Smilegate will take over publishing and apply the Part 2 update. Existing Steam accounts, characters, progression and purchased items will carry over for players who did not opt out. Claim in-game mail and unclaimed free gifts before maintenance; auction listings will be cancelled and returned. Royal Crystal purchases will be disabled after December 30 maintenance. Players who previously opted out can reverse their decision by January 12 at 08:59. Exact transition maintenance times are still pending.",
+      "categories": [
+        "Announcements",
+        "Updates"
+      ],
+      "game": {
+        "name": "Lost Ark",
+        "id": "lost-ark"
+      },
+      "sourceUrl": "https://www.playlostark.com/en-us/news/articles/transition-key-dates",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://images.ctfassets.net/umhrp0op95v1/7ibH8ToPWSkVNaHBZHAxUW/b6c50e8a524270c26f41be2ef1fa9840/LA_Blog_SS_10_1920.jpg",
+      "steamPages": [
+        {
+          "name": "Lost Ark",
+          "url": "https://store.steampowered.com/app/1599340/",
+          "releaseDate": "2022-02-11T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "standard-procedures-steam-indie-fps-launch-december-2026",
+      "headline": "Standard Procedures finds an audience with physics-driven multiplayer combat",
+      "summary": "Hipton's unconventional four-versus-four PC shooter launched on December 14. Its simulated characters, dynamic injuries and independent hand controls create unpredictable matches, while a hostage mode lets opposing teams negotiate for in-game cash. PC Gamer reports thousands of daily players and a strong reception. Steam lists a 10% introductory discount through December 26.",
+      "categories": [
+        "Releases",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Standard Procedures",
+        "id": "standard-procedures"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
+      "steamPages": [
+        {
+          "name": "Standard Procedures",
+          "url": "https://store.steampowered.com/app/3585490/",
+          "releaseDate": "2026-12-14T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "drunken-goddess-reflux-three-million-sales-december-2026",
+      "headline": "Drunken Goddess Reflux passes three million copies sold",
+      "summary": "Developer Fuyuki Hayashi announced on December 22 that the indie game has sold more than three million copies in two weeks since its December 8 launch. The team previously cancelled a public demo over fears that AI-assisted competitors could clone the game, opting instead for restricted playtests. PC Gamer reports that the title exceeded 128,000 concurrent Steam players shortly after launch.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "Drunken Goddess Reflux",
+        "id": "drunken-goddess-reflux"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/G85b2Jnz7HEX5JKQ75RkuD.png",
+      "steamPages": [
+        {
+          "name": "Drunken Goddess Reflux",
+          "url": "https://store.steampowered.com/app/4150720/",
+          "releaseDate": "2026-12-08T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "roblox-ftc-child-safety-lawsuit-december-2026",
+      "headline": "FTC and two US states sue Roblox over child safety",
+      "summary": "The US Federal Trade Commission, Pennsylvania and Utah have filed suit alleging that Roblox misrepresented its child safety protections and violated federal children's privacy requirements and state laws. Roblox CEO David Baszucki disputes the approach, arguing that platform-specific restrictions could drive children toward services with fewer protections. He advocates industry-wide age checks and limits on adult-minor communication. The allegations have not been adjudicated.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/YNHi59JkD3MbZAtUNyzFum.jpg"
+    }
+  ]
+}
