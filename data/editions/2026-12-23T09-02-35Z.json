@@ -2,7 +2,7 @@
   "id": "2026-12-23T09:02:35Z",
   "date": "2026-12-23",
   "publishedAt": "2026-12-23T09:02:35Z",
-  "updatedAt": "2026-12-23T14:04:36Z",
+  "updatedAt": "2026-12-23T18:56:42Z",
   "stories": [
     {
       "id": "lost-ark-smilegate-transition-key-dates-december-2026",
@@ -147,6 +147,48 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-23T14:04:36Z"
+    },
+    {
+      "id": "platinumgames-project-gg-development-paused-december-2026",
+      "headline": "PlatinumGames confirms Project G.G. is on hold",
+      "summary": "In a December 23 studio roundtable, PlatinumGames CEO Atsushi Inaba confirmed that development of Project G.G., the superhero action game announced in 2020, has been suspended. The studio struggled to scale its former development process and chose to prioritize another major, unannounced project. Vice president Takao Yamane did not rule out a future return to Project G.G., but no plans to resume development are in place.",
+      "categories": [
+        "Announcements",
+        "Industry News"
+      ],
+      "game": {
+        "name": "Project G.G.",
+        "id": "project-gg"
+      },
+      "sourceUrl": "https://www.platinumgames.com/official-blog/article/14112",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://www.platinumgames.com/official-blog/wp-content/uploads/sites/2/2026/12/DSC6415_s-1024x541.jpg",
+      "changeType": "new",
+      "updatedAt": "2026-12-23T18:56:42Z"
+    },
+    {
+      "id": "saber-open-to-mass-effect-revival-december-2026",
+      "headline": "Saber Interactive expresses interest in reviving Mass Effect",
+      "summary": "Saber Interactive CEO Matthew Karch says the company has internally discussed the possibility of working on a future Mass Effect game. The developer, which is currently working on Star Wars: Knights of the Old Republic Remake, would be interested in involving people with experience on the franchise. Karch declined to confirm whether Saber has contacted rights holder EA. No licensing agreement, new game or revival of the cancelled BioWare project has been announced.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2715540/fa411a23deec184b78aaed02276b5c480f1ec013/header.jpg?t=1796961790",
+      "steamPages": [
+        {
+          "name": "STAR WARS: Knights of the Old Republic Remake™",
+          "url": "https://store.steampowered.com/app/2715540/"
+        }
+      ],
+      "relatedArticleIds": [
+        "mass-effect-universe-prototype-biotic-abilities-december-2026"
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-23T18:56:42Z"
     }
   ]
 }
