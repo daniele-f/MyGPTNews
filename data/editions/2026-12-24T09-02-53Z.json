@@ -2,7 +2,7 @@
   "id": "2026-12-24T09:02:53Z",
   "date": "2026-12-24",
   "publishedAt": "2026-12-24T09:02:53Z",
-  "updatedAt": "2026-12-24T13:58:32Z",
+  "updatedAt": "2026-12-24T19:01:43Z",
   "stories": [
     {
       "id": "hollow-knight-silksong-steelslayer-expansion-december-2026",
@@ -156,6 +156,56 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-24T13:58:32Z"
+    },
+    {
+      "id": "marvel-rivals-winter-gift-event-december-2026",
+      "headline": "Marvel Rivals launches Winter Gift event with free Units and emote",
+      "summary": "NetEase's December 24 patch introduces the Winter Gift event. Interact with the Times Square Christmas tree once per day to collect random amounts of Units, up to three gifts in total. The first gift also unlocks the Cool-Headed universal emote. The event ends on <b>December 31 at 10:00</b>. New costume variants, an upgraded returning Storm bundle and fixes for several heroes are also included.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Marvel Rivals",
+        "id": "marvel-rivals"
+      },
+      "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261223/41548_1323725.html",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://r.res.easebar.com/pic/20261223/ea323e2f-900f-420d-bc92-0a9bf782ee38.png",
+      "steamPages": [
+        {
+          "name": "Marvel Rivals",
+          "url": "https://store.steampowered.com/app/2767030/",
+          "releaseDate": "2024-12-05T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-24T19:01:43Z"
+    },
+    {
+      "id": "sea-of-stars-sunset-edition-epic-free-december-2026",
+      "headline": "Sea of Stars: Sunset Edition is free on Epic Games Store until Christmas Day",
+      "summary": "Sabotage Studio's turn-based RPG is available to claim at no cost on the Epic Games Store until <b>December 25 at 17:00</b>. The Sunset Edition includes the Throes of the Watchmaker expansion and supports up to three players in local co-op. The giveaway is specific to Epic; the Steam edition is not free.",
+      "categories": [
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Sea of Stars: Sunset Edition",
+        "id": "sea-of-stars"
+      },
+      "sourceUrl": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/2e96ccd2714fafb5a8df7ddd97ff01fef2096b29/header.jpg?t=1796951944",
+      "steamPages": [
+        {
+          "name": "Sea of Stars: Sunset Edition",
+          "url": "https://store.steampowered.com/app/1244090/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-24T19:01:43Z"
     }
   ]
 }
