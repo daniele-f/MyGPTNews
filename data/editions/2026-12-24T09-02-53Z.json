@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-24T09:02:53Z",
+  "date": "2026-12-24",
+  "publishedAt": "2026-12-24T09:02:53Z",
+  "updatedAt": "2026-12-24T09:02:53Z",
+  "stories": [
+    {
+      "id": "hollow-knight-silksong-steelslayer-expansion-december-2026",
+      "headline": "Hollow Knight: Silksong announces free Steelslayer expansion for 2027",
+      "summary": "Team Cherry has revealed <b>Steelslayer</b>, the second free expansion for its Metroidvania. It introduces new bosses, tools and music, with Steel Assassin Sharpe leading a squad of enemies into Pharloom. No specific release date has been announced. The second Sea of Sorrow patch is also live on PC, with console versions due early in 2027.",
+      "categories": [
+        "Announcements",
+        "Updates"
+      ],
+      "game": {
+        "name": "Hollow Knight: Silksong",
+        "id": "hollow-knight-silksong"
+      },
+      "sourceUrl": "https://www.teamcherry.com.au/blog/holiday2026",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+      "steamPages": [
+        {
+          "name": "Hollow Knight: Silksong",
+          "url": "https://store.steampowered.com/app/1030300/",
+          "releaseDate": "2025-09-04T00:00:00Z"
+        }
+      ],
+      "price": {
+        "amount": 14.62,
+        "currency": "EUR",
+        "discountPercent": 25,
+        "checkedAt": "2026-12-24T09:02:53Z"
+      }
+    },
+    {
+      "id": "brotato-steam-workshop-malicious-mods-december-2026",
+      "headline": "Brotato pauses new Steam Workshop uploads over malicious mods",
+      "summary": "Valve temporarily suspended new Workshop submissions after developer Evil Empire reported a growing number of malicious mods. The studio says AI tools have made such uploads easier to produce. New mods and substantive updates will remain paused during the team's holiday break; the planned reopening will require developer approval before mods become downloadable. Existing mods should still be treated cautiously.",
+      "categories": [
+        "Updates",
+        "Industry News"
+      ],
+      "game": {
+        "name": "Brotato",
+        "id": "brotato"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/1942280/view/759583093144160597",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1942280/6165a15f07dda4b755fd1b29aefd411710318119/capsule_231x87.jpg",
+      "steamPages": [
+        {
+          "name": "Brotato",
+          "url": "https://store.steampowered.com/app/1942280/",
+          "releaseDate": "2023-06-23T00:00:00Z"
+        }
+      ],
+      "price": {
+        "amount": 2.99,
+        "currency": "EUR",
+        "discountPercent": 40,
+        "checkedAt": "2026-12-24T09:02:53Z"
+      }
+    },
+    {
+      "id": "inazuma-eleven-re-release-delay-december-2026",
+      "headline": "Inazuma Eleven RE delayed beyond its planned 2026 launch",
+      "summary": "LEVEL-5 has postponed its football RPG remake with no replacement release window. The studio is reviewing possible changes to the game's design and features before announcing a new date. The official game site lists PC via Steam, PlayStation 5, Nintendo Switch and Nintendo Switch 2 as planned platforms.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "INAZUMA ELEVEN RE",
+        "headlineName": "Inazuma Eleven RE",
+        "id": "inazuma-eleven-re",
+        "url": "https://www.inazuma.jp/re/en/"
+      },
+      "sourceUrl": "https://www.level5.co.jp/news/20261223_02/en/",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://www.level5.co.jp/news/20261223_02/en/img/img_logo.png"
+    },
+    {
+      "id": "lego-the-incredibles-steam-delisting-december-2026",
+      "headline": "LEGO The Incredibles delisted during Steam's Winter Sale",
+      "summary": "The 2018 TT Games adaptation is no longer available for purchase on Steam, whose store page now confirms its removal. PC Gamer reports that the game had been discounted by 95% before the delisting, and existing owners can continue to download and play their copies. No return to sale has been confirmed.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "LEGO® The Incredibles",
+        "headlineName": "LEGO The Incredibles",
+        "id": "lego-the-incredibles"
+      },
+      "sourceUrl": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/ow87x43UfLhj9G4EbyBbGZ.jpg",
+      "steamPages": [
+        {
+          "name": "LEGO® The Incredibles",
+          "url": "https://store.steampowered.com/app/818320/",
+          "releaseDate": "2018-06-15T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
