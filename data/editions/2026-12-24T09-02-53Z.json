@@ -2,7 +2,7 @@
   "id": "2026-12-24T09:02:53Z",
   "date": "2026-12-24",
   "publishedAt": "2026-12-24T09:02:53Z",
-  "updatedAt": "2026-12-24T09:02:53Z",
+  "updatedAt": "2026-12-24T13:58:32Z",
   "stories": [
     {
       "id": "hollow-knight-silksong-steelslayer-expansion-december-2026",
@@ -105,6 +105,57 @@
           "releaseDate": "2018-06-15T00:00:00Z"
         }
       ]
+    },
+    {
+      "id": "deadlock-broker-holiday-items-december-2026",
+      "headline": "Deadlock adds 67 temporary holiday items to standard and ranked matches",
+      "summary": "Valve has brought back the Broker for a short festive event. Players receive a choice of free experimental items with trade-offs at several stages of a match, including in ranked play. The items use dedicated slots, and an additional active item slot is temporarily available. The event is expected to last around Christmas, with a possible encore depending on demand.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Deadlock",
+        "id": "deadlock"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/675140507765047883",
+      "publishedAt": "2026-12-22T21:54:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg?t=1790716179",
+      "steamPages": [
+        {
+          "name": "Deadlock",
+          "url": "https://store.steampowered.com/app/1422450/"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-24T13:58:32Z"
+    },
+    {
+      "id": "aion-north-america-service-closure-january-2027",
+      "headline": "Aion to shut down North American servers in January 2027",
+      "summary": "NCSOFT has announced the end of North American service for the original MMORPG after more than 17 years. Classic, Retail and Reforged servers are affected. The in-game shop has closed, refunds are planned for eligible recent real-money purchases, and farewell rewards are available to remaining players. The announcement applies to North America, not the separate European service published by Gameforge.",
+      "categories": [
+        "Industry News",
+        "Updates"
+      ],
+      "game": {
+        "name": "Aion",
+        "id": "aion"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/9H5GEAmFenec3NQFjffz4N.jpg",
+      "steamPages": [
+        {
+          "name": "AION MMO (Europe)",
+          "url": "https://store.steampowered.com/app/261430/",
+          "releaseDate": "2012-02-29T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-24T13:58:32Z"
     }
   ]
 }
