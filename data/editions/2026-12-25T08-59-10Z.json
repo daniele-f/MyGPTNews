@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-25T08:59:10Z",
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-25T08:59:10Z",
+  "updatedAt": "2026-12-25T08:59:10Z",
+  "stories": [
+    {
+      "id": "path-of-exile-2-karui-castle-event-december-2026",
+      "headline": "Path of Exile 2 teases a Karui faction event for December 26",
+      "summary": "Grinding Gear Games has teased a new development in the Conquerors of Wraeclast league. The Karui faction is preparing a corruption-based weapon beneath one of its castles, and the faction controlling that castle will gain the ability to activate it. The event is scheduled for <b>December 26</b>; its precise gameplay effects have not been revealed.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Path of Exile 2",
+        "id": "path-of-exile-2"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797984923",
+      "steamPages": [
+        {
+          "name": "Path of Exile 2",
+          "url": "https://store.steampowered.com/app/2694490/",
+          "releaseDate": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "kotor-remake-saber-development-transfer-december-2026",
+      "headline": "Saber explains why Star Wars: Knights of the Old Republic Remake changed developers",
+      "summary": "Saber Interactive CEO Matt Karch says the remake's scope exceeded original developer Aspyr's capacity, prompting the transfer to Mad Head Studios, now Saber Serbia. Karch describes the project as Saber's most expensive game to date. Despite its recent trailer, a firm launch date remains unconfirmed; chief business officer Steve Allison expressed hope for a 2028 release, according to PC Gamer.",
+      "categories": [
+        "Industry News",
+        "Announcements"
+      ],
+      "game": {
+        "name": "Star Wars: Knights of the Old Republic Remake",
+        "id": "star-wars-knights-of-the-old-republic-remake"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+      "publishedAt": "2026-12-24T21:55:31Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN.jpg",
+      "steamPages": [
+        {
+          "name": "STAR WARS: Knights of the Old Republic Remake™",
+          "url": "https://store.steampowered.com/app/2715540/"
+        }
+      ]
+    },
+    {
+      "id": "fortnite-ftc-third-refund-round-december-2026",
+      "headline": "Fortnite players in the US receive another $48 million in refunds",
+      "summary": "The US Federal Trade Commission has distributed more than $48 million across 669,977 payments in the third round of refunds arising from its 2022 Epic Games settlement. Total refunds distributed now amount to approximately $231 million. The program applies to eligible US claimants; the deadline for new claims passed on July 9, 2025.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "Fortnite",
+        "id": "fortnite",
+        "url": "https://www.fortnite.com/"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/wovx5y8i2dkyKRYRYwnggZ.jpg"
+    },
+    {
+      "id": "nintendo-pux-majority-acquisition-december-2026",
+      "headline": "Nintendo plans to acquire majority control of software partner PUX",
+      "summary": "Nintendo has agreed to buy Morpho's stake in PUX for ¥210 million, increasing its ownership from 49.22% to 70%. The acquisition is scheduled for April 1, 2027, subject to customary closing conditions. PUX specializes in image recognition and develops and tests software infrastructure for Nintendo's game development teams.",
+      "categories": [
+        "Industry News"
+      ],
+      "sourceUrl": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "featured": false
+    }
+  ]
+}
