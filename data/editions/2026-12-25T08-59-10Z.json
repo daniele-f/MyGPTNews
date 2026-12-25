@@ -2,7 +2,7 @@
   "id": "2026-12-25T08:59:10Z",
   "date": "2026-12-25",
   "publishedAt": "2026-12-25T08:59:10Z",
-  "updatedAt": "2026-12-25T08:59:10Z",
+  "updatedAt": "2026-12-25T14:04:49Z",
   "stories": [
     {
       "id": "path-of-exile-2-karui-castle-event-december-2026",
@@ -78,6 +78,87 @@
       "sourceUrl": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html",
       "publishedAt": "2026-12-24T00:00:00Z",
       "featured": false
+    },
+    {
+      "id": "icarus-week-264-skulk-breeding-december-2026",
+      "headline": "ICARUS adds Skulk breeding and previews planetary backpacks",
+      "summary": "RocketWerkz's Week 264 update expands animal husbandry with breedable Skulks, juvenile creatures and new genetic variants. Players can craft Skulk Serum at the Ranching Station and treat two healthy adults to breed them. New backpacks craftable on the planet are planned for next week, and the holiday double XP event remains active.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "ICARUS",
+        "id": "icarus"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/1149460/view/689776572217952593",
+      "publishedAt": "2026-12-24T19:56:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+      "steamPages": [
+        {
+          "name": "ICARUS",
+          "url": "https://store.steampowered.com/app/1149460/",
+          "releaseDate": "2021-12-03T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-25T14:04:49Z"
+    },
+    {
+      "id": "slay-the-spire-workshop-security-rules-december-2026",
+      "headline": "Slay the Spire 2 and the original get new mod security rules",
+      "summary": "Mega Crit's December newsletter confirms that a new system to reduce mod security risks has been implemented following a pause in Steam Workshop approvals. The changes cover both Slay the Spire 2 and the original Slay the Spire. The developer also published [updated modding rules](https://megacrit.com/sts2-mod-rules/) and reiterated that the franchise will appear in Secret Level season 2 in summer 2027.",
+      "categories": [
+        "Updates",
+        "Industry News"
+      ],
+      "game": {
+        "name": "Slay the Spire 2",
+        "id": "slay-the-spire-2"
+      },
+      "sourceUrl": "https://www.megacrit.com/news/2026-12-22-neowsletter-issue-29/",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://www.megacrit.com/images/neowsletter_cover_december_2026.png",
+      "steamPages": [
+        {
+          "name": "Slay the Spire 2",
+          "url": "https://store.steampowered.com/app/2868840/",
+          "releaseDate": "2026-03-05T00:00:00Z"
+        },
+        {
+          "name": "Slay the Spire",
+          "url": "https://store.steampowered.com/app/646570/",
+          "releaseDate": "2019-01-23T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-25T14:04:49Z"
+    },
+    {
+      "id": "warframe-prime-resurgence-new-year-event-2027",
+      "headline": "Warframe brings back eight Prime Warframes in January",
+      "summary": "Digital Extremes has announced a Prime Resurgence event running from <b>January 7 at 20:00 until February 4 at 20:00, 2027</b>. Limbo, Trinity, Atlas, Vauban, Gauss, Grendel, Chroma and Zephyr Prime will be available alongside their associated Prime weapons and accessories. All eight will be offered in one rotation lasting the entire event.",
+      "categories": [
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Warframe",
+        "id": "warframe"
+      },
+      "sourceUrl": "https://www.warframe.com/en/news/prime-ruckkehr-silvester-event-2027",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://www-static.warframe.com/uploads/thumbnails/85717f63f6951dcc7dd6902888b20d68_1600x900.png",
+      "steamPages": [
+        {
+          "name": "Warframe",
+          "url": "https://store.steampowered.com/app/230410/",
+          "releaseDate": "2013-03-25T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-25T14:04:49Z"
     }
   ]
 }
