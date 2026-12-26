@@ -2,7 +2,7 @@
   "id": "2026-12-26T08:58:19Z",
   "date": "2026-12-26",
   "publishedAt": "2026-12-26T08:58:19Z",
-  "updatedAt": "2026-12-26T13:58:05Z",
+  "updatedAt": "2026-12-26T18:55:19Z",
   "stories": [
     {
       "id": "where-winds-meet-jiangnan-expansion-launch-december-2026",
@@ -53,7 +53,7 @@
     {
       "id": "escape-from-tarkov-untar-control-season-two-december-2026",
       "headline": "Escape from Tarkov introduces its UNTAR Control season and a new location",
-      "summary": "Patch 1.4.0.0, scheduled for December 26, introduces the second season, UNTAR Control, with new seasonal modifiers and tasks. End of the Line is a new underground location available across all game modes. The season's Battle Pass shares progression and rewards between Seasonal, PvP and PvE modes. Maintenance began at 08:00, with an estimated duration of seven to nine hours; completion has not yet been confirmed.",
+      "summary": "Patch 1.4.0.0 launched the second season, UNTAR Control, on December 26. The season adds new modifiers and tasks, and End of the Line is a new underground location available across all game modes. The Battle Pass shares progression and rewards between Seasonal, PvP and PvE modes; players advance it by submitting TerraGroup documentation. Battlestate Games [confirmed that maintenance is complete](https://t.me/escapefromtarkovEN/7133) and the update is available through the launcher.",
       "categories": [
         "Updates"
       ],
@@ -72,8 +72,8 @@
           "releaseDate": "2025-11-15T00:00:00Z"
         }
       ],
-      "changeType": "new",
-      "updatedAt": "2026-12-26T13:58:05Z"
+      "changeType": "updated",
+      "updatedAt": "2026-12-26T18:55:19Z"
     },
     {
       "id": "schedule-i-graphics-open-beta-localization-december-2026",
@@ -99,6 +99,37 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-26T13:58:05Z"
+    },
+    {
+      "id": "unbeatable-epic-games-store-holiday-giveaway-december-2026",
+      "headline": "UNBEATABLE is free to keep on the Epic Games Store",
+      "summary": "The base game is free to claim until <b>December 27 at 17:00</b>. D-CELL GAMES' rhythm adventure follows Beat and her band through a world that has outlawed music, blending exploration with two-button rhythm gameplay and a separate arcade mode. The giveaway is on Epic Games Store only; the paid add-ons are not included.",
+      "categories": [
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "UNBEATABLE",
+        "id": "unbeatable"
+      },
+      "sourceUrl": "https://store.epicgames.com/p/unbeatable-e0ea49",
+      "publishedAt": "2026-12-26T16:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2240620/a3fe80f8848d0583be61f24292799e7f796e6319/header.jpg?t=1795793628",
+      "steamPages": [
+        {
+          "name": "UNBEATABLE",
+          "url": "https://store.steampowered.com/app/2240620/",
+          "releaseDate": "2025-12-09T00:00:00Z"
+        }
+      ],
+      "price": {
+        "amount": 16.79,
+        "currency": "EUR",
+        "discountPercent": 40,
+        "checkedAt": "2026-12-26T18:55:19Z"
+      },
+      "changeType": "new",
+      "updatedAt": "2026-12-26T18:55:19Z"
     }
   ]
 }
