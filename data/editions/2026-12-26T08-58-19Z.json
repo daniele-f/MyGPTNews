@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-26T08:58:19Z",
+  "date": "2026-12-26",
+  "publishedAt": "2026-12-26T08:58:19Z",
+  "updatedAt": "2026-12-26T08:58:19Z",
+  "stories": [
+    {
+      "id": "where-winds-meet-jiangnan-expansion-launch-december-2026",
+      "headline": "Where Winds Meet launches its free Jiangnan expansion",
+      "summary": "The free Jiangnan expansion arrived on December 25 with Hangzhou, a city built around canals and West Lake. The update introduces the Memories of Jiangnan story chapter, the Blood and Silk campaign and the Game of Fates deduction mode. More content, including the Panlong Staff and Into the Green campaign, is planned for January 14, 2027.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Where Winds Meet",
+        "id": "where-winds-meet"
+      },
+      "sourceUrl": "https://www.wherewindsmeetgame.com/news/official/Jiangnan1225.html",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Image-0-Key-Art%EF%BC%88%E5%89%AF%E6%9C%AC%EF%BC%89-57503a234340de1b24fc-1024x576.jpg",
+      "steamPages": [
+        {
+          "name": "Where Winds Meet",
+          "url": "https://store.steampowered.com/app/3564740/",
+          "releaseDate": "2025-11-14T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "fable-interconnected-gameplay-systems-december-2026",
+      "headline": "Fable encourages players to experiment with its interconnected systems",
+      "summary": "Playground Games co-founder Ralph Fulton says the reboot is designed to let players experiment with interconnected systems, including romance and reputation, rather than always following the expected path. The developers see the resulting mischief as part of the game's humor. Fable is scheduled for February 23, 2027, with Premium Edition advance access starting February 18.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Fable",
+        "id": "fable"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/YSjyPZL7dv2CCF7otEJNSQ.jpg",
+      "steamPages": [
+        {
+          "name": "Fable",
+          "url": "https://store.steampowered.com/app/2769570/",
+          "releaseDate": "2027-02-23T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
