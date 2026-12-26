@@ -2,7 +2,7 @@
   "id": "2026-12-26T08:58:19Z",
   "date": "2026-12-26",
   "publishedAt": "2026-12-26T08:58:19Z",
-  "updatedAt": "2026-12-26T08:58:19Z",
+  "updatedAt": "2026-12-26T13:58:05Z",
   "stories": [
     {
       "id": "where-winds-meet-jiangnan-expansion-launch-december-2026",
@@ -49,6 +49,56 @@
           "releaseDate": "2027-02-23T00:00:00Z"
         }
       ]
+    },
+    {
+      "id": "escape-from-tarkov-untar-control-season-two-december-2026",
+      "headline": "Escape from Tarkov introduces its UNTAR Control season and a new location",
+      "summary": "Patch 1.4.0.0, scheduled for December 26, introduces the second season, UNTAR Control, with new seasonal modifiers and tasks. End of the Line is a new underground location available across all game modes. The season's Battle Pass shares progression and rewards between Seasonal, PvP and PvE modes. Maintenance began at 08:00, with an estimated duration of seven to nine hours; completion has not yet been confirmed.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Escape from Tarkov",
+        "id": "escape-from-tarkov"
+      },
+      "sourceUrl": "https://telegra.ph/Patch-1400-12-26-2",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797599382",
+      "steamPages": [
+        {
+          "name": "Escape from Tarkov",
+          "url": "https://store.steampowered.com/app/3932890/",
+          "releaseDate": "2025-11-15T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-26T13:58:05Z"
+    },
+    {
+      "id": "schedule-i-graphics-open-beta-localization-december-2026",
+      "headline": "Schedule I tests a graphics overhaul after adding seven languages",
+      "summary": "The v0.4.9 open beta introduces screen-space reflections, improved ambient occlusion, revised interior lighting and rebuilt road surfaces, alongside festive menu decorations and memory leak fixes. It remains opt-in rather than a stable release. The preceding v0.4.8 stable update added German, Spanish, French, Italian, Brazilian Portuguese, Japanese and Simplified Chinese language support.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Schedule I",
+        "id": "schedule-i"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/3164500/view/234913738898016232?l=english",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg?t=1798107365",
+      "steamPages": [
+        {
+          "name": "Schedule I",
+          "url": "https://store.steampowered.com/app/3164500/",
+          "releaseDate": "2025-03-24T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-26T13:58:05Z"
     }
   ]
 }
