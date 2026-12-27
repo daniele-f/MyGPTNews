@@ -2,7 +2,7 @@
   "id": "2026-12-27T09:01:31Z",
   "date": "2026-12-27",
   "publishedAt": "2026-12-27T09:01:31Z",
-  "updatedAt": "2026-12-27T14:02:12Z",
+  "updatedAt": "2026-12-27T18:56:51Z",
   "stories": [
     {
       "id": "torchlight-infinite-assassins-creed-ss15-launch-dates-december-2026",
@@ -83,6 +83,62 @@
       "featured": false,
       "changeType": "new",
       "updatedAt": "2026-12-27T14:02:12Z"
+    },
+    {
+      "id": "monument-valley-3-epic-free-december-2026",
+      "headline": "Monument Valley 3 is free to keep on Epic Games Store",
+      "summary": "Epic's holiday giveaway offers ustwo games' perspective-based puzzle adventure free to claim until <b>December 28 at 17:00</b>. Follow Noor through impossible architecture and rising seas; the four-chapter Garden of Life expansion is also free for owners. The Steam Winter Sale separately offers the game at 35% off.",
+      "categories": [
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Monument Valley 3",
+        "id": "monument-valley-3"
+      },
+      "sourceUrl": "https://store.epicgames.com/p/monument-valley-3-e8f642",
+      "publishedAt": "2026-12-27T16:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
+      "steamPages": [
+        {
+          "name": "Monument Valley 3",
+          "url": "https://store.steampowered.com/app/3132930/",
+          "releaseDate": "2025-07-22T00:00:00Z"
+        }
+      ],
+      "price": {
+        "amount": 9.09,
+        "currency": "EUR",
+        "discountPercent": 35,
+        "checkedAt": "2026-12-27T18:56:51Z"
+      },
+      "changeType": "new",
+      "updatedAt": "2026-12-27T18:56:51Z"
+    },
+    {
+      "id": "vrchat-steam-concurrent-player-record-december-2026",
+      "headline": "VRChat reaches a new Steam player record over the holidays",
+      "summary": "VRChat reached <b>89,979 simultaneous Steam players on December 26</b>, according to PC Gamer's reporting on SteamDB data. The milestone arrives nearly ten years after its February 2017 Steam debut. The free social platform supports play with or without a VR headset, and a live in-game concert featuring bbno$ is planned for New Year's Eve. The record counts Steam players only, not the entire cross-platform audience.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "VRChat",
+        "id": "vrchat"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/4sgVtbLV9VBukK9pLVFQDd.png",
+      "steamPages": [
+        {
+          "name": "VRChat",
+          "url": "https://store.steampowered.com/app/438100/",
+          "releaseDate": "2017-02-01T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-27T18:56:51Z"
     }
   ]
 }
