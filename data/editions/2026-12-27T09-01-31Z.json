@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-27T09:01:31Z",
+  "date": "2026-12-27",
+  "publishedAt": "2026-12-27T09:01:31Z",
+  "updatedAt": "2026-12-27T09:01:31Z",
+  "stories": [
+    {
+      "id": "torchlight-infinite-assassins-creed-ss15-launch-dates-december-2026",
+      "headline": "Torchlight: Infinite sets dates for its Assassin's Creed crossover",
+      "summary": "XD Games has confirmed the timing of its collaboration with Ubisoft. The SS15 season preview begins on <b>January 8, 2027 at 18:00</b>, with the crossover and new season launching on <b>January 15 at 03:00</b>. The preview will explain the seasonal mechanics and crossover content. The specific items and gameplay additions have not yet been revealed.",
+      "categories": [
+        "Announcements",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Torchlight: Infinite",
+        "id": "torchlight-infinite"
+      },
+      "sourceUrl": "https://torchlight.xd.com/us/",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://xd.cindy-sites.com/s/pq90x0gqr6yd/assets/hero-pc.jpg?v=5841b2f705b0",
+      "steamPages": [
+        {
+          "name": "Torchlight: Infinite",
+          "url": "https://store.steampowered.com/app/1974050/",
+          "releaseDate": "2023-05-09T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "jak-x-combat-racing-opengoal-pc-beta-december-2026",
+      "headline": "Jak X: Combat Racing gets an unofficial PC port",
+      "summary": "The OpenGOAL project has released a playable beta of its fan-made PC port of Naughty Dog's 2005 racing spin-off. Standard offline modes and local split-screen are available, but online multiplayer is not supported yet. This is a community project rather than an official PC re-release.",
+      "categories": [
+        "Releases"
+      ],
+      "game": {
+        "name": "Jak X: Combat Racing",
+        "id": "jak-x-combat-racing"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "featured": false
+    },
+    {
+      "id": "danganronpa-2x2-spike-chunsoft-leak-response-december-2026",
+      "headline": "Spike Chunsoft warns against sharing leaked Danganronpa 2x2 footage",
+      "summary": "Spike Chunsoft says unauthorized images and videos of the upcoming visual novel are circulating online. The publisher asks fans not to watch or redistribute the material and says it may request takedowns or pursue legal action in serious cases. The new game includes both an enhanced version of the original scenario and a separate new storyline.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "Danganronpa 2x2",
+        "id": "danganronpa-2x2"
+      },
+      "sourceUrl": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX.png",
+      "steamPages": [
+        {
+          "name": "Danganronpa 2x2",
+          "url": "https://store.steampowered.com/app/3751230/"
+        }
+      ]
+    }
+  ]
+}
