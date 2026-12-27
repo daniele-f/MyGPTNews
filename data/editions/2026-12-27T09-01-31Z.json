@@ -2,7 +2,7 @@
   "id": "2026-12-27T09:01:31Z",
   "date": "2026-12-27",
   "publishedAt": "2026-12-27T09:01:31Z",
-  "updatedAt": "2026-12-27T09:01:31Z",
+  "updatedAt": "2026-12-27T14:02:12Z",
   "stories": [
     {
       "id": "torchlight-infinite-assassins-creed-ss15-launch-dates-december-2026",
@@ -64,6 +64,25 @@
           "url": "https://store.steampowered.com/app/3751230/"
         }
       ]
+    },
+    {
+      "id": "fortnite-lord-of-the-rings-sauron-crossover-december-2026",
+      "headline": "Fortnite confirms The Lord of the Rings crossover and Sauron boss fight",
+      "summary": "Epic Games has revealed a Middle-earth crossover featuring Gandalf, Aragorn, Legolas, Gollum and Sauron. The Fortnite Shop cosmetics are coming soon, but the official release time and prices have not been announced. A separate [official announcement](https://x.com/Fortnite/status/2136825734400507982) confirms that players can defeat Sauron and earn the One Ring starting <b>December 31</b>. The exact start time and the Ring's gameplay effects remain unconfirmed.",
+      "categories": [
+        "Announcements",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Fortnite",
+        "id": "fortnite",
+        "url": "https://www.fortnite.com/?lang=en-US"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=7XP6_0TC_hk",
+      "publishedAt": "2026-12-25T17:00:00Z",
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-27T14:02:12Z"
     }
   ]
 }
