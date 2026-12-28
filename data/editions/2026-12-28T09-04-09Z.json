@@ -2,7 +2,7 @@
   "id": "2026-12-28T09:04:09Z",
   "date": "2026-12-28",
   "publishedAt": "2026-12-28T09:04:09Z",
-  "updatedAt": "2026-12-28T13:55:44Z",
+  "updatedAt": "2026-12-28T18:58:14Z",
   "stories": [
     {
       "id": "path-of-exile-2-karui-victory-corruption-zone-december-2026",
@@ -58,6 +58,37 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-28T13:55:44Z"
+    },
+    {
+      "id": "alien-isolation-epic-free-december-2026",
+      "headline": "Alien: Isolation is free on Epic Games Store for 24 hours",
+      "summary": "Creative Assembly's survival horror game is free to claim and keep on the Epic Games Store until <b>December 29 at 17:00</b>. Play as Amanda Ripley aboard Sevastopol station, where stealth and scavenging are essential to survival. The giveaway covers the base game; the Collection and its seven additional content packs are sold separately. Steam also listed the base game at €11.99 (70% off) when checked on December 28.",
+      "categories": [
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Alien: Isolation",
+        "id": "alien-isolation"
+      },
+      "sourceUrl": "https://store.epicgames.com/p/alien-isolation?lang=en-US",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/214490/header.jpg?t=1793034411",
+      "steamPages": [
+        {
+          "name": "Alien: Isolation",
+          "url": "https://store.steampowered.com/app/214490/",
+          "releaseDate": "2014-10-06T00:00:00Z"
+        }
+      ],
+      "price": {
+        "amount": 11.99,
+        "currency": "EUR",
+        "discountPercent": 70,
+        "checkedAt": "2026-12-28T18:58:14Z"
+      },
+      "changeType": "new",
+      "updatedAt": "2026-12-28T18:58:14Z"
     }
   ]
 }
