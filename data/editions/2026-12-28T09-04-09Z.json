@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-28T09:04:09Z",
+  "date": "2026-12-28",
+  "publishedAt": "2026-12-28T09:04:09Z",
+  "updatedAt": "2026-12-28T09:04:09Z",
+  "stories": [
+    {
+      "id": "path-of-exile-2-karui-victory-corruption-zone-december-2026",
+      "headline": "Path of Exile 2: Karui victory creates a high-reward corruption zone",
+      "summary": "Grinding Gear Games confirmed that the Karui won the December 26 battle for the corruption weapon in the Conquerors of Wraeclast league. Weylin Acropolis, identified by the developer as an Ezomyte stronghold, was destroyed. Its replacement corruption zone features <b>100% monster effectiveness</b>, making enemies tougher while improving rewards and experience gains. The developer has not specified how long the zone will remain.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Path of Exile 2",
+        "id": "path-of-exile-2"
+      },
+      "sourceUrl": "https://pathofexile2.com/news/30150",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797984923",
+      "steamPages": [
+        {
+          "name": "Path of Exile 2",
+          "url": "https://store.steampowered.com/app/2694490/",
+          "releaseDate": "2026-12-11T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
