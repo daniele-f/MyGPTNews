@@ -2,7 +2,7 @@
   "id": "2026-12-29T08:55:57Z",
   "date": "2026-12-29",
   "publishedAt": "2026-12-29T08:55:57Z",
-  "updatedAt": "2026-12-29T14:04:32Z",
+  "updatedAt": "2026-12-29T19:04:10Z",
   "stories": [
     {
       "id": "massive-frontier-free-to-play-launch-week-january-2027",
@@ -53,6 +53,65 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-29T14:04:32Z"
+    },
+    {
+      "id": "warhammer-40000-dark-heresy-delayed-february-25-2027",
+      "headline": "Warhammer 40,000: Dark Heresy delayed to February 25, 2027",
+      "summary": "Owlcat Games has pushed its party-based RPG back four weeks from January 28 to February 25, 2027 to refine gameplay mechanics and polish the experience. The studio is also working to make the game available to more players, with further details to come. Founder’s Packs remain available until February 4, the founders’ beta closes on February 11, and Collector’s Editions will ship shortly after launch.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "Warhammer 40,000: Dark Heresy",
+        "id": "warhammer-40000-dark-heresy"
+      },
+      "sourceUrl": "https://steamcommunity.com/app/3710600/allnews",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg?t=1798556536",
+      "steamPages": [
+        {
+          "name": "Warhammer 40,000: Dark Heresy",
+          "url": "https://store.steampowered.com/app/3710600/",
+          "releaseDate": "2027-02-25T00:00:00Z"
+        }
+      ],
+      "relatedArticleIds": [
+        "warhammer-40000-dark-heresy-january-28-2027-release-confirmed"
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-29T19:04:10Z"
+    },
+    {
+      "id": "the-survivalists-epic-free-december-29-2026",
+      "headline": "The Survivalists is free on Epic Games Store",
+      "summary": "Team17’s island survival sandbox is free to claim and keep on Epic until <b>December 30 at 17:00</b>. Explore islands, craft equipment, build a base and train monkeys to help with resource gathering and other tasks. Play solo or online with up to three friends. The Steam version was also discounted by 90% to €2.49 when checked on December 29.",
+      "categories": [
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "The Survivalists",
+        "id": "the-survivalists"
+      },
+      "sourceUrl": "https://store.epicgames.com/p/the-survivalists-a43bfc",
+      "publishedAt": "2026-12-29T16:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897450/header.jpg?t=1784119159",
+      "steamPages": [
+        {
+          "name": "The Survivalists",
+          "url": "https://store.steampowered.com/app/897450/",
+          "releaseDate": "2020-10-09T00:00:00Z"
+        }
+      ],
+      "price": {
+        "amount": 2.49,
+        "currency": "EUR",
+        "discountPercent": 90,
+        "checkedAt": "2026-12-29T19:04:10Z"
+      },
+      "changeType": "new",
+      "updatedAt": "2026-12-29T19:04:10Z"
     }
   ]
 }
