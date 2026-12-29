@@ -1,6 +1,6 @@
 # Scheduled publisher task
 
-Repository: `https://github.com/daniele-f/MyGPTNews.git`
+Repository: `https://github.com/daniele-f/NewsGamePlus.git`
 Target branch: `main`
 
 Use the connected GitHub integration as the primary repository interface. Do not require a local checkout. If a current checkout and verification tooling happen to be available, they may be used for local verification, but their absence must not by itself block publication.

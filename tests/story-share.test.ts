@@ -3,10 +3,10 @@ import test from 'node:test';
 import { storyShareDetails } from '../src/js/story-share';
 
 test('shares the exact article permalink from a search page on GitHub Pages', () => {
-  const path = '/MyGPTNews/article/?edition=2026-11-10T09%3A06%3A15Z&article=phasmophobia';
+  const path = '/NewsGamePlus/article/?edition=2026-11-10T09%3A06%3A15Z&article=phasmophobia';
   const title = 'Ghosts & rewards? #Phasmophobia';
-  const expected = 'https://daniele-f.github.io/MyGPTNews/article/?edition=2026-11-10T09%3A06%3A15Z&article=phasmophobia';
-  const details = storyShareDetails(path, title, 'https://daniele-f.github.io/MyGPTNews/search/?q=ghosts');
+  const expected = 'https://daniele-f.github.io/NewsGamePlus/article/?edition=2026-11-10T09%3A06%3A15Z&article=phasmophobia';
+  const details = storyShareDetails(path, title, 'https://daniele-f.github.io/NewsGamePlus/search/?q=ghosts');
 
   assert.equal(details.url, expected);
   const email = new URL(details.email);

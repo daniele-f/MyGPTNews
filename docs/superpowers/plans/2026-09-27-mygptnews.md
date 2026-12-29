@@ -4,7 +4,7 @@
 
 **Goal:** Build a static, responsive personal gaming-news briefing with permanent editions, archive browsing, client-side search, and mechanical publishing.
 
-**Architecture:** Vite builds a vanilla HTML/CSS/ES-module site using `base: '/MyGPTNews/'`. Immutable edition JSON is the source of truth; Node scripts validate it and atomically generate archive, search, game, and URL indexes. The site has no backend.
+**Architecture:** Vite builds a vanilla HTML/CSS/ES-module site using `base: '/NewsGamePlus/'`. Immutable edition JSON is the source of truth; Node scripts validate it and atomically generate archive, search, game, and URL indexes. The site has no backend.
 
 **Tech Stack:** Node.js 20+, npm, Vite, Node built-in test runner, JSON Schema, GitHub Actions/Pages.
 
@@ -13,7 +13,7 @@
 ## Global Constraints
 
 - English UI/content; dates and edition boundaries in Europe/Brussels.
-- Vite must use `/MyGPTNews/`; internal URLs cannot be root-relative.
+- Vite must use `/NewsGamePlus/`; internal URLs cannot be root-relative.
 - No backend, database, auth, CMS, analytics, social features, or paid service.
 - Daily content only changes `data/editions/`; generated indexes are mechanical.
 - Semantic, keyboard accessible, responsive, contrast-safe, reduced-motion-aware UI.
@@ -26,7 +26,7 @@
 - Image error retains card dimensions and has a fallback; tested in Task 5.
 - Absent/malformed archive date preserves navigation and displays an error; tested in Task 6.
 - Punctuation, case variants, and empty search queries are safe and predictable; tested in Task 4.
-- All built internal paths work under `/MyGPTNews/`; tested in Tasks 1 and 7.
+- All built internal paths work under `/NewsGamePlus/`; tested in Tasks 1 and 7.
 
 ---
 
@@ -36,9 +36,9 @@
 
 **Produces:** `npm run dev`, `npm run build`, `npm test`, and `npm run verify` contracts.
 
-- [ ] Write failing `tests/project.test.js` asserting `config.default.base === '/MyGPTNews/'`.
+- [ ] Write failing `tests/project.test.js` asserting `config.default.base === '/NewsGamePlus/'`.
 - [ ] Run `npm test -- tests/project.test.js`; expect failure because configuration is absent.
-- [ ] Add Vite and scripts. Export `{ base: '/MyGPTNews/' }` from `vite.config.js`; configure `vite`, `vite build`, and `node --test` scripts.
+- [ ] Add Vite and scripts. Export `{ base: '/NewsGamePlus/' }` from `vite.config.js`; configure `vite`, `vite build`, and `node --test` scripts.
 - [ ] Run `npm test -- tests/project.test.js; npm run build`; expect pass and `dist/` output.
 - [ ] Commit: `chore: initialize Vite static site`.
 

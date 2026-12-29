@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Rebuild MyGPTNews as a validated static gaming-news archive with separate timestamped editions, permanent article links, and persistent reader preferences.
+**Goal:** Rebuild NewsGamePlus as a validated static gaming-news archive with separate timestamped editions, permanent article links, and persistent reader preferences.
 
 **Architecture:** Timestamped edition JSON files are the only published source. A TypeScript preparation pipeline validates all content and atomically generates static indexes for Vite’s home, archive, and search pages. Browser-only localStorage stores favorites and read state.
 
@@ -12,7 +12,7 @@
 
 ## Global Constraints
 
-- Keep Vite, TypeScript, static GitHub Pages, and `/MyGPTNews/` base-path support.
+- Keep Vite, TypeScript, static GitHub Pages, and `/NewsGamePlus/` base-path support.
 - Add no backend, accounts, database, dependencies, runtime APIs, or secrets.
 - Remove all fictional editions and all hourly-quote functionality.
 - GPT creates or corrects exactly one timestamped edition JSON file per run.

@@ -1,6 +1,6 @@
 # Scheduled publisher prompt
 
-Publish verified gaming news directly to the `main` branch of the MyGPTNews repository: https://github.com/daniele-f/MyGPTNews
+Publish verified gaming news directly to the `main` branch of the NewsGamePlus repository: https://github.com/daniele-f/NewsGamePlus
 
 Do not use a local folder, local checkout, pull request, or draft. Edit the repository through the connected GitHub integration.
 

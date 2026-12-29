@@ -1,8 +1,8 @@
-# MyGPTNews Gaming Archive Design
+# NewsGamePlus Gaming Archive Design
 
 ## Intent
 
-Rebuild MyGPTNews as a static, responsive archive for verified gaming-news
+Rebuild NewsGamePlus as a static, responsive archive for verified gaming-news
 briefings. An external scheduled ChatGPT task is the publisher: it commits only
 edition JSON files to GitHub. GitHub Actions validates and deploys that content
 to Pages. The site has no backend, accounts, database, runtime news API, or
@@ -66,7 +66,7 @@ The Vite multi-page site keeps the home, archive, and search entry points.
   with editions, and supplies previous/next links that skip absent dates. An
   edition selector distinguishes multiple runs on one day.
 - Direct article URLs use query parameters (`edition` and `article`) and work
-  beneath the GitHub Pages `/MyGPTNews/` base path. Resolving a link selects the
+  beneath the GitHub Pages `/NewsGamePlus/` base path. Resolving a link selects the
   edition, scrolls/focuses the article, and marks it read without rewriting the
   URL.
 - Cards use semantic articles, keyboard-visible controls, lazy images with a

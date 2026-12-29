@@ -5,7 +5,7 @@ import test from 'node:test';
 
 test('Vite uses the repository Pages base path', async () => {
   const config = await import('../vite.config');
-  assert.equal(config.default.base, '/MyGPTNews/');
+  assert.equal(config.default.base, '/NewsGamePlus/');
 });
 
 test('removes hourly quote publishing and routes', async () => {

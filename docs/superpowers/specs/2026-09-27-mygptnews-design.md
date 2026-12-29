@@ -8,7 +8,7 @@ My GPT News is Daniele's public, personal daily gaming-news briefing. A schedule
 
 Use **Vite with vanilla HTML, CSS, and ES modules**. Vite provides a local development server with automatic updates on source and JSON-data changes, while its production output remains a lightweight static site suitable for GitHub Pages. There is no framework runtime, backend, database, account system, CMS, or paid dependency.
 
-`vite.config.js` sets `base: '/MyGPTNews/'`. All internal links and assets are resolved through this base path so the deployed site works below the repository subpath as well as during local development.
+`vite.config.js` sets `base: '/NewsGamePlus/'`. All internal links and assets are resolved through this base path so the deployed site works below the repository subpath as well as during local development.
 
 ## Site structure
 

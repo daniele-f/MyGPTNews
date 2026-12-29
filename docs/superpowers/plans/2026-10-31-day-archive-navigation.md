@@ -13,7 +13,7 @@
 ## Global Constraints
 
 - Do not modify edition JSON or the user-modified generated data indexes.
-- Keep `/search/` and query-parameter article links working below `/MyGPTNews/`.
+- Keep `/search/` and query-parameter article links working below `/NewsGamePlus/`.
 - Use no new runtime dependency.
 - The calendar only selects dates present in `archive.json`.
 
