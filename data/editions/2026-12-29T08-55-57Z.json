@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-29T08:55:57Z",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T08:55:57Z",
+  "updatedAt": "2026-12-29T08:55:57Z",
+  "stories": [
+    {
+      "id": "massive-frontier-free-to-play-launch-week-january-2027",
+      "headline": "Massive Frontier launches free on January 1 with founding-player rewards",
+      "summary": "The persistent space MMO opens its public beta on January 1, 2027 for Windows, macOS and Linux. Players command customizable fleets, build starbases and fight in real time across a shared galaxy. The launch event runs from January 1 at 16:30 to January 8 at 19:00, doubling commander XP from victories over Tide fleets. Logging in during the event earns the Founding Commander medal, its title, 10 blueprint fragments and a matching Steam achievement. Existing testers retain their progress.",
+      "categories": [
+        "Announcements",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Massive Frontier",
+        "id": "massive-frontier"
+      },
+      "sourceUrl": "https://www.massivefrontier.com/news/alpha-build-242-launch-week-is-built-in",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://www.massivefrontier.com/game/video/launch-trailer-poster.jpg",
+      "steamPages": [
+        {
+          "name": "Massive Frontier",
+          "url": "https://store.steampowered.com/app/4578730/",
+          "releaseDate": "2027-01-01T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
