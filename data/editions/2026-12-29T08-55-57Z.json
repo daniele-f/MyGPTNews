@@ -2,7 +2,7 @@
   "id": "2026-12-29T08:55:57Z",
   "date": "2026-12-29",
   "publishedAt": "2026-12-29T08:55:57Z",
-  "updatedAt": "2026-12-29T08:55:57Z",
+  "updatedAt": "2026-12-29T14:04:32Z",
   "stories": [
     {
       "id": "massive-frontier-free-to-play-launch-week-january-2027",
@@ -27,6 +27,32 @@
           "releaseDate": "2027-01-01T00:00:00Z"
         }
       ]
+    },
+    {
+      "id": "tabletop-simulator-2-0-ai-programming-compatibility-december-2026",
+      "headline": "Tabletop Simulator confirms AI-assisted programming and addresses 2.0 compatibility problems",
+      "summary": "Berserk Games has clarified that AI tools helped its programmers modernize aging Unity systems, write automated tests and investigate bugs. The studio maintains that the shipped artwork, logo, models and other player-facing assets were created without generative AI. It also acknowledged that the 2.0 overhaul broke some existing saves and Workshop mods. In its December 24 statement, the team reported 11 updates and more than 300 resolved feedback reports, with compatibility work continuing. Players can return to v14.2.2 through Steam's legacy branch, although saves created in 2.0 may not work there.",
+      "categories": [
+        "Updates",
+        "Industry News"
+      ],
+      "game": {
+        "name": "Tabletop Simulator",
+        "id": "tabletop-simulator"
+      },
+      "sourceUrl": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286160/3c372d9d8ae9289bec354579ef1e4d98b39822fe/header.jpg?t=1798089698",
+      "steamPages": [
+        {
+          "name": "Tabletop Simulator",
+          "url": "https://store.steampowered.com/app/286160/",
+          "releaseDate": "2015-06-05T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-29T14:04:32Z"
     }
   ]
 }
