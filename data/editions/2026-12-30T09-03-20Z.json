@@ -2,7 +2,7 @@
   "id": "2026-12-30T09:03:20Z",
   "date": "2026-12-30",
   "publishedAt": "2026-12-30T09:03:20Z",
-  "updatedAt": "2026-12-30T13:58:21Z",
+  "updatedAt": "2026-12-30T14:12:20Z",
   "stories": [
     {
       "id": "playstation-privacy-policy-ai-training-notification-december-2026",
@@ -40,6 +40,109 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-30T13:58:21Z"
+    },
+    {
+      "id": "the-end-of-history-1-0-january-11-2027",
+      "headline": "The End of History leaves Early Access on January 11",
+      "summary": "WorldMap and Tatamibeya have announced that the medieval sandbox strategy RPG will reach version 1.0 on January 11, 2027 at 10:00 on Steam, PlayStation 5 and Xbox Series X|S. The full release adds controller support on top of Early Access improvements to diplomacy, realm management, family histories, tactical combat and Steam Workshop integration. December's changes also expanded what mods can customize, including terrain, characters and items.",
+      "categories": [
+        "Announcements",
+        "Releases"
+      ],
+      "game": {
+        "name": "The End of History",
+        "id": "the-end-of-history"
+      },
+      "sourceUrl": "https://www.gematsu.com/2026/12/the-end-of-history-launches-january-11-2027",
+      "publishedAt": "2026-12-28T09:00:00Z",
+      "featured": false,
+      "imageUrl": "https://www.gematsu.com/wp-content/uploads/2026/12/End-of-History-Date_12-08-26-320x180.jpg",
+      "steamPages": [
+        {
+          "name": "The End of History",
+          "url": "https://store.steampowered.com/app/2953520/",
+          "releaseDate": "2025-12-10T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-30T14:12:20Z"
+    },
+    {
+      "id": "arknights-endfield-2-0-pallids-end-january-2027",
+      "headline": "Arknights: Endfield 2.0 brings settlement management and four new maps",
+      "summary": "GRYPHLINE plans to release the free version 2.0 update, The Pallid's End, on January 7, 2027. Players will explore Gypsosia and the Rhodes Island mobile base, build settlements whose residents operate production facilities, and use the Originium Arc to traverse new terrain. Warfarin and Namtch join the playable roster, while Shattered Protocol introduces a roguelike combat mode with randomized upgrades and squad-building choices.",
+      "categories": [
+        "Updates",
+        "Announcements"
+      ],
+      "game": {
+        "name": "Arknights: Endfield",
+        "id": "arknights-endfield"
+      },
+      "sourceUrl": "https://www.gematsu.com/2026/12/arknights-endfield-version-2-0-update-the-pallids-end-launches-january-7-2027",
+      "publishedAt": "2026-12-29T14:00:00Z",
+      "featured": false,
+      "imageUrl": "https://www.gematsu.com/wp-content/uploads/2026/12/Arknights-Endfield-2-0-Update_12-29-26-320x180.jpg",
+      "steamPages": [
+        {
+          "name": "Arknights: Endfield",
+          "url": "https://store.steampowered.com/app/4732690/",
+          "releaseDate": "2026-10-14T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-30T14:12:20Z"
+    },
+    {
+      "id": "naraka-bladepoint-moving-shadow-corruption-december-2026",
+      "headline": "NARAKA: BLADEPOINT adds moving safe zones and reduces PC storage requirements",
+      "summary": "The December 30 update adds a chance for the safe zone to relocate during the final phases of Survival matches on The Herald map. A new Windchaser quest system offers risk-and-reward challenges, and The Evolution gains custom rooms. The developer also reports a further 2.2 GB reduction in the game's disk footprint and smaller future Steam downloads through improved resource packaging and incremental updates. Alpenglow's Immortal War opens January 7 with revised scoring.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "NARAKA: BLADEPOINT",
+        "id": "naraka-bladepoint"
+      },
+      "sourceUrl": "https://www.narakathegame.com/news/update/20261208/33459_1322311.html",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/5857b2eed59cad31bea023c1b59fbb7c7064e222/header.jpg?t=1796268728",
+      "steamPages": [
+        {
+          "name": "NARAKA: BLADEPOINT",
+          "url": "https://store.steampowered.com/app/1203220/",
+          "releaseDate": "2021-08-11T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-30T14:12:20Z"
+    },
+    {
+      "id": "once-human-custom-server-events-december-2026",
+      "headline": "Once Human overhauls custom servers with four configurable event modes",
+      "summary": "Starry Studio has detailed a custom-server overhaul planned for the next update. Hosts can configure event schedules, scoring and ranked rewards using four templates: Challenge the Server Host, Glory Raid, Hyper Brawl and Leaderboard. New controls cover enemy attributes, item drops, respawn intervals and server opening hours. Existing Glory Raid, Hyper Brawl and leaderboard rules must be recreated in the new event system. The highest host tier increases to 5,000 registered players.",
+      "categories": [
+        "Updates",
+        "Announcements"
+      ],
+      "game": {
+        "name": "Once Human",
+        "id": "once-human"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/2139460/view/233787838991174579",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/93033ad793fb6edf344a947d01cc886201fb3b15/header.jpg?t=1797820936",
+      "steamPages": [
+        {
+          "name": "Once Human",
+          "url": "https://store.steampowered.com/app/2139460/",
+          "releaseDate": "2024-07-09T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-30T14:12:20Z"
     }
   ]
 }
