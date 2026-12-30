@@ -2,7 +2,7 @@
   "id": "2026-12-30T09:03:20Z",
   "date": "2026-12-30",
   "publishedAt": "2026-12-30T09:03:20Z",
-  "updatedAt": "2026-12-30T09:03:20Z",
+  "updatedAt": "2026-12-30T13:58:21Z",
   "stories": [
     {
       "id": "playstation-privacy-policy-ai-training-notification-december-2026",
@@ -15,6 +15,31 @@
       "publishedAt": "2026-12-29T00:00:00Z",
       "featured": true,
       "imageUrl": "https://cdn.mos.cms.futurecdn.net/zfDroHSyun2GMVQEHkt7cB.jpg"
+    },
+    {
+      "id": "crime-simulator-1-6-coastal-harbor-ghost-mode-december-2026",
+      "headline": "Crime Simulator update 1.6 adds Coastal Harbor heist and Ghost Mode",
+      "summary": "CookieDev released update 1.6 on December 29, introducing a new Coastal Harbor heist that takes players from the docks to an island, with new loot requests. Ghost Mode challenges players to repay $200,000 in in-game debt while avoiding detection and keeping their Heat meter below its limit. The update also adds a hideout chamber for balancing beneficial and detrimental modifiers, collectible cat statues that unlock a lasting bonus, a card minigame and ten animated decorations.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Crime Simulator",
+        "id": "crime-simulator"
+      },
+      "sourceUrl": "https://steamcommunity.com/games/2737070/announcements/detail/617719704881990857",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2737070/5129adf16b734bef93195cb6823411125e822648/header_alt_assets_0.jpg?t=1798577005",
+      "steamPages": [
+        {
+          "name": "Crime Simulator",
+          "url": "https://store.steampowered.com/app/2737070/",
+          "releaseDate": "2025-06-17T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2026-12-30T13:58:21Z"
     }
   ]
 }
