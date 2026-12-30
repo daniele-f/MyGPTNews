@@ -2,7 +2,7 @@
   "id": "2026-12-30T09:03:20Z",
   "date": "2026-12-30",
   "publishedAt": "2026-12-30T09:03:20Z",
-  "updatedAt": "2026-12-30T14:12:20Z",
+  "updatedAt": "2026-12-30T18:55:35Z",
   "stories": [
     {
       "id": "playstation-privacy-policy-ai-training-notification-december-2026",
@@ -143,6 +143,136 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-30T14:12:20Z"
+    },
+    {
+      "id": "another-crabs-treasure-epic-free-december-30-2026",
+      "headline": "Another Crab's Treasure is free to keep on Epic Games Store",
+      "summary": "Aggro Crab's underwater action adventure is free to claim until <b>December 31 at 17:00</b>. Play as the hermit crab Kril, use discarded objects as protective shells and explore a polluted ocean kingdom. The game includes optional difficulty assists. The offer applies to the Epic Games Store base game, not the Steam edition.",
+      "categories": [
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Another Crab's Treasure",
+        "id": "another-crabs-treasure"
+      },
+      "sourceUrl": "https://store.epicgames.com/p/another-crabs-treasure-643c46",
+      "publishedAt": "2026-12-30T16:00:00Z",
+      "imageUrl": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg?h=480&quality=medium&resize=1&w=854",
+      "steamPages": [
+        {
+          "name": "Another Crab's Treasure",
+          "url": "https://store.steampowered.com/app/1887840/",
+          "releaseDate": "2024-04-25T00:00:00Z"
+        }
+      ],
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-30T18:55:35Z"
+    },
+    {
+      "id": "zenless-zone-zero-3-5-in-our-times-january-2027",
+      "headline": "Zenless Zone Zero sets January 13 for its In Our Times update",
+      "summary": "Version 3.5 arrives January 13, 2027, with a new story chapter and two S-Rank agents: Wind Support character Cecilia and Ice Rupture character Hugie Hermond. The Gilded Carrot Day festivities include a mystery involving missing fireworks, minigames and a shared Polychrome prize pool. Players will also vote on an outfit to be distributed free in the future.",
+      "categories": [
+        "Announcements",
+        "Updates"
+      ],
+      "game": {
+        "name": "Zenless Zone Zero",
+        "id": "zenless-zone-zero"
+      },
+      "sourceUrl": "https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027",
+      "publishedAt": "2026-12-30T14:41:00Z",
+      "imageUrl": "https://www.gematsu.com/wp-content/uploads/2026/12/Zenless-Zone-Zero_2026_12-30-26_021-320x180.jpg",
+      "steamPages": [
+        {
+          "name": "Zenless Zone Zero",
+          "url": "https://store.steampowered.com/app/4162040/",
+          "releaseDate": "2026-06-16T00:00:00Z"
+        }
+      ],
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-30T18:55:35Z"
+    },
+    {
+      "id": "dragonsword-awakening-500k-sales-console-ports-december-2026",
+      "headline": "DragonSword: Awakening passes 500,000 sales and prepares console ports",
+      "summary": "HOUND13 reports that its open-world action RPG has sold more than half a million copies. The studio is preparing PlayStation 5 and Nintendo Switch 2 versions and is working on Japanese voice recording and revised translations. It also intends to continue the game's story. No dates for the console ports or further story content have been announced.",
+      "categories": [
+        "Industry News",
+        "Announcements"
+      ],
+      "game": {
+        "name": "DragonSword : Awakening",
+        "headlineName": "DragonSword: Awakening",
+        "id": "dragonsword-awakening"
+      },
+      "sourceUrl": "https://www.gematsu.com/2026/12/dragonsword-awakening-sales-top-500000",
+      "publishedAt": "2026-12-29T09:30:00Z",
+      "imageUrl": "https://www.gematsu.com/wp-content/uploads/2026/12/DragonSword-Sales_12-29-26-320x180.jpg",
+      "steamPages": [
+        {
+          "name": "DragonSword : Awakening",
+          "url": "https://store.steampowered.com/app/4570720/"
+        }
+      ],
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-30T18:55:35Z"
+    },
+    {
+      "id": "meccha-chameleon-22-million-sales-december-2026",
+      "headline": "Meccha Chameleon surpasses 22 million copies sold",
+      "summary": "Independent developer LEMORION reports total sales of 22,092,627 copies across platforms. The multiplayer hide-and-seek game, in which players paint themselves to blend into the environment, debuted on PC in June and Switch 2 in September. Further platforms and events are planned for 2027, and the developer is working on a new competitive multiplayer title.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "MECCHA CHAMELEON",
+        "headlineName": "Meccha Chameleon",
+        "id": "meccha-chameleon"
+      },
+      "sourceUrl": "https://www.gematsu.com/2026/12/meccha-chameleon-sales-top-22-09-million",
+      "publishedAt": "2026-12-30T07:15:00Z",
+      "imageUrl": "https://www.gematsu.com/wp-content/uploads/2026/12/Meccha-Chameleon-Sales_12-30-26-320x185.jpg",
+      "steamPages": [
+        {
+          "name": "MECCHA CHAMELEON",
+          "url": "https://store.steampowered.com/app/4704690/",
+          "releaseDate": "2026-06-09T00:00:00Z"
+        }
+      ],
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-30T18:55:35Z"
+    },
+    {
+      "id": "mobile-suit-gundam-battle-operation-2-end-of-service-spring-2027",
+      "headline": "Mobile Suit Gundam Battle Operation 2 plans shutdown and offline version",
+      "summary": "Bandai Namco confirmed on December 28 that online service is scheduled to end in spring 2027. An offline version is planned to preserve selected functions, including viewing collected Mobile Suits and using them in Free Practice. The team is investigating preservation of additional purchased content. The exact shutdown date, offline transition schedule and data transfer details are not yet confirmed.",
+      "categories": [
+        "Industry News",
+        "Updates"
+      ],
+      "game": {
+        "name": "MOBILE SUIT GUNDAM BATTLE OPERATION 2",
+        "headlineName": "Mobile Suit Gundam Battle Operation 2",
+        "id": "mobile-suit-gundam-battle-operation-2"
+      },
+      "sourceUrl": "https://bo2.ggame.jp/en/notice/",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1367080/e5eec6fd2c167a35e99ce31689b32c93c4f31221/header.jpg?t=1793224985",
+      "steamPages": [
+        {
+          "name": "MOBILE SUIT GUNDAM BATTLE OPERATION 2",
+          "url": "https://store.steampowered.com/app/1367080/",
+          "releaseDate": "2023-05-30T00:00:00Z"
+        }
+      ],
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-30T18:55:35Z"
     }
   ]
 }
