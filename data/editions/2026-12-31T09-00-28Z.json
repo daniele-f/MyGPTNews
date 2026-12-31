@@ -2,7 +2,7 @@
   "id": "2026-12-31T09:00:28Z",
   "date": "2026-12-31",
   "publishedAt": "2026-12-31T09:00:28Z",
-  "updatedAt": "2026-12-31T14:00:18Z",
+  "updatedAt": "2026-12-31T18:58:20Z",
   "stories": [
     {
       "id": "warhammer-40000-rogue-trader-1-7-2-2639-december-2026",
@@ -136,6 +136,107 @@
       ],
       "changeType": "new",
       "updatedAt": "2026-12-31T14:00:18Z"
+    },
+    {
+      "id": "payday-3-epic-free-new-year-2026",
+      "headline": "PAYDAY 3 is free to claim on the Epic Games Store",
+      "summary": "Starbreeze announced on December 31 that the base game is free to claim on Epic for the week ending January 7, 2027. The co-op shooter supports up to four players. The developer highlights the addition of Campaign Mode, the return of the CRIME.NET server browser and the removal of the mandatory Starbreeze Nebula account requirement. Previously paid DLC heists are now available for free, though other paid add-ons remain.",
+      "categories": [
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "PAYDAY 3",
+        "id": "payday-3"
+      },
+      "sourceUrl": "https://www.paydaythegame.com/news/payday3/2026/12/epicgiveaway/",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/1d66ef7e731a18e40b037d39618f7c3dfd614a90/header.jpg?t=1797524403",
+      "steamPages": [
+        {
+          "name": "PAYDAY 3",
+          "url": "https://store.steampowered.com/app/1272080/",
+          "releaseDate": "2023-09-21T00:00:00Z"
+        }
+      ],
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-31T18:58:20Z"
+    },
+    {
+      "id": "marvel-rivals-new-year-2027-shader-cache-december-2026",
+      "headline": "Marvel Rivals adds a New Year event and fixes repeated PC shader compilation",
+      "summary": "NetEase's December 31 patch brings back the Times Square countdown on January 1 from 02:00 to 07:00. Visit Times Square between January 1 at 06:00 and January 3 at 06:00 to receive the New Year 2027 title via in-game mail. Festive Throwback is extended until January 15 at 03:00. The patch also rebuilds PC shader cache detection and recovery to address repeated shader compilation after NVIDIA driver updates, alongside several hero fixes.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Marvel Rivals",
+        "id": "marvel-rivals"
+      },
+      "sourceUrl": "https://www.marvelrivals.com/20261230/41525_1324545.html",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2767030/fec145328af8fb5c542fe3c5fdb54be84e988df4/header_alt_assets_11.jpg?t=1798612553",
+      "steamPages": [
+        {
+          "name": "Marvel Rivals",
+          "url": "https://store.steampowered.com/app/2767030/",
+          "releaseDate": "2024-12-05T00:00:00Z"
+        }
+      ],
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-31T18:58:20Z"
+    },
+    {
+      "id": "dead-zone-revive-fan-restoration-linux-december-2026",
+      "headline": "Dead Zone Revive brings the classic Flash survival game back to PC",
+      "summary": "GamingOnLinux reported on December 31 that the fan-run revival of The Last Stand: The Dead Zone is available natively on Linux. It launched on Steam on December 23, with Linux and macOS support added December 27. Developed in agreement with the original creator's studio, the rebuilt game is free to play and features base building, real-time scavenging missions, crafting and alliances. Original accounts and progress could not be recovered; players start fresh.",
+      "categories": [
+        "Releases",
+        "Updates"
+      ],
+      "game": {
+        "name": "Dead Zone Revive",
+        "id": "dead-zone-revive"
+      },
+      "sourceUrl": "https://www.gamingonlinux.com/2026/12/2012-flash-game-the-last-stand-the-dead-zone-returns-on-steam-as-dead-zone-revive/",
+      "publishedAt": "2026-12-31T10:59:00Z",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3919900/774c0da58c69bb0fecb842dc708d40bd7db22ca1/header.jpg?t=1798727358",
+      "steamPages": [
+        {
+          "name": "Dead Zone Revive",
+          "url": "https://store.steampowered.com/app/3919900/",
+          "releaseDate": "2026-12-23T00:00:00Z"
+        }
+      ],
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-31T18:58:20Z"
+    },
+    {
+      "id": "melty-blood-twi-lumina-satsuki-gameplay-december-2026",
+      "headline": "MELTY BLOOD: TWI-LUMINA shows Satsuki Yumizuka in combat",
+      "summary": "Aniplex and French-Bread released the first battle trailer for newly announced fighter Satsuki Yumizuka alongside the game's opening animation on December 31. The next entry in the fighting game series features revised combat mechanics and cross-platform multiplayer. The publisher targets April 22, 2027, for PC and consoles, while Steam displays April 21; the exact local unlock time has not been confirmed.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "MELTY BLOOD: TWI-LUMINA",
+        "id": "melty-blood-twi-lumina"
+      },
+      "sourceUrl": "https://www.gematsu.com/2026/12/melty-blood-twi-lumina-satsuki-yumizuka-battle-trailer-opening-animation",
+      "publishedAt": "2026-12-31T14:14:00Z",
+      "imageUrl": "https://www.gematsu.com/wp-content/uploads/2026/12/Melty-Blood-Yumizuka_12-31-26-320x180.jpg",
+      "steamPages": [
+        {
+          "name": "MELTY BLOOD: TWI-LUMINA",
+          "url": "https://store.steampowered.com/app/4113000/"
+        }
+      ],
+      "featured": false,
+      "changeType": "new",
+      "updatedAt": "2026-12-31T18:58:20Z"
     }
   ]
 }
