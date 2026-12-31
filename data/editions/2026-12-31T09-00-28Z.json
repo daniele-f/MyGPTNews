@@ -1,0 +1,81 @@
+{
+  "id": "2026-12-31T09:00:28Z",
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T09:00:28Z",
+  "updatedAt": "2026-12-31T09:00:28Z",
+  "stories": [
+    {
+      "id": "warhammer-40000-rogue-trader-1-7-2-2639-december-2026",
+      "headline": "Warhammer 40,000: Rogue Trader expands companion stories in update 1.7.2.2639",
+      "summary": "Owlcat Games released a December 30 update adding dialogue and character reactions throughout Processional of the Damned, with new personal Insanity events for Marazhai, Solomorne and Yrliet. Stella receives additional dialogue and reactions across later acts. The patch also addresses co-op desynchronization, blocked progression and combat bugs.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Warhammer 40,000: Rogue Trader",
+        "id": "warhammer-40000-rogue-trader"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/2186680/view/381280725229374976",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "featured": true,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/c7b0bd6f233f6c03fa68eee2fd1108a183329230/header.jpg?t=1796743300",
+      "steamPages": [
+        {
+          "name": "Warhammer 40,000: Rogue Trader",
+          "url": "https://store.steampowered.com/app/2186680/",
+          "releaseDate": "2023-12-07T00:00:00Z"
+        }
+      ],
+      "relatedArticleIds": [
+        "rogue-trader-processional-of-the-damned-release-december-2026"
+      ]
+    },
+    {
+      "id": "aion-2-abyss-outland-middle-abyss-december-2026",
+      "headline": "AION 2 adds a 100-player battle royale and opens Middle Abyss Reshanta",
+      "summary": "The December 30 update introduces Abyss Outland, a solo PvP mode for approximately 100 competitors. Entry requires character level 45 and item level 1,000; survival rankings award currency exchangeable for progression materials. Middle Abyss Reshanta also opens with siege activities, new bosses and missions. Access starts at one hour per week and can be extended with Rift Stones.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "AION 2",
+        "id": "aion-2"
+      },
+      "sourceUrl": "https://steamcommunity.com/games/3393110/announcements/detail/478108116433505800",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3393110/cad086f42fce376b052365dded7db230c5defab2/header.jpg?t=1797805377",
+      "steamPages": [
+        {
+          "name": "AION 2",
+          "url": "https://store.steampowered.com/app/3393110/",
+          "releaseDate": "2026-10-05T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "the-seven-deadly-sins-origin-version-3-0-december-2026",
+      "headline": "The Seven Deadly Sins: Origin version 3.0 introduces Kaynes and Assault Mode Meliodas",
+      "summary": "Netmarble completed maintenance for version 3.0 on December 30. The update introduces chapter 19 of the main story, a new region called Kaynes, the SSR hero Assault Mode Meliodas and the Phantasmal Rift activity. A fresh ranking season and Crimson Demon Howlex encounter are also included, alongside New Year events. The developer has separately acknowledged several launch issues and is investigating fixes.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "The Seven Deadly Sins: Origin",
+        "id": "the-seven-deadly-sins-origin"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/3679080/view/726931999235769517",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3679080/86b4734355e3e43b8323426e69d127ce79bab888/header.jpg?t=1791364897",
+      "steamPages": [
+        {
+          "name": "The Seven Deadly Sins: Origin",
+          "url": "https://store.steampowered.com/app/3679080/",
+          "releaseDate": "2026-03-16T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
