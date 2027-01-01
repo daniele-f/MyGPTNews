@@ -1,0 +1,56 @@
+{
+  "id": "2027-01-01T08:58:20Z",
+  "date": "2027-01-01",
+  "publishedAt": "2027-01-01T08:58:20Z",
+  "updatedAt": "2027-01-01T08:58:20Z",
+  "stories": [
+    {
+      "id": "euro-truck-simulator-2-uk-rework-portsmouth-december-2026",
+      "headline": "Euro Truck Simulator 2 reveals Portsmouth for its free UK rework",
+      "summary": "SCS Software's December 30 preview confirms Portsmouth as a new city in the upcoming free UK map rework. The recreated area includes the historic naval dockyard, a marina and shipyard depot, a coach station near Spinnaker Tower, a ferry terminal with truck and coach access, and three multi-level road junctions. The developer has not announced a release date for the rework.",
+      "categories": [
+        "Announcements",
+        "Updates"
+      ],
+      "game": {
+        "name": "Euro Truck Simulator 2",
+        "id": "euro-truck-simulator-2"
+      },
+      "sourceUrl": "https://blog.scssoft.com/2026/12/uk-rework-portsmouth.html",
+      "publishedAt": "2026-12-30T16:00:00Z",
+      "featured": true,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
+      "steamPages": [
+        {
+          "name": "Euro Truck Simulator 2",
+          "url": "https://store.steampowered.com/app/227300/",
+          "releaseDate": "2012-10-18T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "deskrawl-idle-arpg-season-4-mastery-january-2027",
+      "headline": "Deskrawl: Idle ARPG adds account-wide Mastery and Season 4 challenges",
+      "summary": "First Day Games' December 30 update 1.3.0 introduces permanent account-wide bonuses earned by completing Mastery goals. It adds the Bloodmire Hydra world boss, lets players revisit previous world bosses using crafted Tyrant's Sigils, raises the Mythic Rift cap from 100 to 150 and introduces the Veldak Highlands Heroic Map. Season 4 leaderboards begin <b>January 1 at 17:00</b>; the Hydra leaderboard runs through January 15 and the Mythic Rift leaderboard through January 29.",
+      "categories": [
+        "Updates",
+        "Deals & Events"
+      ],
+      "game": {
+        "name": "Deskrawl: Idle ARPG",
+        "id": "deskrawl-idle-arpg"
+      },
+      "sourceUrl": "https://store.steampowered.com/news/app/4623570/view/761834895844576714",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4623570/4c1aa677f31f987858b5d88981978bb83b86b519/header.jpg?t=1794446324",
+      "steamPages": [
+        {
+          "name": "Deskrawl: Idle ARPG",
+          "url": "https://store.steampowered.com/app/4623570/",
+          "releaseDate": "2026-09-28T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
