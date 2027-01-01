@@ -2,7 +2,7 @@
   "id": "2027-01-01T08:58:20Z",
   "date": "2027-01-01",
   "publishedAt": "2027-01-01T08:58:20Z",
-  "updatedAt": "2027-01-01T14:10:27Z",
+  "updatedAt": "2027-01-01T19:03:38Z",
   "stories": [
     {
       "id": "euro-truck-simulator-2-uk-rework-portsmouth-december-2026",
@@ -185,6 +185,42 @@
       ],
       "changeType": "new",
       "updatedAt": "2027-01-01T14:10:27Z"
+    },
+    {
+      "id": "automobilista-2-v1-7-1-le-mans-1971-december-2026",
+      "headline": "Automobilista 2 adds historic Le Mans and an overhauled wind model",
+      "summary": "Reiza Studios released version 1.7.1 on December 30 alongside two DLC packs: the 1971 layout of Le Mans and Historical Endurance Pack Pt3, featuring the Lola T70 MkIIIb, Porsche 917K and Porsche 917LH. The free base-game update adds the Milano M52, wind simulation that affects aerodynamic balance and integrates with dynamic weather, and improved endurance racing AI.",
+      "categories": [
+        "Updates",
+        "Releases"
+      ],
+      "game": {
+        "name": "Automobilista 2",
+        "id": "automobilista-2"
+      },
+      "sourceUrl": "https://forum.reizastudios.com/threads/automobilista-2-v1-7-1-le-mans-1971-historical-endurance-pack-pt3-released.36924/",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1066890/4ec180b6bc16ce430f12bfbc88f420c93cb48313/header.jpg?t=1798827830",
+      "steamPages": [
+        {
+          "name": "Automobilista 2",
+          "url": "https://store.steampowered.com/app/1066890/",
+          "releaseDate": "2020-03-31T00:00:00Z"
+        },
+        {
+          "name": "Automobilista 2 - Circuit du Mans 1971",
+          "url": "https://store.steampowered.com/app/5936560/",
+          "releaseDate": "2026-12-30T00:00:00Z"
+        },
+        {
+          "name": "Automobilista 2 - Historical Endurance Pack Pt3",
+          "url": "https://store.steampowered.com/app/5936580/",
+          "releaseDate": "2026-12-30T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2027-01-01T19:03:38Z"
     }
   ]
 }
