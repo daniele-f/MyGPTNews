@@ -2,7 +2,7 @@
   "id": "2027-01-01T08:58:20Z",
   "date": "2027-01-01",
   "publishedAt": "2027-01-01T08:58:20Z",
-  "updatedAt": "2027-01-01T14:00:32Z",
+  "updatedAt": "2027-01-01T14:10:27Z",
   "stories": [
     {
       "id": "euro-truck-simulator-2-uk-rework-portsmouth-december-2026",
@@ -127,6 +127,64 @@
       ],
       "changeType": "new",
       "updatedAt": "2027-01-01T14:00:32Z"
+    },
+    {
+      "id": "skyblivion-march-20-2027-release-date-summit",
+      "headline": "Skyblivion confirms March 20, 2027 release date",
+      "summary": "The volunteer team's final Skyblivion Summit developer diary announces March 20, 2027 as the launch date for its free PC remake of Oblivion in Skyrim Special Edition's engine. The presentation covers rebuilt cities, quests, dungeons and gameplay systems. The project requires ownership of Skyrim Special Edition and Oblivion GOTY Deluxe; the initial release covers the base Oblivion game, with expansion work planned after launch.",
+      "categories": [
+        "Announcements"
+      ],
+      "game": {
+        "name": "The Elder Scrolls: Skyblivion",
+        "headlineName": "Skyblivion",
+        "id": "skyblivion",
+        "url": "https://skyblivion.com/"
+      },
+      "sourceUrl": "https://www.youtube.com/watch?v=axN2y-pwBOY",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22330/header.jpg?t=1745343031",
+      "steamPages": [
+        {
+          "name": "The Elder Scrolls V: Skyrim Special Edition",
+          "url": "https://store.steampowered.com/app/489830/"
+        },
+        {
+          "name": "The Elder Scrolls IV: Oblivion Game of the Year Edition (2009)",
+          "url": "https://store.steampowered.com/app/22330/"
+        }
+      ],
+      "relatedArticleIds": [
+        "skyblivion-release-window-q1-2027-december-2026"
+      ],
+      "changeType": "new",
+      "updatedAt": "2027-01-01T14:10:27Z"
+    },
+    {
+      "id": "gravity-snake-endless-arcade-update-december-2026",
+      "headline": "Gravity Snake adds endless arcade mode and 40 global leaderboards",
+      "summary": "NanningsGames' December 31 update expands the free puzzle-platformer with an endless Gravity Arcade mode, global time, move and arcade leaderboards, and personal best tracking. It also brings improved responsiveness and performance, customizable keyboard and controller controls, expanded accessibility settings and support for 31 languages. The original 20 puzzle levels remain available.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Gravity Snake",
+        "id": "gravity-snake"
+      },
+      "sourceUrl": "https://steamcommunity.com/games/1602280/announcements/detail/761834895844576800",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1602280/2cde005c616208a07d227636d206d0bd43ed265a/capsule_184x69.jpg?t=1798734414",
+      "steamPages": [
+        {
+          "name": "Gravity Snake",
+          "url": "https://store.steampowered.com/app/1602280/",
+          "releaseDate": "2021-04-26T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2027-01-01T14:10:27Z"
     }
   ]
 }
