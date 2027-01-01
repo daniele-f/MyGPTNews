@@ -2,7 +2,7 @@
   "id": "2027-01-01T08:58:20Z",
   "date": "2027-01-01",
   "publishedAt": "2027-01-01T08:58:20Z",
-  "updatedAt": "2027-01-01T08:58:20Z",
+  "updatedAt": "2027-01-01T14:00:32Z",
   "stories": [
     {
       "id": "euro-truck-simulator-2-uk-rework-portsmouth-december-2026",
@@ -51,6 +51,82 @@
           "releaseDate": "2026-09-28T00:00:00Z"
         }
       ]
+    },
+    {
+      "id": "carry-on-together-patch-1-10-december-2026",
+      "headline": "Carry On Together adds four new jobs and previews a January 4 expansion",
+      "summary": "Butiq Games released update 1.10 for its physics-based co-op moving game on December 31. Four new jobs take players to two farms, a logistics warehouse with a usable forklift, and a furniture shop. Players can ride horses and transport livestock. A larger update scheduled for January 4 will open a portal leading to two new regions.",
+      "categories": [
+        "Updates",
+        "Announcements"
+      ],
+      "game": {
+        "name": "Carry On Together",
+        "id": "carry-on-together"
+      },
+      "sourceUrl": "https://steamcommunity.com/app/4776500/allnews/",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://clan.fastly.steamstatic.com/images/46269316/413dd640cad07c7042813fdcdcfde5caeb1db3f8.png",
+      "steamPages": [
+        {
+          "name": "Carry On Together",
+          "url": "https://store.steampowered.com/app/4776500/",
+          "releaseDate": "2026-11-27T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2027-01-01T14:00:32Z"
+    },
+    {
+      "id": "run-tank-run-free-remastered-update-december-2026",
+      "headline": "Run Tank Run receives a free remastered update",
+      "summary": "Joy Brick released a visual overhaul on December 31 with updated models for all 17 tanks, reworked scenery and lighting, new explosion and aiming effects, and a redesigned interface. Existing owners can select either the classic or remastered version on the title screen, with progress shared between both versions.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Run Tank Run",
+        "id": "run-tank-run"
+      },
+      "sourceUrl": "https://steamcommunity.com/games/1518030/announcements/detail/385784326414929502",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1518030/header.jpg?t=1798707493",
+      "steamPages": [
+        {
+          "name": "Run Tank Run",
+          "url": "https://store.steampowered.com/app/1518030/",
+          "releaseDate": "2023-10-20T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2027-01-01T14:00:32Z"
+    },
+    {
+      "id": "deep-reach-v1-2-0-planet-settlements-december-2026",
+      "headline": "Deep Reach adds planet settlements and new exploration activities",
+      "summary": "The December 31 version 1.2.0 update expands the desktop idle space game with planetary settlements, resource buildings, wreck exploration, manual drilling, crafting, new puzzle types and 24 achievements. The ship's assistant Echo gains a holographic appearance and an optional puzzle-solving upgrade. Five new languages and automatic save backups are also included, and existing progress carries over.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Deep Reach",
+        "id": "deep-reach"
+      },
+      "sourceUrl": "https://steamcommunity.com/games/4772840/announcements/detail/670637001287930029",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://clan.fastly.steamstatic.com/images/46167659/2ca0c43c7bf0e36881b976f3bc8dd7c5f9d4c879.jpg",
+      "steamPages": [
+        {
+          "name": "Deep Reach",
+          "url": "https://store.steampowered.com/app/4772840/",
+          "releaseDate": "2026-07-18T00:00:00Z"
+        }
+      ],
+      "changeType": "new",
+      "updatedAt": "2027-01-01T14:00:32Z"
     }
   ]
 }
