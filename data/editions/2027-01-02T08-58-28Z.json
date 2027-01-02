@@ -1,0 +1,46 @@
+{
+  "id": "2027-01-02T08:58:28Z",
+  "date": "2027-01-02",
+  "publishedAt": "2027-01-02T08:58:28Z",
+  "updatedAt": "2027-01-02T08:58:28Z",
+  "stories": [
+    {
+      "id": "escape-from-tarkov-spt-shutdown-january-2027",
+      "headline": "Escape from Tarkov single-player mod SPT announces shutdown",
+      "summary": "The maintainers of Single Player Tushonka (formerly Single Player Tarkov) say they received a cease-and-desist notice from Battlestate Games and will close The Forge mod hub on January 14, 2027. The free offline mod requires a legitimate copy of the original game. The announcement marks the end of the project under its current maintainers, not the shutdown of Escape from Tarkov itself.",
+      "categories": [
+        "Industry News"
+      ],
+      "game": {
+        "name": "Escape from Tarkov",
+        "id": "escape-from-tarkov"
+      },
+      "sourceUrl": "https://sp-mod.com/",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "featured": true
+    },
+    {
+      "id": "three-kingdoms-heroes-163-localization-new-game-plus-january-2027",
+      "headline": "Three Kingdoms Heroes overhauls English localization and expands New Game Plus",
+      "summary": "Update 1.6.3 adds Traditional Chinese support, revises the English translation and improves dialogue formatting. Players can start additional runs beyond their third playthrough, with Inferno difficulty available from the fourth run onward. The update also expands companion options and improves combat and exploration.",
+      "categories": [
+        "Updates"
+      ],
+      "game": {
+        "name": "Three Kingdoms Heroes",
+        "id": "three-kingdoms-heroes"
+      },
+      "sourceUrl": "https://steamcommunity.com/games/3108790/announcements/detail/395917426120724107",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "featured": false,
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3108790/b8a6f9ee01f1ae3bbb43f162739372e06906b04b/header.jpg?t=1798866298",
+      "steamPages": [
+        {
+          "name": "Three Kingdoms Heroes",
+          "url": "https://store.steampowered.com/app/3108790/",
+          "releaseDate": "2025-03-27T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}
